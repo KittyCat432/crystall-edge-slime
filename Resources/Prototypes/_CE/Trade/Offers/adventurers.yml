@@ -103,3 +103,29 @@
   reward:
   - !type:CETradeSpawnReward
     proto: CEMachineCoreMurkShieldGenerator
+
+- type: tradeOffer
+  id: BuyClothingWristwatch
+  list: Adventurers
+  category: TradeAccessories
+  reward:
+  - !type:CETradeSpawnReward
+    proto: CEClothingWristwatch
+
+- type: tradeOffer
+  id: BuyClothingWristwatchGold
+  list: Adventurers
+  category: TradeAccessories
+  chance: 0.1
+  stock: 1
+  reward:
+  - !type:CETradeSpawnReward
+    proto: CEClothingWristwatchGold
+
+- type: tradeOffer
+  id: BuyCompassLucson
+  list: Adventurers
+  category: Tools
+  reward:
+  - !type:CETradeSpawnReward
+    proto: CECompassLucson

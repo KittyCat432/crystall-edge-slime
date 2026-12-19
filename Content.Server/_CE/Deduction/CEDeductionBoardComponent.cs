@@ -1,3 +1,4 @@
+using Content.Shared._CE.Deduction;
 using Content.Shared._CE.Roles;
 using Robust.Shared.Prototypes;
 
@@ -17,8 +18,8 @@ public sealed partial class CEDeductionBoardComponent : Component
     public bool Personal;
 
     /// <summary>
-    /// Marks by resident mind. True - has this role, false - does not.
+    /// Marks by resident mind.
     /// </summary>
     [DataField]
-    public Dictionary<EntityUid, Dictionary<ProtoId<CESecretRolePrototype>, bool>> Marks = new();
+    public Dictionary<EntityUid, Dictionary<ProtoId<CESecretRolePrototype>, CEDeductionMark>> Marks = new();
 }

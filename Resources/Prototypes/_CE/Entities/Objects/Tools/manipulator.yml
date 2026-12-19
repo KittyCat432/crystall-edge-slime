@@ -282,7 +282,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Structural: 30
+        Structural: 15
         Shock: 2
   - type: HitscanBasicVisuals
     muzzleFlash:

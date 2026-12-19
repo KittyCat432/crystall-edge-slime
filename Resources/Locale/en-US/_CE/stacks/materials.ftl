@@ -4,7 +4,6 @@ ce-stack-snow-block = snow blocks
 ce-stack-wood-planks = wooden planks
 ce-stack-cloth = rolls of cloth
 ce-stack-flora = tufts of grass
-ce-stack-nails = nails
 ce-stack-leather = leather
 ce-stack-coal = coal
 

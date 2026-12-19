@@ -22,7 +22,7 @@ CEBushSpawner: null
 CEPlantSage: null
 
 # 2025-11-27
-CENail110: CENail10
+CENail110: null
 
 # 2025-12-04
 CEAlwaysPoweredWallLight: CEWallLightOrange
@@ -63,7 +63,7 @@ CEBenchWoodSpruce: CEBenchWoodDark
 CEBenchWoodBirch: CEBenchWoodLight
 
 # 2026-01-21
-CEPlatePie: CENail1
+CEPlatePie: null
 CEFoodPiePieceTrash: null
 CEFoodPiePieceMeat: null
 CEFoodPiePiecePumpkin: null
@@ -501,6 +501,8 @@ CEFoodMeatFlemTorso: CEClothingOuterClothingFlem
 CEFoodMeatFlemTorsoCooked: CEClothingOuterClothingFlem
 CEFoodMeatFlemTorsoCut: null
 CEFoodMeatFlemTorsoCookedCut: null
+CENail1: null
+CENail10: null
 
 # CrystallEdge migration zone end
 

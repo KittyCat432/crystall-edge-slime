@@ -8,7 +8,7 @@
         - to: CESnowdrift
           steps:
             - tool: CEShovel
-              doAfter: 1
+              doAfter: 0.5
           completed:
             - !type:SpawnPrototype
               prototype: CESnowBlock1

@@ -29,6 +29,7 @@ public sealed partial class CEDeductionBoardWindow : FancyWindow
     private static readonly Color HeaderColor = Color.FromHex("#2d2d34");
     private static readonly Color YesColor = Color.FromHex("#2f6b3a");
     private static readonly Color NoColor = Color.FromHex("#4a2326");
+    private static readonly Color MaybeColor = Color.FromHex("#6b5a22");
     private static readonly Color RightRowColor = Color.FromHex("#24402c");
     private static readonly Color WrongRowColor = Color.FromHex("#47282b");
     private static readonly Color AutoColor = Color.FromHex("#5d5d66");
@@ -41,7 +42,7 @@ public sealed partial class CEDeductionBoardWindow : FancyWindow
     private readonly SpriteSystem _sprite;
     private CEDeductionBoardDataMessage? _data;
 
-    public event Action<NetEntity, ProtoId<CESecretRolePrototype>, bool?>? OnMark;
+    public event Action<NetEntity, ProtoId<CESecretRolePrototype>, CEDeductionMark?>? OnMark;
 
     public CEDeductionBoardWindow()
     {
@@ -162,7 +163,7 @@ public sealed partial class CEDeductionBoardWindow : FancyWindow
             ProtoId<CESecretRolePrototype>? guess = null;
             foreach (var (role, mark) in row.Marks)
             {
-                if (mark)
+                if (mark == CEDeductionMark.Yes)
                     guess = role;
             }
 
@@ -227,13 +228,14 @@ public sealed partial class CEDeductionBoardWindow : FancyWindow
 
     private Control MarkCell(CEDeductionRow row, CESecretRolePrototype role, bool hasGuess, Color background)
     {
-        bool? mark = row.Marks.TryGetValue(role.ID, out var value) ? value : null;
+        CEDeductionMark? mark = row.Marks.TryGetValue(role.ID, out var value) ? value : null;
 
         var color = mark switch
         {
-            true => YesColor,
-            false => NoColor,
-            null => background,
+            CEDeductionMark.Yes => YesColor,
+            CEDeductionMark.Maybe => MaybeColor,
+            CEDeductionMark.No => NoColor,
+            _ => background,
         };
 
         var cell = new MarkButton
@@ -248,9 +250,10 @@ public sealed partial class CEDeductionBoardWindow : FancyWindow
         {
             Text = mark switch
             {
-                true => "✔",
-                false => "✖",
-                null => hasGuess ? "·" : string.Empty,
+                CEDeductionMark.Yes => "✔",
+                CEDeductionMark.Maybe => "?",
+                CEDeductionMark.No => "✖",
+                _ => hasGuess ? "·" : string.Empty,
             },
             FontColorOverride = mark == null ? AutoColor : Color.White,
             HorizontalAlignment = HAlignment.Center,
@@ -260,16 +263,17 @@ public sealed partial class CEDeductionBoardWindow : FancyWindow
         if (_data?.Score != null)
             return cell;
 
-        // Left click cycles empty - ruled out - guess, right click toggles the guess at once.
+        // Left click cycles empty - ruled out - maybe - guess, right click toggles the guess at once.
         cell.OnLeftClick += () => OnMark?.Invoke(row.Resident,
             role.ID,
             mark switch
             {
-                null => false,
-                false => true,
-                true => null,
+                null => CEDeductionMark.No,
+                CEDeductionMark.No => CEDeductionMark.Maybe,
+                CEDeductionMark.Maybe => CEDeductionMark.Yes,
+                _ => null,
             });
-        cell.OnRightClick += () => OnMark?.Invoke(row.Resident, role.ID, mark == true ? null : true);
+        cell.OnRightClick += () => OnMark?.Invoke(row.Resident, role.ID, mark == CEDeductionMark.Yes ? null : CEDeductionMark.Yes);
 
         return cell;
     }

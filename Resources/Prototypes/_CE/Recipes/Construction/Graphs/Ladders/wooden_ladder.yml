@@ -9,8 +9,6 @@
             - material: CEWood
               amount: 6
               doAfter: 0.25
-            - material: CENail
-              amount: 2
 
     - node: CEWoodenLadderItem
       entity: CEWoodenLadderItem5

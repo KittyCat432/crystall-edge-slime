@@ -31,6 +31,23 @@
       tiles:
       - CEMycelium
       - CEMyceliumLight
+  # Shuffling about between a Skirmisher's attacks; cheaper than its wandering anywhere.
+  - !type:CEGOAPExploreAction
+    preconditions:
+      HasEnemy: true
+      EnemyNear: false
+    effects:
+      Safe: true
+    cost: 0.5
+    exploreRadius: 3
+    arriveRange: 0.5
+    minIdleTime: 0.2
+    maxIdleTime: 0.6
+    conditions:
+    - !type:TileIs
+      tiles:
+      - CEMycelium
+      - CEMyceliumLight
 
 # Explorer of the fish folk: heads only for water while there is some around.
 - type: GOAPBehavior
@@ -51,8 +68,26 @@
       entities:
       - CEWaterFloorEntity
       - FloorWaterEntity
+  # Paddling about between a Skirmisher's attacks; cheaper than its wandering anywhere.
+  - !type:CEGOAPExploreAction
+    preconditions:
+      HasEnemy: true
+      EnemyNear: false
+    effects:
+      Safe: true
+    cost: 0.5
+    exploreRadius: 3
+    arriveRange: 0.5
+    minIdleTime: 0.2
+    maxIdleTime: 0.6
+    conditions:
+    - !type:TileHasEntity
+      entities:
+      - CEWaterFloorEntity
+      - FloorWaterEntity
 
-# Uses its abilities on the enemy and keeps away while they recharge. Bites only when cornered.
+# Uses its abilities on the enemy. While it can't, runs from the enemy and wanders about once away.
+# Bites only when cornered.
 # The agent defines who the Enemy slot is, and the ability actions reaching for EnemyDead.
 - type: GOAPBehavior
   id: Skirmisher
@@ -83,13 +118,17 @@
     effects:
       Safe: true
     cost: 1
-  # Waiting out the recharge once away.
-  - !type:CEGOAPIdleAction
+  # Wandering about once away, until it can attack again.
+  - !type:CEGOAPExploreAction
     preconditions:
       EnemyNear: false
     effects:
       Safe: true
     cost: 1
+    exploreRadius: 3
+    arriveRange: 0.5
+    minIdleTime: 0.2
+    maxIdleTime: 0.6
   # Flee can't execute while cornered, so this is the fallback.
   - !type:CEGOAPMeleeAttackAction
     target: Enemy

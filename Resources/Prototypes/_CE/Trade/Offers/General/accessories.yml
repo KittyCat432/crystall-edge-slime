@@ -10,24 +10,6 @@
     proto: CEVoiceDistortionAmulet
 
 - type: tradeOffer
-  id: BuyClothingWristwatch
-  list: General
-  category: TradeAccessories
-  reward:
-  - !type:CETradeSpawnReward
-    proto: CEClothingWristwatch
-
-- type: tradeOffer
-  id: BuyClothingWristwatchGold
-  list: General
-  category: TradeAccessories
-  chance: 0.1
-  stock: 1
-  reward:
-  - !type:CETradeSpawnReward
-    proto: CEClothingWristwatchGold
-
-- type: tradeOffer
   id: BuyClothingGlovesJagermeister
   list: General
   category: TradeAccessories

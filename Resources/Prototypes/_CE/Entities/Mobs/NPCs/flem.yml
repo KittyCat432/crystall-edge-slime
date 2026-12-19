@@ -32,22 +32,6 @@
       effects:
         EnemyDead: true
       cost: 1
-    # Paddling about while the next bubble recharges; cheaper than Skirmisher's standing still
-    - !type:CEGOAPExploreAction
-      preconditions:
-        EnemyNear: false
-      effects:
-        Safe: true
-      cost: 0.5
-      exploreRadius: 3
-      arriveRange: 0.5
-      minIdleTime: 0.2
-      maxIdleTime: 0.6
-      conditions:
-      - !type:TileHasEntity
-        entities:
-        - CEWaterFloorEntity
-        - FloorWaterEntity
   # Forgets whoever it has lost sight of, so it doesn't spit at memories
   - type: CEGOAPEyesPerceptor
     memoryDuration: 2 # a bit longer than the 1.5 s between looks
@@ -267,6 +251,9 @@
     range: 8
     checkCanAccess: false
   - type: CEActionRequireLineOfSight
+  - type: CEVisualizeRadiusTargetAction
+  - type: CEVisualizeWideLineAction
+    width: 0.5
   - type: WorldTargetAction
     event: !type:CEWorldTargetActionAnimationEvent
       animation: FlemSpit

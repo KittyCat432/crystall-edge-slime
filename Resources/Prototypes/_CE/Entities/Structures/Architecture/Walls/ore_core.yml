@@ -92,7 +92,7 @@
 - type: entity
   id: CEWallDiamondCore
   name: diamond ore core
-  description: "An incredibly hard core studded with diamonds. Pickaxes and ordinary drills just bounce off it - only an advanced drill or a manipulator's mining laser can break it."
+  description: "An incredibly hard core studded with diamonds. Pickaxes and ordinary drills just bounce off it - only an advanced drill can break it."
   parent: CEOreCoreBase
   components:
   - type: Tag

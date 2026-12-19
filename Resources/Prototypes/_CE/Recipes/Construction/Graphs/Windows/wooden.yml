@@ -32,9 +32,6 @@
             - material: CEGlass
               amount: 2
               doAfter: 2
-            - material: CENail
-              amount: 1
-              doAfter: 0.5
             - tool: CEHammering
               doAfter: 1
 
@@ -51,7 +48,4 @@
             - !type:SpawnPrototype
               prototype: CEGlassSheet1
               amount: 2
-            - !type:SpawnPrototype
-              prototype: CENail1
-              amount: 1
 

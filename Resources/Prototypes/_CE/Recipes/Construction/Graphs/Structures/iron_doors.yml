@@ -46,9 +46,6 @@
             - material: CEIronSheet
               amount: 3
               doAfter: 1.5
-            - material: CENail
-              amount: 2
-              doAfter: 0.5
             - tool: CEHammering
               doAfter: 1
         - to: CEIronDoorWindowed
@@ -61,9 +58,6 @@
             - material: CEIronSheet
               amount: 2
               doAfter: 1.5
-            - material: CENail
-              amount: 2
-              doAfter: 0.5
             - tool: CEHammering
               doAfter: 1
         - to: CEIronDoorFrameMirrored
@@ -93,9 +87,6 @@
             - material: CEIronSheet
               amount: 3
               doAfter: 1.5
-            - material: CENail
-              amount: 2
-              doAfter: 0.5
             - tool: CEHammering
               doAfter: 1
         - to: CEIronDoorWindowedMirrored
@@ -108,9 +99,6 @@
             - material: CEIronSheet
               amount: 2
               doAfter: 1.5
-            - material: CENail
-              amount: 2
-              doAfter: 0.5
             - tool: CEHammering
               doAfter: 1
         - to: CEIronDoorFrame
@@ -132,9 +120,6 @@
             - !type:SpawnPrototype
               prototype: CEIronSheet1
               amount: 3
-            - !type:SpawnPrototype
-              prototype: CENail1
-              amount: 2
 
     - node: CEIronDoorMirrored
       entity: CEIronDoorMirrored
@@ -150,9 +135,6 @@
             - !type:SpawnPrototype
               prototype: CEIronSheet1
               amount: 3
-            - !type:SpawnPrototype
-              prototype: CENail1
-              amount: 2
 
     - node: CEIronDoorWindowed
       entity: CEIronDoorWindowed
@@ -171,9 +153,6 @@
             - !type:SpawnPrototype
               prototype: CEIronSheet1
               amount: 2
-            - !type:SpawnPrototype
-              prototype: CENail1
-              amount: 2
 
     - node: CEIronDoorWindowedMirrored
       entity: CEIronDoorWindowedMirrored
@@ -191,7 +170,4 @@
               amount: 2
             - !type:SpawnPrototype
               prototype: CEIronSheet1
-              amount: 2
-            - !type:SpawnPrototype
-              prototype: CENail1
               amount: 2

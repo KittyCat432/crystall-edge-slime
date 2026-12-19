@@ -48,9 +48,6 @@
             - material: CEWood
               amount: 3
               doAfter: 1.5
-            - material: CENail
-              amount: 2
-              doAfter: 0.5
             - tool: CEHammering
               doAfter: 1
         - to: CEWoodenDoorWindowed
@@ -63,9 +60,6 @@
             - material: CEWood
               amount: 2
               doAfter: 1.5
-            - material: CENail
-              amount: 2
-              doAfter: 0.5
             - tool: CEHammering
               doAfter: 1
         - to: CEWoodenDoorFrameMirrored
@@ -97,9 +91,6 @@
             - material: CEWood
               amount: 3
               doAfter: 1.5
-            - material: CENail
-              amount: 2
-              doAfter: 0.5
             - tool: CEHammering
               doAfter: 1
         - to: CEWoodenDoorWindowedMirrored
@@ -112,9 +103,6 @@
             - material: CEWood
               amount: 2
               doAfter: 1.5
-            - material: CENail
-              amount: 2
-              doAfter: 0.5
             - tool: CEHammering
               doAfter: 1
         - to: CEWoodenDoorFrame
@@ -138,9 +126,6 @@
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
               amount: 3
-            - !type:SpawnPrototype
-              prototype: CENail1
-              amount: 2
 
     - node: CEWoodenDoorMirrored
       entity: CEWoodenDoorMirrored
@@ -158,9 +143,6 @@
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
               amount: 3
-            - !type:SpawnPrototype
-              prototype: CENail1
-              amount: 2
 
     - node: CEWoodenDoorWindowed
       entity: CEWoodenDoorWindowed
@@ -181,9 +163,6 @@
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
               amount: 2
-            - !type:SpawnPrototype
-              prototype: CENail1
-              amount: 2
 
     - node: CEWoodenDoorWindowedMirrored
       entity: CEWoodenDoorWindowedMirrored
@@ -203,7 +182,4 @@
               amount: 2
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
-              amount: 2
-            - !type:SpawnPrototype
-              prototype: CENail1
               amount: 2

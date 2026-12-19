@@ -18,16 +18,27 @@ public enum CEDeductionBoardUiKey : byte
 public sealed partial class CEOpenDeductionBoardActionEvent : InstantActionEvent;
 
 /// <summary>
+/// What the owner of a board noted about a resident and a role. Only <see cref="Yes"/> is scored.
+/// </summary>
+[Serializable, NetSerializable]
+public enum CEDeductionMark : byte
+{
+    No,
+    Maybe,
+    Yes,
+}
+
+/// <summary>
 /// One resident of the round on a deduction board.
 /// </summary>
-/// <param name="Marks">True - the owner of the board thinks the resident has this role, false - they ruled it out.</param>
+/// <param name="Marks">Notes of the board owner by role.</param>
 /// <param name="Truth">Every role the resident held this round. Null until the round is over.</param>
 [Serializable, NetSerializable]
 public sealed record CEDeductionRow(
     NetEntity Resident,
     string Name,
     ProtoId<JobPrototype>? Job,
-    Dictionary<ProtoId<CESecretRolePrototype>, bool> Marks,
+    Dictionary<ProtoId<CESecretRolePrototype>, CEDeductionMark> Marks,
     List<ProtoId<CESecretRolePrototype>>? Truth);
 
 /// <summary>
@@ -48,10 +59,10 @@ public sealed class CEDeductionBoardDataMessage(List<CEDeductionRow> rows, int? 
 
 /// <param name="mark">Null removes the mark.</param>
 [Serializable, NetSerializable]
-public sealed class CEDeductionBoardMarkMessage(NetEntity resident, ProtoId<CESecretRolePrototype> role, bool? mark)
+public sealed class CEDeductionBoardMarkMessage(NetEntity resident, ProtoId<CESecretRolePrototype> role, CEDeductionMark? mark)
     : BoundUserInterfaceMessage
 {
     public readonly NetEntity Resident = resident;
     public readonly ProtoId<CESecretRolePrototype> Role = role;
-    public readonly bool? Mark = mark;
+    public readonly CEDeductionMark? Mark = mark;
 }

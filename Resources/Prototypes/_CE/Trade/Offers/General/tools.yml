@@ -1,12 +1,4 @@
 - type: tradeOffer
-  id: BuyCompassLucson
-  list: General
-  category: Tools
-  reward:
-  - !type:CETradeSpawnReward
-    proto: CECompassLucson
-
-- type: tradeOffer
   id: BuyScissors
   list: General
   category: Tools

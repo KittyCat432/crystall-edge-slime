@@ -66,8 +66,6 @@
       weight: 3
     - id: CEScrapBrass1
       weight: 2
-    - id: CENail10
-      weight: 3
     - id: CEWoodenPlanks10
       weight: 2
     # Raw materials, rarer

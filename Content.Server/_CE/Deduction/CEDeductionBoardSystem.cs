@@ -219,10 +219,10 @@ public sealed partial class CEDeductionBoardSystem : EntitySystem
         CEDeductionBoardComponent board,
         EntityUid resident,
         ProtoId<CESecretRolePrototype> role,
-        bool? mark)
+        CEDeductionMark? mark)
     {
         if (!board.Marks.TryGetValue(resident, out var row))
-            board.Marks[resident] = row = new Dictionary<ProtoId<CESecretRolePrototype>, bool>();
+            board.Marks[resident] = row = new Dictionary<ProtoId<CESecretRolePrototype>, CEDeductionMark>();
 
         if (mark is not { } value)
         {
@@ -231,19 +231,19 @@ public sealed partial class CEDeductionBoardSystem : EntitySystem
         }
 
         // A resident is guessed to be only one role at a time.
-        if (value && TryGetGuess(row, out var previous))
+        if (value == CEDeductionMark.Yes && TryGetGuess(row, out var previous))
             row.Remove(previous);
 
         row[role] = value;
     }
 
     private static bool TryGetGuess(
-        Dictionary<ProtoId<CESecretRolePrototype>, bool> row,
+        Dictionary<ProtoId<CESecretRolePrototype>, CEDeductionMark> row,
         out ProtoId<CESecretRolePrototype> role)
     {
         foreach (var (candidate, mark) in row)
         {
-            if (!mark)
+            if (mark != CEDeductionMark.Yes)
                 continue;
 
             role = candidate;

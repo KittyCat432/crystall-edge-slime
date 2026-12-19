@@ -84,18 +84,6 @@
   result: CEEnergyCrystalCell
   resultCount: 1
 
-- type: workbenchRecipe
-  id: Nail
-  parent: BaseAssemblyShopRecipe
-  category: Materials
-  craftTime: 1.0
-  requirements:
-  - !type:StackResource
-    stack: CEIronBar
-    count: 1
-  result: CENail1
-  resultCount: 10
-
 #MARK: Tools
 
 - type: workbenchRecipe

@@ -79,14 +79,6 @@
     proto: CEWoodenPlanks1
 
 - type: tradeOffer
-  id: BuyNail
-  list: General
-  category: Materials
-  reward:
-  - !type:CETradeSpawnReward
-    proto: CENail1
-
-- type: tradeOffer
   id: BuyGlassSheet
   list: General
   category: Materials

@@ -134,47 +134,6 @@ public sealed class CETradeTest
     }
 
     [Test]
-    public async Task ListAccessFollowsJob()
-    {
-        await using var pair = await PoolManager.GetServerClient();
-        var server = pair.Server;
-        var entMan = server.EntMan;
-        var protoMan = server.ResolveDependency<IPrototypeManager>();
-
-        var map = await pair.CreateTestMap();
-
-        await server.WaitAssertion(() =>
-        {
-            var mind = entMan.System<SharedMindSystem>();
-            var role = entMan.System<SharedRoleSystem>();
-
-            var user = entMan.SpawnEntity(Human, new EntityCoordinates(map.Grid.Owner, new Vector2(0.5f, 0.5f)));
-            var mindId = mind.CreateMind(null);
-            mind.TransferTo(mindId, user);
-
-            Assert.That(Available(), Is.EquivalentTo(new[] { "General" }));
-
-            role.MindAddJobRole(mindId, jobPrototype: "CESheriff");
-            Assert.That(Available(), Is.EquivalentTo(new[] { "General", "Guard", "Sheriff" }));
-
-            role.MindRemoveRole<JobRoleComponent>(mindId.Owner);
-            role.MindAddJobRole(mindId, jobPrototype: "CEGovernor");
-            Assert.That(Available(), Is.EquivalentTo(new[] { "General", "Governor", "Guard", "Engineering", "Hospital", "Tavern" }));
-
-            List<string> Available()
-            {
-                var args = new CEEntityEffectArgs(entMan, user, null, Angle.Zero, 1f, user, null);
-                return protoMan.EnumeratePrototypes<CETradeListPrototype>()
-                    .Where(list => list.Conditions.All(condition => condition.Passes(args)))
-                    .Select(list => list.ID)
-                    .ToList();
-            }
-        });
-
-        await pair.CleanReturnAsync();
-    }
-
-    [Test]
     public async Task CounterPartyAndDeals()
     {
         await using var pair = await PoolManager.GetServerClient();

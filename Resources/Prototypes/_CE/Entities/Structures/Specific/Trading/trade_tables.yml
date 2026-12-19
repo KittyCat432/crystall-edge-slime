@@ -67,6 +67,11 @@
   - type: CETradeDiscountTable
     lists:
     - General
+    - Guard
+    - Engineering
+    - Hospital
+    - Tavern
+    - Adventurers
 
 # Main quest
 
