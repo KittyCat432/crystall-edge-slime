@@ -2460,3 +2460,20 @@
   id: 1193
   time: '2026-12-19T12:32:00.0000000+00:00'
   url: https://github.com/crystallpunk-14/crystall-edge/pull/654
+- author: TheShuEd
+  changes:
+  - message: The deduction board now has a "maybe" mark.
+    type: Add
+  - message: Department store items may now occasionally be sold on the discount carpets.
+    type: Add
+  - message: Removed nails. Doors, walls, windows, stairs and ladders no longer need
+      them.
+    type: Remove
+  - message: Shovels now dig floor tiles and clear snowdrifts twice as fast.
+    type: Tweak
+  - message: The manipulator's mining laser now deals half as much structural damage
+      and can no longer break diamond ore cores.
+    type: Tweak
+  id: 1194
+  time: '2026-12-19T17:27:37.0000000+00:00'
+  url: https://github.com/crystallpunk-14/crystall-edge/pull/656
