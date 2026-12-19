@@ -10,7 +10,7 @@
   description: While powered, keeps the murk and the creatures born in it away from a small area around itself.
   components:
   - type: CEPackable
-    result: CEMachineCoreMurkShieldGenerator
+    result: CEMurkShieldGeneratorItem
   - type: LitOnPowered
   - type: Fixtures
     fixtures:

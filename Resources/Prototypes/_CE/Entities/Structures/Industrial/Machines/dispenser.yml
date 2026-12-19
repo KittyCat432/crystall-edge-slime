@@ -11,7 +11,7 @@
     mode: SnapgridCenter
   components:
   - type: CEPackable
-    result: CEMachineCoreDispenser
+    result: CEDispenserItem
   - type: Transform
     anchored: true
     noRot: false

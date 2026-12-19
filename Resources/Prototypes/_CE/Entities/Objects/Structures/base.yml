@@ -1,0 +1,20 @@
+- type: entity
+  id: CEBaseStructureBox
+  parent: BaseItem
+  name: structure box
+  description: A prepared structure. Set it down on a free tile to install it.
+  abstract: true
+  categories: [ ForkFiltered ]
+  components:
+  - type: Item
+    size: Normal
+  - type: Sprite
+    noRot: true
+    sprite: _CE/Objects/Materials/structure_box.rsi
+    layers:
+    - state: base
+  - type: CEPlaceable
+    conditions:
+    - !type:TileNotBlocked
+  - type: CEPlaceableMetadata
+    name: ce-structure-box-name

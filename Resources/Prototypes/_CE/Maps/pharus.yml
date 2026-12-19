@@ -273,6 +273,7 @@
       octaves: 3
   modifiers:
   - ShadowMarket
+  - MarbleCaves
   - BrassRuins
   - SurfaceRuins
   - UndergroundRivers

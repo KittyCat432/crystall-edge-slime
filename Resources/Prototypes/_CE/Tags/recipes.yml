@@ -12,3 +12,9 @@
 
 - type: Tag
   id: CERecipeKeyForge
+
+- type: Tag
+  id: CERecipeSewing
+
+- type: Tag
+  id: CERecipeEngineering

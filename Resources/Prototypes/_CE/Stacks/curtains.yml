@@ -1,0 +1,149 @@
+- type: stack
+  id: CECurtainsWhite
+  name: ce-stack-curtains
+  spawn: CECurtainsWhiteItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsWhiteFlower
+  name: ce-stack-curtains
+  spawn: CECurtainsWhiteFlowerItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsWhiteStar
+  name: ce-stack-curtains
+  spawn: CECurtainsWhiteStarItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsWhiteGoldenline
+  name: ce-stack-curtains
+  spawn: CECurtainsWhiteGoldenlineItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsWhiteGoldenline2
+  name: ce-stack-curtains
+  spawn: CECurtainsWhiteGoldenline2Item
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsBlue
+  name: ce-stack-curtains
+  spawn: CECurtainsBlueItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsBlueFlower
+  name: ce-stack-curtains
+  spawn: CECurtainsBlueFlowerItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsBlueStar
+  name: ce-stack-curtains
+  spawn: CECurtainsBlueStarItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsBlueGoldenline
+  name: ce-stack-curtains
+  spawn: CECurtainsBlueGoldenlineItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsBlueGoldenline2
+  name: ce-stack-curtains
+  spawn: CECurtainsBlueGoldenline2Item
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsRed
+  name: ce-stack-curtains
+  spawn: CECurtainsRedItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsRedFlower
+  name: ce-stack-curtains
+  spawn: CECurtainsRedFlowerItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsRedStar
+  name: ce-stack-curtains
+  spawn: CECurtainsRedStarItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsRedGoldenline
+  name: ce-stack-curtains
+  spawn: CECurtainsRedGoldenlineItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsRedGoldenline2
+  name: ce-stack-curtains
+  spawn: CECurtainsRedGoldenline2Item
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsPurple
+  name: ce-stack-curtains
+  spawn: CECurtainsPurpleItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsPurpleFlower
+  name: ce-stack-curtains
+  spawn: CECurtainsPurpleFlowerItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsPurpleStar
+  name: ce-stack-curtains
+  spawn: CECurtainsPurpleStarItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsPurpleGoldenline
+  name: ce-stack-curtains
+  spawn: CECurtainsPurpleGoldenlineItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsPurpleGoldenline2
+  name: ce-stack-curtains
+  spawn: CECurtainsPurpleGoldenline2Item
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsGreen
+  name: ce-stack-curtains
+  spawn: CECurtainsGreenItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsGreenFlower
+  name: ce-stack-curtains
+  spawn: CECurtainsGreenFlowerItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsGreenStar
+  name: ce-stack-curtains
+  spawn: CECurtainsGreenStarItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsGreenGoldenline
+  name: ce-stack-curtains
+  spawn: CECurtainsGreenGoldenlineItem
+  maxCount: 10
+
+- type: stack
+  id: CECurtainsGreenGoldenline2
+  name: ce-stack-curtains
+  spawn: CECurtainsGreenGoldenline2Item
+  maxCount: 10

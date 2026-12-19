@@ -11,3 +11,5 @@ ce-tool-quality-matter-manipulation-name = Манипуляция материе
 ce-tool-quality-matter-manipulation-tool-name = Манипулятор материи
 
 ce-voice-distortion-name = Искаженный голос
+ce-tool-quality-hand-name = Руками
+ce-tool-quality-hand-tool-name = Пустая рука

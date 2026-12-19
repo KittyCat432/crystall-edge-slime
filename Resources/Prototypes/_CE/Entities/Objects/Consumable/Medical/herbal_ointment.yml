@@ -16,9 +16,6 @@
       - state: herbbandage_3
         map: ["base"]
   - type: Appearance
-  - type: Construction
-    graph: CEHerbalOintment
-    node: ceherbalointment
   - type: CEConsumable
     delay: 2.5
     repeat: true

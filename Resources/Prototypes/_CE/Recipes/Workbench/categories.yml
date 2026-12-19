@@ -1,12 +1,4 @@
 - type: workbenchRecipeCategory
-  id: MachineCore
-  name: ce-recipe-category-machine-core
-  icon:
-    sprite: /Textures/_CE/Interface/Icons/categories.rsi
-    state: machine_core
-  priority: 180
-
-- type: workbenchRecipeCategory
   id: Tools
   name: ce-recipe-category-tool
   icon:
@@ -207,3 +199,19 @@
     sprite: /Textures/_CE/Interface/coins.rsi
     state: c
   priority: 300
+
+- type: workbenchRecipeCategory
+  id: Structures
+  name: ce-recipe-category-structures
+  icon:
+    sprite: /Textures/_CE/Interface/Icons/categories.rsi
+    state: machine_core
+  priority: 46
+
+- type: workbenchRecipeCategory
+  id: Furniture
+  name: ce-recipe-category-furniture
+  icon:
+    sprite: /Textures/_CE/Interface/Icons/categories.rsi
+    state: decoration
+  priority: 45

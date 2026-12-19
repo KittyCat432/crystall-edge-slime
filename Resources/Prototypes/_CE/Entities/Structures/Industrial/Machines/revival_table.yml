@@ -8,7 +8,7 @@
   description: A powered table that strikes whoever is strapped to it with a discharge. A healed enough corpse comes back to life, a living one gets burned.
   components:
   - type: CEPackable
-    result: CEMachineCoreRevivalTable
+    result: CERevivalTableItem
   - type: Sprite
     snapCardinals: true
     drawdepth: BelowMobs

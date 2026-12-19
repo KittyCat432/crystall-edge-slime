@@ -8,7 +8,6 @@ ce-recipe-category-armor = Броня
 ce-recipe-category-carpet = Ковры
 ce-recipe-category-wallpaper = Обои
 ce-recipe-category-clothing = Одежда
-ce-recipe-category-machine-core = Машины
 ce-recipe-category-decoration = Декор
 
 ce-trade-category-food = Продукты
@@ -27,3 +26,6 @@ ce-trade-category-accessories = Аксессуары
 ce-trade-category-toys = Игрушки
 ce-trade-category-chancellery = Канцелярия
 ce-trade-category-orders = Заказы
+
+ce-recipe-category-structures = Постройки
+ce-recipe-category-furniture = Мебель

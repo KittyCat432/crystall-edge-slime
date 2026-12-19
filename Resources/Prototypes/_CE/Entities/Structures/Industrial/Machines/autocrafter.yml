@@ -64,7 +64,7 @@
   name: melting furnace
   components:
   - type: CEPackable
-    result: CEMachineCoreMeltingFurnace
+    result: CEMeltingFurnaceItem
   - type: Sprite
     snapCardinals: true
     drawdepth: Mobs

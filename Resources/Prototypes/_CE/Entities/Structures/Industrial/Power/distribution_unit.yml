@@ -11,7 +11,7 @@
     mode: SnapgridCenter
   components:
   - type: CEPackable
-    result: CEMachineCoreDistributionUnit
+    result: CEDistributionUnitEmptyItem
   - type: PlacementReplacement
     key: pipe_big
   #- type: AmbientSound

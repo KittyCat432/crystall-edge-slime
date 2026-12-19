@@ -143,3 +143,69 @@
         moss_rock3: ""
         moss_rock4: ""
         moss_rock5: ""
+
+- type: entity
+  id: CERockSmallMarble
+  name: marble rock
+  parent: CERockSmall
+  suffix: Small
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Nature/rocks_small_marble.rsi
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+    - trigger:
+        !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          path: /Audio/Effects/break_stone.ogg
+          params:
+            volume: -6
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          CEMarbleBlock1:
+            min: 2
+            max: 3
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  id: CERockBigMarble
+  name: marble rock
+  parent: CERockBig
+  suffix: Big
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Nature/rocks_big_marble.rsi
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          path: /Audio/Effects/break_stone.ogg
+          params:
+            volume: -6
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          CEMarbleBlock1:
+            min: 5
+            max: 8
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]

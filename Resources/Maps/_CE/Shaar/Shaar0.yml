@@ -3384,7 +3384,7 @@ entities:
     - type: Transform
       parent: 1
       pos: -6.5284524,1.8476849
-- proto: CEEngineeringTable
+- proto: CEEngineeringWorkbench
   entities:
   - uid: 267
     components:

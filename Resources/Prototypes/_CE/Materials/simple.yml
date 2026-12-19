@@ -103,3 +103,12 @@
   icon: { sprite: _CE/Objects/Materials/Metals/gold_bar.rsi, state: bar_2 }
   color: "#f1a94b"
   price: 8
+
+- type: material
+  id: CEMarbleStone
+  stackEntity: CEMarbleBlock1
+  name: ce-material-marble-block
+  unit: materials-unit-chunk
+  icon: { sprite: _CE/Objects/Materials/marble_block.rsi, state: stone_2 }
+  color: "#c9ccd1"
+  price: 0.15

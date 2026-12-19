@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-4.0",
+  "copyright": "Created by TheShuEd",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "white"
+    },
+    {
+      "name": "blue"
+    },
+    {
+      "name": "red"
+    },
+    {
+      "name": "purple"
+    },
+    {
+      "name": "green"
+    },
+    {
+      "name": "flower"
+    },
+    {
+      "name": "star"
+    },
+    {
+      "name": "goldenline"
+    },
+    {
+      "name": "goldenline2"
+    }
+  ]
+}

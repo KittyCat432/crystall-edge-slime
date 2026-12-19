@@ -5,7 +5,7 @@
   description: An automated workshop that assembles tools, machine parts and machine cores.
   components:
   - type: CEPackable
-    result: CEMachineCoreAssemblyShop
+    result: CEAssemblyShopItem
   - type: Sprite
     snapCardinals: true
     drawdepth: Mobs

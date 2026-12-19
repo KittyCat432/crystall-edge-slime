@@ -2392,7 +2392,7 @@ entities:
     - type: Transform
       parent: 1
       pos: 4.5,-8.5
-- proto: CEEngineeringTable
+- proto: CEEngineeringWorkbench
   entities:
   - uid: 67
     components:

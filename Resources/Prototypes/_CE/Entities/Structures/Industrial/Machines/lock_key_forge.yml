@@ -14,7 +14,7 @@
         type: StorageBoundUserInterface
   - type: CELockKeyForge
   - type: CEPackable
-    result: CEMachineCoreKeyForge
+    result: CEKeyForgeItem
   - type: CEWorkbench
     recipeTags:
     - CERecipeKeyForge

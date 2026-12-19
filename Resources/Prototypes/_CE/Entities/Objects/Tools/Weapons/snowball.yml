@@ -46,9 +46,6 @@
     damage:
       types:
         Blunt: 1
-  - type: Construction
-    graph: CESnowball
-    node: ball
   - type: Damageable
   - type: Injurable
   - type: Destructible

@@ -24,9 +24,9 @@
   parent: CEBaseWallmountPainting
   description: A bizarre skull painting. Depressing.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingSkull
-    node: placed
+  - type: CEPackable
+    result: CEPaintingSkullItem
+    qualities: [ Prying ]
   - type: Sprite
     state: skull
 
@@ -36,9 +36,9 @@
   parent: CEBaseWallmountPainting
   description: A nicely drawn candle in a frame.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingCandle
-    node: placed
+  - type: CEPackable
+    result: CEPaintingCandleItem
+    qualities: [ Prying ]
   - type: Sprite
     state: candle
 
@@ -48,9 +48,9 @@
   parent: CEBaseWallmountPainting
   description: The painting depicts a woman with a mysterious smile.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingWoman
-    node: placed
+  - type: CEPackable
+    result: CEPaintingWomanItem
+    qualities: [ Prying ]
   - type: Sprite
     state: woman
 
@@ -60,9 +60,9 @@
   parent: CEBaseWallmountPainting
   description: A drawing of a nun with a halo over her head. This is how you can feel the holiness of the picture.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingSaint
-    node: placed
+  - type: CEPackable
+    result: CEPaintingSaintItem
+    qualities: [ Prying ]
   - type: Sprite
     state: saint
   - type: Destructible
@@ -80,9 +80,9 @@
   parent: CEBaseWallmountPainting
   description: A painting of a flower meadow, stretching to the horizon.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingAelyta
-    node: placed
+  - type: CEPackable
+    result: CEPaintingAelytaItem
+    qualities: [ Prying ]
   - type: Sprite
     state: aelyta
 
@@ -92,9 +92,9 @@
   parent: CEBaseWallmountPainting
   description: Portrait of a prosperous carcat
   components:
-  - type: Construction
-    graph: CEWallmountPaintingCarcat
-    node: placed
+  - type: CEPackable
+    result: CEPaintingCarcatItem
+    qualities: [ Prying ]
   - type: Sprite
     state: carcat
 
@@ -104,9 +104,9 @@
   parent: CEBaseWallmountPainting
   description: Abstract drawing of fire. Doesn't warm up.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingFire
-    node: placed
+  - type: CEPackable
+    result: CEPaintingFireItem
+    qualities: [ Prying ]
   - type: Sprite
     state: fire
 
@@ -116,9 +116,9 @@
   parent: CEBaseWallmountPainting
   description: A painting of a fishing scene capturing the moment of the catch.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingFishing
-    node: placed
+  - type: CEPackable
+    result: CEPaintingFishingItem
+    qualities: [ Prying ]
   - type: Sprite
     state: fishing
 
@@ -128,9 +128,9 @@
   parent: CEBaseWallmountPainting
   description: A painting of a two-legged fish. A fish of dreams.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingFlem
-    node: placed
+  - type: CEPackable
+    result: CEPaintingFlemItem
+    qualities: [ Prying ]
   - type: Sprite
     state: flem
 
@@ -140,9 +140,9 @@
   parent: CEBaseWallmountPainting
   description: Abstract drawing of freezing. Cool to the touch.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingFroze
-    node: placed
+  - type: CEPackable
+    result: CEPaintingFrozeItem
+    qualities: [ Prying ]
   - type: Sprite
     state: froze
 
@@ -152,9 +152,9 @@
   parent: CEBaseWallmountPainting
   description: A portrait of a goblin. A good goblin.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingLootgob
-    node: placed
+  - type: CEPackable
+    result: CEPaintingLootgobItem
+    qualities: [ Prying ]
   - type: Sprite
     state: lootgob
 
@@ -164,9 +164,9 @@
   parent: CEBaseWallmountPainting
   description: A painting dedicated to Lumera. A free interpretation by an unknown artist.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingLumera
-    node: placed
+  - type: CEPackable
+    result: CEPaintingLumeraItem
+    qualities: [ Prying ]
   - type: Sprite
     state: lumera
 
@@ -176,9 +176,9 @@
   parent: CEBaseWallmountPainting
   description: Portrait of Sir Armorratus. The envious call him a mouse.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingArmorratus
-    node: placed
+  - type: CEPackable
+    result: CEPaintingArmorratusItem
+    qualities: [ Prying ]
   - type: Sprite
     state: armorattus
 
@@ -188,9 +188,9 @@
   parent: CEBaseWallmountPainting
   description: A drawing of a hedgehog in a chef's hat. An unusual combination.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingHedgehog
-    node: placed
+  - type: CEPackable
+    result: CEPaintingHedgehogItem
+    qualities: [ Prying ]
   - type: Sprite
     state: ezik
 
@@ -200,9 +200,9 @@
   parent: CEBaseWallmountPainting
   description: A painting depicting a battle scene of pot warriors.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingFight
-    node: placed
+  - type: CEPackable
+    result: CEPaintingFightItem
+    qualities: [ Prying ]
   - type: Sprite
     state: fight
 
@@ -212,9 +212,9 @@
   parent: CEBaseWallmountPainting
   description: A portrait of a gnome. Few have ever seen them in the flesh.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingGnome
-    node: placed
+  - type: CEPackable
+    result: CEPaintingGnomeItem
+    qualities: [ Prying ]
   - type: Sprite
     state: gnome
 
@@ -224,9 +224,9 @@
   parent: CEBaseWallmountPainting
   description: A painting of a goblin with a stately nose.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingGoblin
-    node: placed
+  - type: CEPackable
+    result: CEPaintingGoblinItem
+    qualities: [ Prying ]
   - type: Sprite
     state: goblin
 
@@ -236,9 +236,9 @@
   parent: CEBaseWallmountPainting
   description: A painting of a monster lurking in the shadows.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingLurker
-    node: placed
+  - type: CEPackable
+    result: CEPaintingLurkerItem
+    qualities: [ Prying ]
   - type: Sprite
     state: lurker
 
@@ -248,9 +248,9 @@
   parent: CEBaseWallmountPainting
   description: A drawing of a mouse made from food.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingOmsoyk
-    node: placed
+  - type: CEPackable
+    result: CEPaintingOmsoykItem
+    qualities: [ Prying ]
   - type: Sprite
     state: omsoyk
 
@@ -260,9 +260,9 @@
   parent: CEBaseWallmountPainting
   description: A painting of rain. One feels a sense of coziness.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingRain
-    node: placed
+  - type: CEPackable
+    result: CEPaintingRainItem
+    qualities: [ Prying ]
   - type: Sprite
     state: rain
 
@@ -272,9 +272,9 @@
   parent: CEBaseWallmountPainting
   description: A painting of a goblin bathing in a mountain of gold.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingRich
-    node: placed
+  - type: CEPackable
+    result: CEPaintingRichItem
+    qualities: [ Prying ]
   - type: Sprite
     state: rich
 
@@ -284,9 +284,9 @@
   parent: CEBaseWallmountPainting
   description: Portrait of one of the former architects of the city.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingViator
-    node: placed
+  - type: CEPackable
+    result: CEPaintingViatorItem
+    qualities: [ Prying ]
   - type: Sprite
     state: viator
 
@@ -296,9 +296,9 @@
   parent: CEBaseWallmountPainting
   description: A painting of a peasant with pitchforks.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingPitchforks
-    node: placed
+  - type: CEPackable
+    result: CEPaintingPitchforksItem
+    qualities: [ Prying ]
   - type: Sprite
     state: pitchforks
 
@@ -308,9 +308,9 @@
   parent: CEBaseWallmountPainting
   description: A painting of a potted soldier.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingPot
-    node: placed
+  - type: CEPackable
+    result: CEPaintingPotItem
+    qualities: [ Prying ]
   - type: Sprite
     state: pot
 
@@ -320,9 +320,9 @@
   parent: CEBaseWallmountPainting
   description: The painting is likely a squid. A breath of the new movement.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingSquid
-    node: placed
+  - type: CEPackable
+    result: CEPaintingSquidItem
+    qualities: [ Prying ]
   - type: Sprite
     state: squid
 
@@ -332,9 +332,9 @@
   parent: CEBaseWallmountPainting
   description: A painting of a sunset. Once, long ago, the sky was cloaked in blood.
   components:
-  - type: Construction
-    graph: CEWallmountPaintingSunset
-    node: placed
+  - type: CEPackable
+    result: CEPaintingSunsetItem
+    qualities: [ Prying ]
   - type: Sprite
     state: sunset
 

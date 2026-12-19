@@ -4,87 +4,7 @@
   tag: CERecipeAssemblyShop
   workbench: CEAssemblyShop
 
-#MARK: Materials
-
-- type: workbenchRecipe
-  id: IronRod1
-  parent: BaseAssemblyShopRecipe
-  category: Materials
-  craftTime: 2.5
-  requirements:
-  - !type:MaterialResource
-    material: CEIron
-    count: 10
-  result: CEIronRod1
-  resultCount: 5
-
-- type: workbenchRecipe
-  id: BrassRod1
-  parent: BaseAssemblyShopRecipe
-  category: Materials
-  craftTime: 2.5
-  requirements:
-  - !type:MaterialResource
-    material: CEBrass
-    count: 10
-  result: CEBrassRod1
-  resultCount: 5
-
-- type: workbenchRecipe
-  id: MachinePartCoalDiffuser
-  parent: BaseAssemblyShopRecipe
-  category: Materials
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEIronRod
-    count: 5
-  - !type:StackResource
-    stack: CECoal
-    count: 3
-  - !type:StackResource
-    stack: CEGlass
-    count: 2
-  result: CEMachinePartCoalDiffuser1
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachinePartEnergyLine1
-  parent: BaseAssemblyShopRecipe
-  category: Materials
-  craftTime: 2.0
-  requirements:
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 3
-  - !type:StackResource
-    stack: CEIronRod
-    count: 2
-  result: CEMachinePartEnergyLine1
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: EnergyCrystalCell
-  parent: BaseAssemblyShopRecipe
-  category: Materials
-  craftTime: 1.0
-  requirements:
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalShard
-    count: 1
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 1
-  result: CEEnergyCrystalCell
-  resultCount: 1
-
-#MARK: Tools
+# MARK: Tools
 
 - type: workbenchRecipe
   id: MediumBrassPipe15
@@ -407,513 +327,6 @@
   result: CEThirdArmModuleManipulation
   resultCount: 1
 
-#MARK: Machine cores
-
-- type: workbenchRecipe
-  id: MachineCoreMeltingFurnace
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:StackResource
-    stack: CEMachinePartCoalDiffuser
-    count: 2
-  - !type:StackResource
-    stack: CEIronBar
-    count: 1
-  result: CEMachineCoreMeltingFurnace
-  preview: CEMeltingFurnace
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreKeyForge
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 4
-  - !type:StackResource
-    stack: CEIronBar
-    count: 3
-  result: CEMachineCoreKeyForge
-  preview: CEKeyForge
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreGeneratorMagicCapacitor
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 1
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 5
-  - !type:StackResource
-    stack: CEIronSheet
-    count: 3
-  - !type:StackResource
-    stack: CEMachinePartCoalDiffuser
-    count: 2
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 1
-  result: CEMachineCoreGeneratorMagicCapacitor
-  preview: CEGeneratorMagicCapacitor
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreEnergyExtractor
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 2
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 2
-  result: CEMachineCoreEnergyExtractor
-  preview: CEEnergyExtractor
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreRecycler
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 1
-  - !type:StackResource
-    stack: CEIronRod
-    count: 18
-  result: CEMachineCoreRecycler
-  preview: CERecycler
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreDrill
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 1
-  - !type:StackResource
-    stack: CEIronRod
-    count: 18
-  result: CEMachineCoreDrill
-  preview: CEDrill
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreIndustrialPress
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 1
-  - !type:StackResource
-    stack: CEIronBar
-    count: 10
-  result: CEMachineCoreIndustrialPress
-  preview: CEIndustrialPress
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreAssemblyShop
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 1
-  - !type:StackResource
-    stack: CEIronBar
-    count: 10
-  result: CEMachineCoreAssemblyShop
-  preview: CEAssemblyShop
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreEngineeringTable
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 4
-  - !type:StackResource
-    stack: CEIronBar
-    count: 5
-  result: CEMachineCoreEngineeringTable
-  preview: CEEngineeringTable
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreDispenser
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 3
-  - !type:StackResource
-    stack: CEIronRod
-    count: 5
-  result: CEMachineCoreDispenser
-  preview: CEDispenser
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreDrillAdvanced
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 3.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 9
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 2
-  - !type:StackResource
-    stack: CEIronRod
-    count: 25
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 2
-  result: CEMachineCoreDrillAdvanced
-  preview: CEDrillAdvanced
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreCharger
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 3
-  result: CEMachineCoreCharger
-  preview: CECharger
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreMurkShieldGenerator
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 3
-  result: CEMachineCoreMurkShieldGenerator
-  preview: CEMurkShieldGenerator
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreAccumulatorVessel
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:StackResource
-    stack: CEGlass
-    count: 10
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 6
-  result: CEMachineCoreAccumulatorVessel
-  preview: CEAccumulatorVesselEmpty
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreRevivalTable
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 3.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 9
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 2
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 6
-  result: CEMachineCoreRevivalTable
-  preview: CERevivalTable
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreDistributionUnit
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 4
-  - !type:StackResource
-    stack: CEGlass
-    count: 5
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 3
-  result: CEMachineCoreDistributionUnit
-  preview: CEDistributionUnitEmpty
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreMapProjector
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 1
-  - !type:StackResource
-    stack: CEGlass
-    count: 5
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 1
-  result: CEMachineCoreMapProjector
-  preview: CEMapProjector
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreGridProjector
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.5
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 1
-  - !type:StackResource
-    stack: CEGlass
-    count: 5
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 3
-  - !type:StackResource
-    stack: CEIronSheet
-    count: 3
-  result: CEMachineCoreGridProjector
-  preview: CEPowerGridProjector
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCorePulseProjector
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.5
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 1
-  - !type:StackResource
-    stack: CEGlass
-    count: 5
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 2
-  result: CEMachineCorePulseProjector
-  preview: CEPulseProjector
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreResidentRegistry
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.5
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 6
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 1
-  - !type:StackResource
-    stack: CEGlass
-    count: 5
-  - !type:StackResource
-    stack: CEMachinePartEnergyLine
-    count: 2
-  result: CEMachineCoreResidentRegistry
-  preview: CEResidentRegistry
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreMailbox
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.5
-  requirements:
-  - !type:StackResource
-    stack: CEIronBar
-    count: 2
-  - !type:StackResource
-    stack: CEWood
-    count: 3
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 1
-  result: CEMachineCoreMailbox
-  preview: CEMailbox
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreAccountingDesk
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.5
-  requirements:
-  - !type:StackResource
-    stack: CEIronBar
-    count: 2
-  - !type:StackResource
-    stack: CEWood
-    count: 3
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 1
-  - !type:ProtoIdResource
-    protoId: CEPaper
-    count: 2
-  result: CEMachineCoreAccountingDesk
-  preview: CEAccountingDesk
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: TradeShowcase
-  parent: BaseAssemblyShopRecipe
-  category: Tools
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEIronSheet
-    count: 5
-  - !type:StackResource
-    stack: CEBrassRod
-    count: 2
-  - !type:StackResource
-    stack: CEGlass
-    count: 4
-  result: CETradeShowcase
-  resultCount: 1
-
 - type: workbenchRecipe
   id: SolutionNormalizer
   parent: BaseAssemblyShopRecipe
@@ -1016,7 +429,25 @@
   result: CEFunnelItem
   resultCount: 1
 
-#MARK: Melee
+- type: workbenchRecipe
+  id: AlchemyBomb
+  parent: BaseAssemblyShopRecipe
+  category: Tools
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEGlass
+    count: 1
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 1
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 1
+  result: CEVialAlchemyBomb
+  resultCount: 1
+
+# MARK: Weapon
 
 - type: workbenchRecipe
   id: WeaponDaggerIron
@@ -1237,8 +668,6 @@
   result: CEWeaponTowerShieldWooden
   resultCount: 1
 
-#MARK: Ranged
-
 - type: workbenchRecipe
   id: WeaponBowCombat
   parent: BaseAssemblyShopRecipe
@@ -1284,8 +713,6 @@
   result: CEBola
   resultCount: 1
 
-#MARK: Ammunition
-
 - type: workbenchRecipe
   id: ArrowIron
   parent: BaseAssemblyShopRecipe
@@ -1313,7 +740,595 @@
   result: CECrossboltIron
   resultCount: 5
 
-#MARK: Decoration
+# MARK: Materials
+
+- type: workbenchRecipe
+  id: IronRod1
+  parent: BaseAssemblyShopRecipe
+  category: Materials
+  craftTime: 2.5
+  requirements:
+  - !type:MaterialResource
+    material: CEIron
+    count: 10
+  result: CEIronRod1
+  resultCount: 5
+
+- type: workbenchRecipe
+  id: BrassRod1
+  parent: BaseAssemblyShopRecipe
+  category: Materials
+  craftTime: 2.5
+  requirements:
+  - !type:MaterialResource
+    material: CEBrass
+    count: 10
+  result: CEBrassRod1
+  resultCount: 5
+
+- type: workbenchRecipe
+  id: MachinePartCoalDiffuser
+  parent: BaseAssemblyShopRecipe
+  category: Materials
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEIronRod
+    count: 5
+  - !type:StackResource
+    stack: CECoal
+    count: 3
+  - !type:StackResource
+    stack: CEGlass
+    count: 2
+  result: CEMachinePartCoalDiffuser1
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachinePartEnergyLine1
+  parent: BaseAssemblyShopRecipe
+  category: Materials
+  craftTime: 2.0
+  requirements:
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 3
+  - !type:StackResource
+    stack: CEIronRod
+    count: 2
+  result: CEMachinePartEnergyLine1
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: EnergyCrystalCell
+  parent: BaseAssemblyShopRecipe
+  category: Materials
+  craftTime: 1.0
+  requirements:
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalShard
+    count: 1
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 1
+  result: CEEnergyCrystalCell
+  resultCount: 1
+
+# MARK: Structures
+
+- type: workbenchRecipe
+  id: MachineCoreMeltingFurnace
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:StackResource
+    stack: CEMachinePartCoalDiffuser
+    count: 2
+  - !type:StackResource
+    stack: CEIronBar
+    count: 1
+  result: CEMeltingFurnaceItem
+  preview: CEMeltingFurnace
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreKeyForge
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 4
+  - !type:StackResource
+    stack: CEIronBar
+    count: 3
+  result: CEKeyForgeItem
+  preview: CEKeyForge
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreGeneratorMagicCapacitor
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 1
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 5
+  - !type:StackResource
+    stack: CEIronSheet
+    count: 3
+  - !type:StackResource
+    stack: CEMachinePartCoalDiffuser
+    count: 2
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 1
+  result: CEGeneratorMagicCapacitorItem
+  preview: CEGeneratorMagicCapacitor
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreEnergyExtractor
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 2
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 2
+  result: CEEnergyExtractorItem
+  preview: CEEnergyExtractor
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreRecycler
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 1
+  - !type:StackResource
+    stack: CEIronRod
+    count: 18
+  result: CERecyclerItem
+  preview: CERecycler
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreDrill
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 1
+  - !type:StackResource
+    stack: CEIronRod
+    count: 18
+  result: CEDrillItem
+  preview: CEDrill
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreIndustrialPress
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 1
+  - !type:StackResource
+    stack: CEIronBar
+    count: 10
+  result: CEIndustrialPressItem
+  preview: CEIndustrialPress
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreAssemblyShop
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 1
+  - !type:StackResource
+    stack: CEIronBar
+    count: 10
+  result: CEAssemblyShopItem
+  preview: CEAssemblyShop
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreEngineeringWorkbench
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 4
+  - !type:StackResource
+    stack: CEIronBar
+    count: 5
+  result: CEEngineeringWorkbenchItem
+  preview: CEEngineeringWorkbench
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreDispenser
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 3
+  - !type:StackResource
+    stack: CEIronRod
+    count: 5
+  result: CEDispenserItem
+  preview: CEDispenser
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreDrillAdvanced
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 3.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 9
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 2
+  - !type:StackResource
+    stack: CEIronRod
+    count: 25
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 2
+  result: CEDrillAdvancedItem
+  preview: CEDrillAdvanced
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreCharger
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 3
+  result: CEChargerItem
+  preview: CECharger
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreMurkShieldGenerator
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 3
+  result: CEMurkShieldGeneratorItem
+  preview: CEMurkShieldGenerator
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreAccumulatorVessel
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:StackResource
+    stack: CEGlass
+    count: 10
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 6
+  result: CEAccumulatorVesselEmptyItem
+  preview: CEAccumulatorVesselEmpty
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreRevivalTable
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 3.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 9
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 2
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 6
+  result: CERevivalTableItem
+  preview: CERevivalTable
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreDistributionUnit
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 4
+  - !type:StackResource
+    stack: CEGlass
+    count: 5
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 3
+  result: CEDistributionUnitEmptyItem
+  preview: CEDistributionUnitEmpty
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreMapProjector
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 1
+  - !type:StackResource
+    stack: CEGlass
+    count: 5
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 1
+  result: CEMapProjectorItem
+  preview: CEMapProjector
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreGridProjector
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.5
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 1
+  - !type:StackResource
+    stack: CEGlass
+    count: 5
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 3
+  - !type:StackResource
+    stack: CEIronSheet
+    count: 3
+  result: CEPowerGridProjectorItem
+  preview: CEPowerGridProjector
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCorePulseProjector
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.5
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 1
+  - !type:StackResource
+    stack: CEGlass
+    count: 5
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 2
+  result: CEPulseProjectorItem
+  preview: CEPulseProjector
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreResidentRegistry
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.5
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 6
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 1
+  - !type:StackResource
+    stack: CEGlass
+    count: 5
+  - !type:StackResource
+    stack: CEMachinePartEnergyLine
+    count: 2
+  result: CEResidentRegistryItem
+  preview: CEResidentRegistry
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreMailbox
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.5
+  requirements:
+  - !type:StackResource
+    stack: CEIronBar
+    count: 2
+  - !type:StackResource
+    stack: CEWood
+    count: 3
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 1
+  result: CEMailboxItem
+  preview: CEMailbox
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreAccountingDesk
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.5
+  requirements:
+  - !type:StackResource
+    stack: CEIronBar
+    count: 2
+  - !type:StackResource
+    stack: CEWood
+    count: 3
+  - !type:ProtoIdResource
+    protoId: CEEnergyCrystalCell
+    count: 1
+  - !type:ProtoIdResource
+    protoId: CEPaper
+    count: 2
+  result: CEAccountingDeskItem
+  preview: CEAccountingDesk
+  resultCount: 1
+
+- type: workbenchRecipe
+  id: MachineCoreReagentSprayer
+  parent: BaseAssemblyShopRecipe
+  category: Structures
+  craftTime: 2.0
+  requirements:
+  - !type:StackResource
+    stack: CEBrassBar
+    count: 2
+  - !type:StackResource
+    stack: CEBrassSheet
+    count: 3
+  - !type:StackResource
+    stack: CEIronRod
+    count: 5
+  result: CEReagentSprayerItem
+  preview: CEReagentSprayer
+  resultCount: 1
+
+# MARK: Decoration
 
 - type: workbenchRecipe
   id: WallLightOrange
@@ -1464,40 +1479,3 @@
     count: 1
   result: CEWallmountGarlandGreenGoldItem
   resultCount: 2
-
-- type: workbenchRecipe
-  id: AlchemyBomb
-  parent: BaseAssemblyShopRecipe
-  category: Tools
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEGlass
-    count: 1
-  - !type:ProtoIdResource
-    protoId: CEEnergyCrystalCell
-    count: 1
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 1
-  result: CEVialAlchemyBomb
-  resultCount: 1
-
-- type: workbenchRecipe
-  id: MachineCoreReagentSprayer
-  parent: BaseAssemblyShopRecipe
-  category: MachineCore
-  craftTime: 2.0
-  requirements:
-  - !type:StackResource
-    stack: CEBrassBar
-    count: 2
-  - !type:StackResource
-    stack: CEBrassSheet
-    count: 3
-  - !type:StackResource
-    stack: CEIronRod
-    count: 5
-  result: CEMachineCoreReagentSprayer
-  preview: CEReagentSprayer
-  resultCount: 1

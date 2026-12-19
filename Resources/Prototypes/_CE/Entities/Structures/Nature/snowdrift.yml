@@ -84,7 +84,13 @@
         params:
           variation: 0.250
           volume: 15
-  - type: Construction
-    graph: CESnowdrift
-    node: start
+  - type: Clickable
+  - type: InteractionOutline
+  - type: CEPackable
+    result: CESnowBlock1
+    count: 3
+    qualities: [ CEShovel, CEHand ]
+    delay: 0.5
+    effect: CESnowEffect
+    sound: /Audio/_CE/Effects/snowball.ogg
 

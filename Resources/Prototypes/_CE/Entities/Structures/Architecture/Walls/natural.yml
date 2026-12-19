@@ -257,8 +257,40 @@
             max: 3
       - !type:DoActsBehavior
         acts: ["Destruction"]
-  - type: Construction
-    graph: CEWallSnow
-    node: CEWallSnow
   - type: CEGridStabilitySupport
     supportStrength: 4
+
+- type: entity
+  id: CEWallMarbleStone
+  name: marble
+  parent: CEWallStone
+  description: A wall of natural white marble.
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Architecture/Walls/marble_stone.rsi
+  - type: Icon
+    sprite: _CE/Structures/Architecture/Walls/marble_stone.rsi
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          path: /Audio/Effects/break_stone.ogg
+          params:
+            volume: -6
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          CEMarbleBlock1:
+            min: 3
+            max: 5
+      - !type:DoActsBehavior
+        acts: ["Destruction"]

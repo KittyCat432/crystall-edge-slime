@@ -73,6 +73,7 @@ ce-tiles-stonebricks-small-circles = пол с малой круглой кам�
 
 ce-tiles-marble-bricks = мраморный кирпичный пол
 ce-tiles-marble-big = пол из больших мраморных плит
+ce-tiles-stone-marble = пол мраморной пещеры
 
 ce-floor-tile-examine = Можно установить как [color=#FFFF00]{$tileName}[/color] поверх [color=#FFFF00]{$baseName}[/color]
 ce-floor-tile-wrong-turf = Нельзя установить здесь.

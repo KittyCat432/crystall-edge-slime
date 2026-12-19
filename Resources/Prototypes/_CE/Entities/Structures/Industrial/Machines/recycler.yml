@@ -11,7 +11,7 @@
     mode: SnapgridCenter
   components:
   - type: CEPackable
-    result: CEMachineCoreRecycler
+    result: CERecyclerItem
   - type: AmbientSound
     enabled: false
     volume: -14

@@ -14,9 +14,6 @@
       - state: wooden1
         map: ["base"]
   - type: Appearance
-  - type: Construction
-    graph: CEWoodenLadderItem
-    node: CEWoodenLadderItem
   - type: Stack
     stackType: CEWoodenLadder
     count: 1
@@ -25,6 +22,8 @@
     - wooden1
     - wooden2
     - wooden3
+  - type: StackPrice
+    price: 1.2
   - type: CEPlaceable
     prototype: CEWoodenLadder
     allowPlaceBelow: true

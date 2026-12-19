@@ -11,7 +11,7 @@
     mode: SnapgridCenter
   components:
   - type: CEPackable
-    result: CEMachineCoreReagentSprayer
+    result: CEReagentSprayerItem
   - type: Transform
     anchored: true
     noRot: false

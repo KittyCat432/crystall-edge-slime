@@ -1,0 +1,972 @@
+- type: workbenchRecipe
+  id: BaseSewingRecipe
+  abstract: true
+  tag: CERecipeSewing
+  workbench: CESewingWorkbench
+
+# MARK: Tools
+
+- type: workbenchRecipe
+  id: Gauze
+  parent: BaseSewingRecipe
+  category: Tools
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 2
+  result: CEGauze1
+  resultCount: 3
+
+# MARK: Furniture
+
+- type: workbenchRecipe
+  id: CurtainsWhite
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsWhiteItem
+
+- type: workbenchRecipe
+  id: CurtainsWhiteFlower
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsWhiteFlowerItem
+
+- type: workbenchRecipe
+  id: CurtainsWhiteStar
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsWhiteStarItem
+
+- type: workbenchRecipe
+  id: CurtainsWhiteGoldenline
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsWhiteGoldenlineItem
+
+- type: workbenchRecipe
+  id: CurtainsWhiteGoldenline2
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsWhiteGoldenline2Item
+
+- type: workbenchRecipe
+  id: CurtainsBlue
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsBlueItem
+
+- type: workbenchRecipe
+  id: CurtainsBlueFlower
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsBlueFlowerItem
+
+- type: workbenchRecipe
+  id: CurtainsBlueStar
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsBlueStarItem
+
+- type: workbenchRecipe
+  id: CurtainsBlueGoldenline
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsBlueGoldenlineItem
+
+- type: workbenchRecipe
+  id: CurtainsBlueGoldenline2
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsBlueGoldenline2Item
+
+- type: workbenchRecipe
+  id: CurtainsRed
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsRedItem
+
+- type: workbenchRecipe
+  id: CurtainsRedFlower
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsRedFlowerItem
+
+- type: workbenchRecipe
+  id: CurtainsRedStar
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsRedStarItem
+
+- type: workbenchRecipe
+  id: CurtainsRedGoldenline
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsRedGoldenlineItem
+
+- type: workbenchRecipe
+  id: CurtainsRedGoldenline2
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsRedGoldenline2Item
+
+- type: workbenchRecipe
+  id: CurtainsPurple
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsPurpleItem
+
+- type: workbenchRecipe
+  id: CurtainsPurpleFlower
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsPurpleFlowerItem
+
+- type: workbenchRecipe
+  id: CurtainsPurpleStar
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsPurpleStarItem
+
+- type: workbenchRecipe
+  id: CurtainsPurpleGoldenline
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsPurpleGoldenlineItem
+
+- type: workbenchRecipe
+  id: CurtainsPurpleGoldenline2
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsPurpleGoldenline2Item
+
+- type: workbenchRecipe
+  id: CurtainsGreen
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsGreenItem
+
+- type: workbenchRecipe
+  id: CurtainsGreenFlower
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsGreenFlowerItem
+
+- type: workbenchRecipe
+  id: CurtainsGreenStar
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsGreenStarItem
+
+- type: workbenchRecipe
+  id: CurtainsGreenGoldenline
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsGreenGoldenlineItem
+
+- type: workbenchRecipe
+  id: CurtainsGreenGoldenline2
+  parent: BaseSewingRecipe
+  category: Furniture
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CECurtainsGreenGoldenline2Item
+
+# MARK: Carpet
+
+- type: workbenchRecipe
+  id: FloorCarpetBlue
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemBlue1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetRed
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemRed1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetPurple
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemPurple1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetBlack
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemBlack1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselScarletGold
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselScarletGold1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetCrimsonCopper
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemCrimsonCopper1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselWineTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselWineTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselTerracottaTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselTerracottaTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetOchreTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemOchreTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselOliveTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselOliveTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetMossCopper
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemMossCopper1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetMossTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemMossTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetEmeraldTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemEmeraldTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselEmeraldGold
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselEmeraldGold1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetPineCopper
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemPineCopper1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselPineTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselPineTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTealTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTealTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselTealGold
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselTealGold1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetSeaSilver
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemSeaSilver1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselSeaContrast
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselSeaContrast1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselAzureTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselAzureTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselAzureGold
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselAzureGold1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselRoyalBlueTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselRoyalBlueTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselIndigoTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselIndigoTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselIndigoGold
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselIndigoGold1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetPlumCopper
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemPlumCopper1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselPlumTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselPlumTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetChocolateGold
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemChocolateGold1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselIvoryTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselIvoryTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselAshTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselAshTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetCoalTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemCoalTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: FloorCarpetTasselCoalTonal
+  parent: BaseSewingRecipe
+  category: Carpet
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEFloorCarpetItemTasselCoalTonal1
+  resultCount: 6
+
+# MARK: Wallpaper
+
+- type: workbenchRecipe
+  id: WallpaperPurple
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPurple1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperYellowVerticalLines
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemYellowVerticalLines1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperBlack
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemBlack1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainCrimsonWood
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainCrimsonWood1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainWineWood
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainWineWood1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperOrnateRoseTonal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemOrnateRoseTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainTerracottaTonal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainTerracottaTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainOchreWood
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainOchreWood1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperOrnateOliveTonal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemOrnateOliveTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainSageTonal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainSageTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperOrnateMossTonal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemOrnateMossTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainEmeraldWood
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainEmeraldWood1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperOrnatePineGold
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemOrnatePineGold1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainSeaWood
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainSeaWood1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainPowderTonal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainPowderTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainAzureWood
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainAzureWood1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperOrnateRoyalTonal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemOrnateRoyalTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperOrnateIndigoTonal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemOrnateIndigoTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainChocolateTonal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainChocolateTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainSandWood
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainSandWood1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperOrnateIvoryTonal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemOrnateIvoryTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperPlainAshTonal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemPlainAshTonal1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperStripesSandTerracotta
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemStripesSandTerracotta1
+  resultCount: 6
+
+- type: workbenchRecipe
+  id: WallpaperStripesAshTeal
+  parent: BaseSewingRecipe
+  category: Wallpaper
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CECloth
+    count: 1
+  result: CEWallpaperItemStripesAshTeal1
+  resultCount: 6

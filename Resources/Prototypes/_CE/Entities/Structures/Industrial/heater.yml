@@ -9,7 +9,7 @@
   description: a mechanism that converts energy into a controlled burning flame
   components:
   - type: CEPackable
-    result: CEMachineCoreHeater
+    result: CEHeaterItem
   - type: AmbientSound
     enabled: false
     volume: -8

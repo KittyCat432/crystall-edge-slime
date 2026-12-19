@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-4.0",
+  "copyright": "Blue, Red and White by Jaraten. Purple, Green, Flower, Star, Goldenline by Dinazewwr",
+  "size": {
+    "x": 32,
+    "y": 96
+  },
+  "states": [
+    {
+      "name": "open",
+      "directions": 4
+    },
+    {
+      "name": "closed",
+      "directions": 4
+    }
+  ]
+}

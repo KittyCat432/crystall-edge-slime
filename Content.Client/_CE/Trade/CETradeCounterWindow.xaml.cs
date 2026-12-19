@@ -493,7 +493,7 @@ public sealed partial class CETradeCounterWindow : FancyWindow
             // A single reward is shown as the offer's preview, e.g. the machine instead of its core.
             var preview = offer.Reward.Count == 1 ? offer.Preview ?? reward.GetPreview() : reward.GetPreview();
             var icon = EntityIcon(preview, 1);
-            GetBox.AddChild(ItemRow(icon, reward.GetName(_prototype, _count)));
+            GetBox.AddChild(ItemRow(icon, _trade.GetRewardName(offer.Preview, offer.Reward, reward, _count)));
         }
 
         if (entry.Receive > 0)

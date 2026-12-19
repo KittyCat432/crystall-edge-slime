@@ -135,7 +135,17 @@
   id: BuyTradeShowcase
   list: General
   category: Tools
+  preview: CETradeShowcase
   stock: 3
   reward:
   - !type:CETradeSpawnReward
-    proto: CETradeShowcase
+    proto: CETradeShowcaseItem
+
+- type: tradeOffer
+  id: BuyMachineCoreWorkbench
+  list: General
+  category: Tools
+  preview: CEWorkbench
+  reward:
+  - !type:CETradeSpawnReward
+    proto: CEWorkbenchItem

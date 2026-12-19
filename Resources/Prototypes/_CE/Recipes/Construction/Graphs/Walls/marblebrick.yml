@@ -9,7 +9,7 @@
             - !type:SnapToGrid
               southRotation: true
           steps:
-            - material: CEStone
+            - material: CEMarbleStone
               amount: 2
               doAfter: 3
 
@@ -19,7 +19,7 @@
         - to: start
           completed:
             - !type:SpawnPrototype
-              prototype: CEStoneBlock1
+              prototype: CEMarbleBlock1
               amount: 2
             - !type:DeleteEntity {}
           steps:
@@ -27,7 +27,7 @@
               doAfter: 4
         - to: CEWallMarbleBrick
           steps:
-            - material: CEStone
+            - material: CEMarbleStone
               amount: 2
               doAfter: 3
 
@@ -40,6 +40,6 @@
               doAfter: 3
           completed:
             - !type:SpawnPrototype
-              prototype: CEStoneBlock1
+              prototype: CEMarbleBlock1
               amount: 2
 

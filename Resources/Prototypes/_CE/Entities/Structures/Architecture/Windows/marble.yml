@@ -1,0 +1,64 @@
+- type: entity
+  id: CEWindowFrameMarbleBrick
+  name: marble brick window frame
+  parent:
+  - CEBaseWindowFrame
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Architecture/Windows/marble_frame.rsi
+  - type: Icon
+    sprite: _CE/Structures/Architecture/Windows/marble_frame.rsi
+  - type: Damageable
+    damageModifierSet: Rock #TODO
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          CEMarbleBlock1:
+            min: 1
+            max: 2
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Construction
+    graph: CEWindowMarbleBrick
+    node: CEWindowFrameMarbleBrick
+
+- type: entity
+  id: CEWindowMarbleBrick
+  parent:
+  - CEWindowBase
+  name: marble brick window
+  description: A marble brick wall with a glass window in it.
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Architecture/Windows/marble.rsi
+  - type: Icon
+    sprite: _CE/Structures/Architecture/Windows/marble.rsi
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WindowShatter
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          CEGlassShard:
+            min: 1
+            max: 2
+      - !type:ChangeConstructionNodeBehavior
+        node: CEWindowFrameMarbleBrick
+  - type: Construction
+    graph: CEWindowMarbleBrick
+    node: CEWindowMarbleBrick

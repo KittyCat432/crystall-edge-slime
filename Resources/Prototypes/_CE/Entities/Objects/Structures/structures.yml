@@ -1,0 +1,607 @@
+- type: entity
+  id: CEWoodenChestItem
+  parent: CEBaseStructureBox
+  suffix: wooden chest
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: storage
+  - type: CEPlaceable
+    prototype: CEWoodenChest
+  - type: StaticPrice
+    price: 15
+
+- type: entity
+  id: CESmallWoodenCrateItem
+  parent: CEBaseStructureBox
+  suffix: small wooden crate
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: storage
+  - type: CEPlaceable
+    prototype: CESmallWoodenCrate
+  - type: StaticPrice
+    price: 3
+
+- type: entity
+  id: CELargeWoodenCrateItem
+  parent: CEBaseStructureBox
+  suffix: large wooden crate
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: storage
+  - type: CEPlaceable
+    prototype: CELargeWoodenCrate
+  - type: StaticPrice
+    price: 5
+
+- type: entity
+  id: CESmallBrassCrateItem
+  parent: CEBaseStructureBox
+  suffix: small brass crate
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: storage
+  - type: CEPlaceable
+    prototype: CESmallBrassCrate
+  - type: StaticPrice
+    price: 17.25
+
+- type: entity
+  id: CEFenceWoodenItem
+  parent: CEBaseStructureBox
+  suffix: fence, Wooden
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: fence
+  - type: CEPlaceable
+    prototype: CEFenceWooden
+  - type: StaticPrice
+    price: 2
+
+- type: entity
+  id: CEFenceBigWoodenItem
+  parent: CEBaseStructureBox
+  suffix: big fence, Wooden
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: fence
+  - type: CEPlaceable
+    prototype: CEFenceBigWooden
+  - type: StaticPrice
+    price: 4
+
+- type: entity
+  id: CEFenceGateWoodenItem
+  parent: CEBaseStructureBox
+  suffix: fence gate, Wooden
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: fence
+  - type: CEPlaceable
+    prototype: CEFenceGateWooden
+  - type: StaticPrice
+    price: 2
+
+- type: entity
+  id: CEFenceGateBigWoodenItem
+  parent: CEBaseStructureBox
+  suffix: fence big gate, Wooden
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: fence
+  - type: CEPlaceable
+    prototype: CEFenceGateBigWooden
+  - type: StaticPrice
+    price: 4
+
+- type: entity
+  id: CEPoleWoodenItem
+  parent: CEBaseStructureBox
+  suffix: pole, Wooden
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: fence
+  - type: CEPlaceable
+    prototype: CEPoleWooden
+  - type: StaticPrice
+    price: 1
+
+- type: entity
+  id: CEFenceIronItem
+  parent: CEBaseStructureBox
+  suffix: fence, Iron
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: fence
+  - type: CEPlaceable
+    prototype: CEFenceIron
+  - type: StaticPrice
+    price: 10
+
+- type: entity
+  id: CEFenceBigIronItem
+  parent: CEBaseStructureBox
+  suffix: big fence, Iron
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: fence
+  - type: CEPlaceable
+    prototype: CEFenceBigIron
+  - type: StaticPrice
+    price: 16
+
+- type: entity
+  id: CEFenceGateBigIronItem
+  parent: CEBaseStructureBox
+  suffix: fence big gate, Iron
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: fence
+  - type: CEPlaceable
+    prototype: CEFenceGateBigIron
+  - type: StaticPrice
+    price: 16
+
+- type: entity
+  id: CEFenceWindowIronItem
+  parent: CEBaseStructureBox
+  suffix: fence window, Iron
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: fence
+  - type: CEPlaceable
+    prototype: CEFenceWindowIron
+  - type: StaticPrice
+    price: 10
+
+- type: entity
+  id: CEFenceBrassItem
+  parent: CEBaseStructureBox
+  suffix: fence, Brass
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: fence
+  - type: CEPlaceable
+    prototype: CEFenceBrass
+  - type: StaticPrice
+    price: 11.5
+
+- type: entity
+  id: CEFenceBigBrassItem
+  parent: CEBaseStructureBox
+  suffix: big fence, Brass
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: fence
+  - type: CEPlaceable
+    prototype: CEFenceBigBrass
+  - type: StaticPrice
+    price: 18.4
+
+- type: entity
+  id: CEWoodenDoorItem
+  parent: CEBaseStructureBox
+  suffix: wooden door
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: door
+  - type: CEPlaceable
+    prototype: CEWoodenDoor
+  - type: StaticPrice
+    price: 5
+
+- type: entity
+  id: CEWoodenDoorMirroredItem
+  parent: CEBaseStructureBox
+  suffix: wooden door, Mirrored
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: door
+  - type: CEPlaceable
+    prototype: CEWoodenDoorMirrored
+  - type: StaticPrice
+    price: 5
+
+- type: entity
+  id: CEWoodenDoorWindowedItem
+  parent: CEBaseStructureBox
+  suffix: wooden windowed door
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: door
+  - type: CEPlaceable
+    prototype: CEWoodenDoorWindowed
+  - type: StaticPrice
+    price: 8.6
+
+- type: entity
+  id: CEWoodenDoorWindowedMirroredItem
+  parent: CEBaseStructureBox
+  suffix: wooden windowed door, Mirrored
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: door
+  - type: CEPlaceable
+    prototype: CEWoodenDoorWindowedMirrored
+  - type: StaticPrice
+    price: 8.6
+
+- type: entity
+  id: CEIronDoorItem
+  parent: CEBaseStructureBox
+  suffix: iron door
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: door
+  - type: CEPlaceable
+    prototype: CEIronDoor
+  - type: StaticPrice
+    price: 25
+
+- type: entity
+  id: CEIronDoorMirroredItem
+  parent: CEBaseStructureBox
+  suffix: iron door, Mirrored
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: door
+  - type: CEPlaceable
+    prototype: CEIronDoorMirrored
+  - type: StaticPrice
+    price: 25
+
+- type: entity
+  id: CEIronDoorWindowedItem
+  parent: CEBaseStructureBox
+  suffix: iron windowed door
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: door
+  - type: CEPlaceable
+    prototype: CEIronDoorWindowed
+  - type: StaticPrice
+    price: 24
+
+- type: entity
+  id: CEIronDoorWindowedMirroredItem
+  parent: CEBaseStructureBox
+  suffix: iron windowed door, Mirrored
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: door
+  - type: CEPlaceable
+    prototype: CEIronDoorWindowedMirrored
+  - type: StaticPrice
+    price: 24
+
+- type: entity
+  id: CEWallFrameWoodenFinishedItem
+  parent: CEBaseStructureBox
+  suffix: wooden wall frame
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: wall
+  - type: CEPlaceable
+    prototype: CEWallFrameWoodenFinished
+    rotatable: false
+  - type: StaticPrice
+    price: 3
+
+- type: entity
+  id: CEWallDirtItem
+  parent: CEBaseStructureBox
+  suffix: earth wall
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: wall
+  - type: CEPlaceable
+    prototype: CEWallDirt
+    rotatable: false
+
+- type: entity
+  id: CEWallStoneBrickItem
+  parent: CEBaseStructureBox
+  suffix: stone brick wall
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: wall
+  - type: CEPlaceable
+    prototype: CEWallStoneBrick
+    rotatable: false
+  - type: StaticPrice
+    price: 0.8
+
+- type: entity
+  id: CEWallMarbleBrickItem
+  parent: CEBaseStructureBox
+  suffix: marble brick wall
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: wall
+  - type: CEPlaceable
+    prototype: CEWallMarbleBrick
+    rotatable: false
+  - type: StaticPrice
+    price: 6
+
+- type: entity
+  id: CEWindowWoodenItem
+  parent: CEBaseStructureBox
+  suffix: wooden window
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: window
+  - type: CEPlaceable
+    prototype: CEWindowWooden
+    rotatable: false
+  - type: StaticPrice
+    price: 3.5
+
+- type: entity
+  id: CEWindowStoneItem
+  parent: CEBaseStructureBox
+  suffix: stone window, Blue
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: window
+  - type: CEPlaceable
+    prototype: CEWindowStone
+    rotatable: false
+  - type: StaticPrice
+    price: 1.9
+
+- type: entity
+  id: CEWindowMarbleBrickItem
+  parent: CEBaseStructureBox
+  suffix: marble brick window
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: window
+  - type: CEPlaceable
+    prototype: CEWindowMarbleBrick
+    rotatable: false
+  - type: StaticPrice
+    price: 4.5
+
+- type: entity
+  id: CEThinWindowIronItem
+  parent: CEBaseStructureBox
+  suffix: thin window, Iron
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: window
+  - type: CEPlaceable
+    prototype: CEThinWindowIron
+  - type: StaticPrice
+    price: 4.75
+
+- type: entity
+  id: CEThinWindowDoorIronItem
+  parent: CEBaseStructureBox
+  suffix: thin window door, Iron
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: door
+  - type: CEPlaceable
+    prototype: CEThinWindowDoorIron
+  - type: StaticPrice
+    price: 4.75
+
+- type: entity
+  id: CEZLevelStairsWoodenItem
+  parent: CEBaseStructureBox
+  suffix: wooden stairs
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: stairs
+  - type: CEPlaceable
+    prototype: CEZLevelStairsWooden
+  - type: StaticPrice
+    price: 3
+
+- type: entity
+  id: CEZLevelStairsWoodenCornerItem
+  parent: CEBaseStructureBox
+  suffix: wooden stairs, Corner
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: stairs
+  - type: CEPlaceable
+    prototype: CEZLevelStairsWoodenCorner
+  - type: StaticPrice
+    price: 3
+
+- type: entity
+  id: CEZLevelStairsStoneItem
+  parent: CEBaseStructureBox
+  suffix: stone stairs
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: stairs
+  - type: CEPlaceable
+    prototype: CEZLevelStairsStone
+  - type: StaticPrice
+    price: 2.4
+
+- type: entity
+  id: CEZLevelStairsStoneCornerItem
+  parent: CEBaseStructureBox
+  suffix: stone stairs, Corner
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: stairs
+  - type: CEPlaceable
+    prototype: CEZLevelStairsStoneCorner
+  - type: StaticPrice
+    price: 2.4
+
+- type: entity
+  id: CEZLevelStairsRoofRedItem
+  parent: CEBaseStructureBox
+  suffix: red roof
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: stairs
+  - type: CEPlaceable
+    prototype: CEZLevelStairsRoofRed
+  - type: StaticPrice
+    price: 2.08
+
+- type: entity
+  id: CEZLevelStairsRoofRedCornerItem
+  parent: CEBaseStructureBox
+  suffix: red roof, Corner
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: stairs
+  - type: CEPlaceable
+    prototype: CEZLevelStairsRoofRedCorner
+  - type: StaticPrice
+    price: 2.08
+
+- type: entity
+  id: CEZLevelStairsRoofGreenItem
+  parent: CEBaseStructureBox
+  suffix: green roof
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: stairs
+  - type: CEPlaceable
+    prototype: CEZLevelStairsRoofGreen
+  - type: StaticPrice
+    price: 2.08
+
+- type: entity
+  id: CEZLevelStairsRoofGreenCornerItem
+  parent: CEBaseStructureBox
+  suffix: green roof, Corner
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: stairs
+  - type: CEPlaceable
+    prototype: CEZLevelStairsRoofGreenCorner
+  - type: StaticPrice
+    price: 2.08
+
+- type: entity
+  id: CEZLevelStairsRoofBlueItem
+  parent: CEBaseStructureBox
+  suffix: blue roof
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: stairs
+  - type: CEPlaceable
+    prototype: CEZLevelStairsRoofBlue
+  - type: StaticPrice
+    price: 2.08
+
+- type: entity
+  id: CEZLevelStairsRoofBlueCornerItem
+  parent: CEBaseStructureBox
+  suffix: blue roof, Corner
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: stairs
+  - type: CEPlaceable
+    prototype: CEZLevelStairsRoofBlueCorner
+  - type: StaticPrice
+    price: 2.08
+
+- type: entity
+  id: CETradeShowcaseItem
+  parent: CEBaseStructureBox
+  suffix: trade showcase
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: storage
+  - type: CEPlaceable
+    prototype: CETradeShowcase
+    rotatable: false
+  - type: StaticPrice
+    price: 33

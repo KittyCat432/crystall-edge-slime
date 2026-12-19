@@ -119,12 +119,12 @@
   parent:
   - CEBaseWorkbench
   - CEConstructibleMachine
-  id: CEEngineeringTable
+  id: CEEngineeringWorkbench
   name: engineering table
   description: A place for creating various engineering machine parts.
   components:
   - type: CEPackable
-    result: CEMachineCoreEngineeringTable
+    result: CEEngineeringWorkbenchItem
   - type: Sprite
     state: filler
     color: "#e2871f"
@@ -135,5 +135,46 @@
     recipeTags:
     - CERecipeAssemblyShop
     - CERecipePress
+    - CERecipeEngineering
     craftSound:
       collection: CEHammering
+
+- type: entity
+  parent: CEBaseWorkbench
+  id: CESewingWorkbench
+  name: sewing table
+  description: A table with needles, thread and a loom for working cloth and leather.
+  components:
+  - type: Sprite
+    state: sewing_table
+  - type: Icon
+    state: sewing_table
+  - type: CEWorkbench
+    recipeTags:
+    - CERecipeSewing
+    craftSound:
+      collection: CEHammering
+  - type: CEPackable
+    result: CESewingWorkbenchItem
+    qualities: [ Prying ]
+    delay: 3
+  - type: Damageable
+    damageModifierSet: CEWood
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 60
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          CEWoodenPlanks1:
+            min: 1
+            max: 2

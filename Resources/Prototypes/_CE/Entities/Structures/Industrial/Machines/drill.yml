@@ -11,7 +11,7 @@
     mode: SnapgridCenter
   components:
   - type: CEPackable
-    result: CEMachineCoreDrill
+    result: CEDrillItem
   - type: PlacementReplacement
     key: pipe_big
   - type: AmbientSound
@@ -81,7 +81,7 @@
   categories: [ DoNotMap ]
   components:
   - type: CEPackable
-    result: CEMachineCoreDrillAdvanced
+    result: CEDrillAdvancedItem
   - type: Sprite
     drawdepth: Mobs
     offset: 0, 0

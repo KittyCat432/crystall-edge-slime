@@ -13,7 +13,7 @@
     mode: SnapgridCenter
   components:
   - type: CEPackable
-    result: CEMachineCoreAccumulatorVessel
+    result: CEAccumulatorVesselEmptyItem
   #- type: AmbientSound
   #  volume: -7
   #  range: 3

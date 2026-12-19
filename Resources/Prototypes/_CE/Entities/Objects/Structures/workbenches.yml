@@ -1,0 +1,41 @@
+- type: entity
+  id: CEWorkbenchItem
+  parent: CEBaseStructureBox
+  suffix: workbench
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: workbench
+  - type: CEPlaceable
+    prototype: CEWorkbench
+    conditions:
+    - !type:TileNotBlocked
+      mask: Impassable, MidImpassable
+    - !type:NoAnchored
+      whitelist:
+        components:
+        - CEPackable
+  - type: StaticPrice
+    price: 3
+
+- type: entity
+  id: CESewingWorkbenchItem
+  parent: CEBaseStructureBox
+  suffix: sewing table
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: workbench
+  - type: CEPlaceable
+    prototype: CESewingWorkbench
+    conditions:
+    - !type:TileNotBlocked
+      mask: Impassable, MidImpassable
+    - !type:NoAnchored
+      whitelist:
+        components:
+        - CEPackable
+  - type: StaticPrice
+    price: 10

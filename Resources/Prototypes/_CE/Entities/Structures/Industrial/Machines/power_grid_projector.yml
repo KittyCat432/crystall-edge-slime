@@ -9,7 +9,7 @@
   categories: [ ForkFiltered ]
   components:
   - type: CEPackable
-    result: CEMachineCoreGridProjector
+    result: CEPowerGridProjectorItem
   - type: PlacementReplacement
     key: walls
   - type: Sprite

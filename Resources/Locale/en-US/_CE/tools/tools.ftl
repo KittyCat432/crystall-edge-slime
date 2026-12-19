@@ -11,3 +11,5 @@ ce-tool-quality-matter-manipulation-name = Matter Manipulation
 ce-tool-quality-matter-manipulation-tool-name = Matter Manipulator
 
 ce-voice-distortion-name = Distorted voice
+ce-tool-quality-hand-name = Hands
+ce-tool-quality-hand-tool-name = Empty hand

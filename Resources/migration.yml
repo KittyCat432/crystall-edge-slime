@@ -72,7 +72,7 @@ CEFoodPiePieceVeg: null
 # 2026-01-28
 CEManaCollector: CEAccumulatorVessel
 CEManaCollectorEmpty: CEAccumulatorVesselEmpty
-CEMachineCoreManaCollector: CEMachineCoreAccumulatorVessel
+CEMachineCoreManaCollector: CEAccumulatorVesselEmptyItem
 CEPipeTerminal: null
 
 # 2026-01-29
@@ -432,7 +432,7 @@ CEMachinePartDimensionalMatrix5: CEEnergyCrystalCell
 
 # Press reworked into an autocrafter, anvil platform removed
 CEPress: null
-CEMachineCorePress: CEMachineCoreIndustrialPress
+CEMachineCorePress: CEIndustrialPressItem
 CEPressTargetAnvil: null
 
 # 2026-11-24
@@ -457,10 +457,10 @@ CEWalletFilledOrderly: CEWalletFilledDoctor
 # 2026-12-05
 # Terminal removed
 CEPipeTerminalDebug: CEDispenser
-CEMachineCoreTerminal: CEMachineCoreDispenser
+CEMachineCoreTerminal: CEDispenserItem
 # Lock forge merged into key forge
 CELockForge: CEKeyForge
-CEMachineCoreLockForge: CEMachineCoreKeyForge
+CEMachineCoreLockForge: CEKeyForgeItem
 # Omni key became the skeleton key
 CEKeyUniversal: CESkeletonKey
 
@@ -503,6 +503,31 @@ CEFoodMeatFlemTorsoCut: null
 CEFoodMeatFlemTorsoCookedCut: null
 CENail1: null
 CENail10: null
+CEMachineCoreMeltingFurnace: CEMeltingFurnaceItem
+CEMachineCoreRecycler: CERecyclerItem
+CEMachineCoreDrill: CEDrillItem
+CEMachineCoreDrillAdvanced: CEDrillAdvancedItem
+CEMachineCoreCharger: CEChargerItem
+CEMachineCoreHeater: CEHeaterItem
+CEMachineCoreIndustrialPress: CEIndustrialPressItem
+CEMachineCoreAssemblyShop: CEAssemblyShopItem
+CEMachineCoreEngineeringTable: CEEngineeringWorkbenchItem
+CEMachineCoreDispenser: CEDispenserItem
+CEMachineCoreDistributionUnit: CEDistributionUnitEmptyItem
+CEMachineCoreEnergyExtractor: CEEnergyExtractorItem
+CEMachineCoreAccumulatorVessel: CEAccumulatorVesselEmptyItem
+CEMachineCoreGeneratorMagicCapacitor: CEGeneratorMagicCapacitorItem
+CEMachineCoreMapProjector: CEMapProjectorItem
+CEMachineCoreGridProjector: CEPowerGridProjectorItem
+CEMachineCorePulseProjector: CEPulseProjectorItem
+CEMachineCoreResidentRegistry: CEResidentRegistryItem
+CEMachineCoreMailbox: CEMailboxItem
+CEMachineCoreAccountingDesk: CEAccountingDeskItem
+CEMachineCoreMurkShieldGenerator: CEMurkShieldGeneratorItem
+CEMachineCoreKeyForge: CEKeyForgeItem
+CEMachineCoreRevivalTable: CERevivalTableItem
+CEMachineCoreReagentSprayer: CEReagentSprayerItem
+CEEngineeringTable: CEEngineeringWorkbench
 
 # CrystallEdge migration zone end
 

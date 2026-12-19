@@ -104,9 +104,9 @@
       shader: unshaded
   - type: PointLight
     color: "#ffe3b0"
-  - type: Construction
-    graph: CEWallmountGarlandBright
-    node: placed
+  - type: CEPackable
+    result: CEWallmountGarlandBrightItem
+    qualities: [ Prying, CEMatterManipulation ]
 
 - type: entity
   parent: CEWallmauntGarlandBase
@@ -150,9 +150,9 @@
       shader: unshaded
   - type: PointLight
     color: "#ff9a30"
-  - type: Construction
-    graph: CEWallmountGarlandRedGold
-    node: placed
+  - type: CEPackable
+    result: CEWallmountGarlandRedGoldItem
+    qualities: [ Prying, CEMatterManipulation ]
 
 - type: entity
   parent: CEWallmauntGarlandBase
@@ -196,9 +196,9 @@
       shader: unshaded
   - type: PointLight
     color: "#8cb8ff"
-  - type: Construction
-    graph: CEWallmountGarlandBlueWhite
-    node: placed
+  - type: CEPackable
+    result: CEWallmountGarlandBlueWhiteItem
+    qualities: [ Prying, CEMatterManipulation ]
 
 - type: entity
   parent: CEWallmauntGarlandBase
@@ -242,6 +242,6 @@
       shader: unshaded
   - type: PointLight
     color: "#b8e040"
-  - type: Construction
-    graph: CEWallmountGarlandGreenGold
-    node: placed
+  - type: CEPackable
+    result: CEWallmountGarlandGreenGoldItem
+    qualities: [ Prying, CEMatterManipulation ]

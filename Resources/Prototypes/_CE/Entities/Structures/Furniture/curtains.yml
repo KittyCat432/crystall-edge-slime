@@ -64,7 +64,6 @@
             min: 1
             max: 2
   - type: Sprite
-    sprite: _CE/Structures/Furniture/curtains.rsi
     drawdepth: Mobs
   - type: InteractionOutline
   - type: Physics
@@ -82,11 +81,12 @@
   parent: CEBaseCurtains
   components:
   - type: Door
-    openSpriteState: white_open
-    closedSpriteState: white_closed
+    openSpriteState: open
+    closedSpriteState: closed
   - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/white.rsi
     layers:
-    - state: white_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
 
 - type: entity
@@ -118,9 +118,10 @@
   components:
   - type: Sprite
     layers:
-    - state: white_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: flower_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: flower_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -136,9 +137,10 @@
   components:
   - type: Sprite
     layers:
-    - state: white_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: star_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: star_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -154,9 +156,10 @@
   components:
   - type: Sprite
     layers:
-    - state: white_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: goldenline_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: goldenline_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -172,9 +175,10 @@
   components:
   - type: Sprite
     layers:
-    - state: white_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: goldenline2_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: goldenline2_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -191,11 +195,12 @@
   parent: CEBaseCurtains
   components:
   - type: Door
-    openSpriteState: blue_open
-    closedSpriteState: blue_closed
+    openSpriteState: open
+    closedSpriteState: closed
   - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/blue.rsi
     layers:
-    - state: blue_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
 
 - type: entity
@@ -220,9 +225,10 @@
   components:
   - type: Sprite
     layers:
-    - state: blue_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: flower_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: flower_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -238,9 +244,10 @@
   components:
   - type: Sprite
     layers:
-    - state: blue_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: star_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: star_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -256,9 +263,10 @@
   components:
   - type: Sprite
     layers:
-    - state: blue_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: goldenline_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: goldenline_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -274,9 +282,10 @@
   components:
   - type: Sprite
     layers:
-    - state: blue_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: goldenline2_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: goldenline2_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -293,11 +302,12 @@
   parent: CEBaseCurtains
   components:
   - type: Door
-    openSpriteState: red_open
-    closedSpriteState: red_closed
+    openSpriteState: open
+    closedSpriteState: closed
   - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/red.rsi
     layers:
-    - state: red_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
 
 - type: entity
@@ -322,9 +332,10 @@
   components:
   - type: Sprite
     layers:
-    - state: red_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: flower_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: flower_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -340,9 +351,10 @@
   components:
   - type: Sprite
     layers:
-    - state: red_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: star_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: star_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -358,9 +370,10 @@
   components:
   - type: Sprite
     layers:
-    - state: red_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: goldenline_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: goldenline_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -376,9 +389,10 @@
   components:
   - type: Sprite
     layers:
-    - state: red_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: goldenline2_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: goldenline2_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -395,11 +409,12 @@
   parent: CEBaseCurtains
   components:
   - type: Door
-    openSpriteState: purple_open
-    closedSpriteState: purple_closed
+    openSpriteState: open
+    closedSpriteState: closed
   - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/purple.rsi
     layers:
-    - state: purple_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
 
 - type: entity
@@ -424,9 +439,10 @@
   components:
   - type: Sprite
     layers:
-    - state: purple_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: flower_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: flower_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -442,9 +458,10 @@
   components:
   - type: Sprite
     layers:
-    - state: purple_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: star_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: star_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -460,9 +477,10 @@
   components:
   - type: Sprite
     layers:
-    - state: purple_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: goldenline_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: goldenline_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -478,9 +496,10 @@
   components:
   - type: Sprite
     layers:
-    - state: purple_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: goldenline2_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: goldenline2_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -497,11 +516,12 @@
   parent: CEBaseCurtains
   components:
   - type: Door
-    openSpriteState: green_open
-    closedSpriteState: green_closed
+    openSpriteState: open
+    closedSpriteState: closed
   - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/green.rsi
     layers:
-    - state: green_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
 
 - type: entity
@@ -526,9 +546,10 @@
   components:
   - type: Sprite
     layers:
-    - state: green_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: flower_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: flower_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -544,9 +565,10 @@
   components:
   - type: Sprite
     layers:
-    - state: green_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: star_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: star_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -562,9 +584,10 @@
   components:
   - type: Sprite
     layers:
-    - state: green_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: goldenline_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: goldenline_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:
@@ -580,9 +603,10 @@
   components:
   - type: Sprite
     layers:
-    - state: green_open
+    - state: open
       map: ["enum.DoorVisualLayers.Base"]
-    - state: goldenline2_open
+    - sprite: _CE/Structures/Furniture/Curtains/patterns.rsi
+      state: goldenline2_open
       map: ["pattern"]
   - type: GenericVisualizer
     visuals:

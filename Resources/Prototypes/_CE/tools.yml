@@ -25,3 +25,8 @@
   toolName: ce-tool-quality-matter-manipulation-tool-name
   spawn: CEThirdArmModuleManipulation
   icon: { sprite: _CE/Objects/Tools/ThirdArm/module_manipulation.rsi, state: icon}
+- type: tool
+  id: CEHand
+  name: ce-tool-quality-hand-name
+  toolName: ce-tool-quality-hand-tool-name
+  spawn: CEClothingGlovesLeather

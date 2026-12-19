@@ -8,7 +8,6 @@ ce-recipe-category-armor = Armor
 ce-recipe-category-carpet = Carpets
 ce-recipe-category-wallpaper = Wallpapers
 ce-recipe-category-clothing = Clothing
-ce-recipe-category-machine-core = Machines
 ce-recipe-category-decoration = Decoration
 
 ce-trade-category-food = Food
@@ -27,3 +26,6 @@ ce-trade-category-accessories = Accessories
 ce-trade-category-toys = Toys
 ce-trade-category-chancellery = Stationery
 ce-trade-category-orders = Orders
+
+ce-recipe-category-structures = Structures
+ce-recipe-category-furniture = Furniture

@@ -4,7 +4,7 @@
   tag: CERecipeMeltingFurnace
   workbench: CEMeltingFurnace
 
-#MARK: Ingot
+# MARK: Materials
 
 - type: workbenchRecipe
   id: IronBar1
@@ -51,8 +51,6 @@
   result: CEGoldBar1
   resultCount: 1
 
-#MARK: Gems
-
 - type: workbenchRecipe
   id: Diamond1
   parent: BaseMeltingFurnaceRecipe
@@ -68,8 +66,6 @@
   result: CEDiamond1
   resultCount: 1
 
-#MARK: Glass
-
 - type: workbenchRecipe
   id: GlassSheet1
   parent: BaseMeltingFurnaceRecipe
@@ -84,8 +80,6 @@
     count: 1
   result: CEGlassSheet10
   resultCount: 1
-
-#MARK: Ash
 
 - type: workbenchRecipe
   id: Ash1

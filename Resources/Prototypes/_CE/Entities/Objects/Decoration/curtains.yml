@@ -1,0 +1,388 @@
+- type: entity
+  id: CEBaseCurtainsItem
+  parent: BaseItem
+  name: curtains
+  description: Folded curtains, ready to be hung up.
+  suffix: 1
+  abstract: true
+  categories: [ ForkFiltered ]
+  components:
+  - type: Item
+    size: Normal
+  - type: Stack
+    count: 1
+  - type: StackPrice
+    price: 3
+  - type: CEPlaceable
+    conditions:
+    - !type:TileNotBlocked
+
+- type: entity
+  id: CECurtainsWhiteItem
+  parent: CEBaseCurtainsItem
+  name: white curtains
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: white
+  - type: CEPlaceable
+    prototype: CECurtainsWhite
+  - type: Stack
+    stackType: CECurtainsWhite
+
+- type: entity
+  id: CECurtainsWhiteFlowerItem
+  parent: CEBaseCurtainsItem
+  name: white curtains, flower
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: white
+    - state: flower
+  - type: CEPlaceable
+    prototype: CECurtainsWhiteFlower
+  - type: Stack
+    stackType: CECurtainsWhiteFlower
+
+- type: entity
+  id: CECurtainsWhiteStarItem
+  parent: CEBaseCurtainsItem
+  name: white curtains, star
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: white
+    - state: star
+  - type: CEPlaceable
+    prototype: CECurtainsWhiteStar
+  - type: Stack
+    stackType: CECurtainsWhiteStar
+
+- type: entity
+  id: CECurtainsWhiteGoldenlineItem
+  parent: CEBaseCurtainsItem
+  name: white curtains, golden line
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: white
+    - state: goldenline
+  - type: CEPlaceable
+    prototype: CECurtainsWhiteGoldenline
+  - type: Stack
+    stackType: CECurtainsWhiteGoldenline
+
+- type: entity
+  id: CECurtainsWhiteGoldenline2Item
+  parent: CEBaseCurtainsItem
+  name: white curtains, two golden line
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: white
+    - state: goldenline2
+  - type: CEPlaceable
+    prototype: CECurtainsWhiteGoldenline2
+  - type: Stack
+    stackType: CECurtainsWhiteGoldenline2
+
+- type: entity
+  id: CECurtainsBlueItem
+  parent: CEBaseCurtainsItem
+  name: blue curtains
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: blue
+  - type: CEPlaceable
+    prototype: CECurtainsBlue
+  - type: Stack
+    stackType: CECurtainsBlue
+
+- type: entity
+  id: CECurtainsBlueFlowerItem
+  parent: CEBaseCurtainsItem
+  name: blue curtains, flower
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: blue
+    - state: flower
+  - type: CEPlaceable
+    prototype: CECurtainsBlueFlower
+  - type: Stack
+    stackType: CECurtainsBlueFlower
+
+- type: entity
+  id: CECurtainsBlueStarItem
+  parent: CEBaseCurtainsItem
+  name: blue curtains, star
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: blue
+    - state: star
+  - type: CEPlaceable
+    prototype: CECurtainsBlueStar
+  - type: Stack
+    stackType: CECurtainsBlueStar
+
+- type: entity
+  id: CECurtainsBlueGoldenlineItem
+  parent: CEBaseCurtainsItem
+  name: blue curtains, golden line
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: blue
+    - state: goldenline
+  - type: CEPlaceable
+    prototype: CECurtainsBlueGoldenline
+  - type: Stack
+    stackType: CECurtainsBlueGoldenline
+
+- type: entity
+  id: CECurtainsBlueGoldenline2Item
+  parent: CEBaseCurtainsItem
+  name: blue curtains, two golden line
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: blue
+    - state: goldenline2
+  - type: CEPlaceable
+    prototype: CECurtainsBlueGoldenline2
+  - type: Stack
+    stackType: CECurtainsBlueGoldenline2
+
+- type: entity
+  id: CECurtainsRedItem
+  parent: CEBaseCurtainsItem
+  name: red curtains
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: red
+  - type: CEPlaceable
+    prototype: CECurtainsRed
+  - type: Stack
+    stackType: CECurtainsRed
+
+- type: entity
+  id: CECurtainsRedFlowerItem
+  parent: CEBaseCurtainsItem
+  name: red curtains, flower
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: red
+    - state: flower
+  - type: CEPlaceable
+    prototype: CECurtainsRedFlower
+  - type: Stack
+    stackType: CECurtainsRedFlower
+
+- type: entity
+  id: CECurtainsRedStarItem
+  parent: CEBaseCurtainsItem
+  name: red curtains, star
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: red
+    - state: star
+  - type: CEPlaceable
+    prototype: CECurtainsRedStar
+  - type: Stack
+    stackType: CECurtainsRedStar
+
+- type: entity
+  id: CECurtainsRedGoldenlineItem
+  parent: CEBaseCurtainsItem
+  name: red curtains, golden line
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: red
+    - state: goldenline
+  - type: CEPlaceable
+    prototype: CECurtainsRedGoldenline
+  - type: Stack
+    stackType: CECurtainsRedGoldenline
+
+- type: entity
+  id: CECurtainsRedGoldenline2Item
+  parent: CEBaseCurtainsItem
+  name: red curtains, two golden line
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: red
+    - state: goldenline2
+  - type: CEPlaceable
+    prototype: CECurtainsRedGoldenline2
+  - type: Stack
+    stackType: CECurtainsRedGoldenline2
+
+- type: entity
+  id: CECurtainsPurpleItem
+  parent: CEBaseCurtainsItem
+  name: purple curtains
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: purple
+  - type: CEPlaceable
+    prototype: CECurtainsPurple
+  - type: Stack
+    stackType: CECurtainsPurple
+
+- type: entity
+  id: CECurtainsPurpleFlowerItem
+  parent: CEBaseCurtainsItem
+  name: purple curtains, flower
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: purple
+    - state: flower
+  - type: CEPlaceable
+    prototype: CECurtainsPurpleFlower
+  - type: Stack
+    stackType: CECurtainsPurpleFlower
+
+- type: entity
+  id: CECurtainsPurpleStarItem
+  parent: CEBaseCurtainsItem
+  name: purple curtains, star
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: purple
+    - state: star
+  - type: CEPlaceable
+    prototype: CECurtainsPurpleStar
+  - type: Stack
+    stackType: CECurtainsPurpleStar
+
+- type: entity
+  id: CECurtainsPurpleGoldenlineItem
+  parent: CEBaseCurtainsItem
+  name: purple curtains, golden line
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: purple
+    - state: goldenline
+  - type: CEPlaceable
+    prototype: CECurtainsPurpleGoldenline
+  - type: Stack
+    stackType: CECurtainsPurpleGoldenline
+
+- type: entity
+  id: CECurtainsPurpleGoldenline2Item
+  parent: CEBaseCurtainsItem
+  name: purple curtains, two golden line
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: purple
+    - state: goldenline2
+  - type: CEPlaceable
+    prototype: CECurtainsPurpleGoldenline2
+  - type: Stack
+    stackType: CECurtainsPurpleGoldenline2
+
+- type: entity
+  id: CECurtainsGreenItem
+  parent: CEBaseCurtainsItem
+  name: green curtains
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: green
+  - type: CEPlaceable
+    prototype: CECurtainsGreen
+  - type: Stack
+    stackType: CECurtainsGreen
+
+- type: entity
+  id: CECurtainsGreenFlowerItem
+  parent: CEBaseCurtainsItem
+  name: green curtains, flower
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: green
+    - state: flower
+  - type: CEPlaceable
+    prototype: CECurtainsGreenFlower
+  - type: Stack
+    stackType: CECurtainsGreenFlower
+
+- type: entity
+  id: CECurtainsGreenStarItem
+  parent: CEBaseCurtainsItem
+  name: green curtains, star
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: green
+    - state: star
+  - type: CEPlaceable
+    prototype: CECurtainsGreenStar
+  - type: Stack
+    stackType: CECurtainsGreenStar
+
+- type: entity
+  id: CECurtainsGreenGoldenlineItem
+  parent: CEBaseCurtainsItem
+  name: green curtains, golden line
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: green
+    - state: goldenline
+  - type: CEPlaceable
+    prototype: CECurtainsGreenGoldenline
+  - type: Stack
+    stackType: CECurtainsGreenGoldenline
+
+- type: entity
+  id: CECurtainsGreenGoldenline2Item
+  parent: CEBaseCurtainsItem
+  name: green curtains, two golden line
+  components:
+  - type: Sprite
+    sprite: _CE/Structures/Furniture/Curtains/items.rsi
+    layers:
+    - state: green
+    - state: goldenline2
+  - type: CEPlaceable
+    prototype: CECurtainsGreenGoldenline2
+  - type: Stack
+    stackType: CECurtainsGreenGoldenline2

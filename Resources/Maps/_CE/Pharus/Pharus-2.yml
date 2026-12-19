@@ -2922,7 +2922,7 @@ entities:
       pos: 19.5,-9.5
     - type: CEZPhysics
       currentZLevel: -2
-- proto: CEEngineeringTable
+- proto: CEEngineeringWorkbench
   entities:
   - uid: 151
     components:

@@ -96,9 +96,9 @@
       rolls: !type:ConstantNumberSelector
         value: 5
       children:
-      - id: CEMachineCoreDrill
-      - id: CEMachineCoreDrillAdvanced
+      - id: CEDrillItem
+      - id: CEDrillAdvancedItem
         weight: 0.1
-      - id: CEMachineCoreRecycler
-      - id: CEMachineCoreMeltingFurnace
+      - id: CERecyclerItem
+      - id: CEMeltingFurnaceItem
 

@@ -162,6 +162,7 @@ public sealed partial class FloorTileSystem : EntitySystem
                         BreakOnDamage = true,
                         NeedHand = true,
                         BlockDuplicate = false, // several floors at once
+                        CancelDuplicate = false,
                     };
                     args.Handled = _doAfter.TryStartDoAfter(doAfterEventArgs);
                     //CrystallEdge end

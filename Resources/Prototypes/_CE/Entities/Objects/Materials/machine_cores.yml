@@ -1,5 +1,5 @@
 - type: entity
-  id: CEBaseMachineCore
+  id: CEBaseMachineItem
   parent: BaseItem
   name: machine core
   description: A packed machine, folded into its control core. Set it down on a free tile to deploy it.
@@ -25,8 +25,8 @@
     size: Normal
 
 - type: entity
-  id: CEMachineCoreMeltingFurnace
-  parent: CEBaseMachineCore
+  id: CEMeltingFurnaceItem
+  parent: CEBaseMachineItem
   suffix: melting furnace
   components:
   - type: Sprite
@@ -37,8 +37,8 @@
     price: 130
 
 - type: entity
-  id: CEMachineCoreRecycler
-  parent: CEBaseMachineCore
+  id: CERecyclerItem
+  parent: CEBaseMachineItem
   suffix: recycler
   components:
   - type: CEPlaceable
@@ -47,8 +47,8 @@
     price: 90
 
 - type: entity
-  id: CEMachineCoreDrill
-  parent: CEBaseMachineCore
+  id: CEDrillItem
+  parent: CEBaseMachineItem
   suffix: drill
   components:
   - type: CEPlaceable
@@ -66,8 +66,8 @@
     price: 90
 
 - type: entity
-  id: CEMachineCoreDrillAdvanced
-  parent: CEBaseMachineCore
+  id: CEDrillAdvancedItem
+  parent: CEBaseMachineItem
   suffix: advanced drill
   categories: [ DoNotMap ]
   components:
@@ -86,8 +86,8 @@
     price: 220
 
 - type: entity
-  id: CEMachineCoreCharger
-  parent: CEBaseMachineCore
+  id: CEChargerItem
+  parent: CEBaseMachineItem
   suffix: charger
   components:
   - type: CEPlaceable
@@ -96,8 +96,8 @@
     price: 150
 
 - type: entity
-  id: CEMachineCoreHeater
-  parent: CEBaseMachineCore
+  id: CEHeaterItem
+  parent: CEBaseMachineItem
   suffix: heater
   components:
   - type: Sprite
@@ -106,8 +106,8 @@
     prototype: CEHeater
 
 - type: entity
-  id: CEMachineCoreIndustrialPress
-  parent: CEBaseMachineCore
+  id: CEIndustrialPressItem
+  parent: CEBaseMachineItem
   suffix: industrial press
   components:
   - type: CEPlaceable
@@ -116,8 +116,8 @@
     price: 150
 
 - type: entity
-  id: CEMachineCoreAssemblyShop
-  parent: CEBaseMachineCore
+  id: CEAssemblyShopItem
+  parent: CEBaseMachineItem
   suffix: assembly shop
   components:
   - type: CEPlaceable
@@ -126,18 +126,18 @@
     price: 150
 
 - type: entity
-  id: CEMachineCoreEngineeringTable
-  parent: CEBaseMachineCore
+  id: CEEngineeringWorkbenchItem
+  parent: CEBaseMachineItem
   suffix: engineering table
   components:
   - type: CEPlaceable
-    prototype: CEEngineeringTable
+    prototype: CEEngineeringWorkbench
   - type: StaticPrice
     price: 70
 
 - type: entity
-  id: CEMachineCoreDispenser
-  parent: CEBaseMachineCore
+  id: CEDispenserItem
+  parent: CEBaseMachineItem
   suffix: dispenser
   components:
   - type: CEPlaceable
@@ -146,8 +146,8 @@
     price: 40
 
 - type: entity
-  id: CEMachineCoreDistributionUnit
-  parent: CEBaseMachineCore
+  id: CEDistributionUnitEmptyItem
+  parent: CEBaseMachineItem
   suffix: distribution unit
   components:
   - type: Sprite
@@ -167,8 +167,8 @@
     price: 150
 
 - type: entity
-  id: CEMachineCoreEnergyExtractor
-  parent: CEBaseMachineCore
+  id: CEEnergyExtractorItem
+  parent: CEBaseMachineItem
   suffix: energy extractor
   components:
   - type: Sprite
@@ -179,8 +179,8 @@
     price: 150
 
 - type: entity
-  id: CEMachineCoreAccumulatorVessel
-  parent: CEBaseMachineCore
+  id: CEAccumulatorVesselEmptyItem
+  parent: CEBaseMachineItem
   suffix: accumulator vessel
   components:
   - type: Sprite
@@ -200,8 +200,8 @@
     price: 350
 
 - type: entity
-  id: CEMachineCoreGeneratorMagicCapacitor
-  parent: CEBaseMachineCore
+  id: CEGeneratorMagicCapacitorItem
+  parent: CEBaseMachineItem
   suffix: magic capacitor
   components:
   - type: Sprite
@@ -221,8 +221,8 @@
     price: 200
 
 - type: entity
-  id: CEMachineCoreMapProjector
-  parent: CEBaseMachineCore
+  id: CEMapProjectorItem
+  parent: CEBaseMachineItem
   suffix: map projector
   components:
   - type: Sprite
@@ -233,8 +233,8 @@
     price: 85
 
 - type: entity
-  id: CEMachineCoreGridProjector
-  parent: CEBaseMachineCore
+  id: CEPowerGridProjectorItem
+  parent: CEBaseMachineItem
   suffix: island power grid projector
   components:
   - type: Sprite
@@ -245,8 +245,8 @@
     price: 180
 
 - type: entity
-  id: CEMachineCorePulseProjector
-  parent: CEBaseMachineCore
+  id: CEPulseProjectorItem
+  parent: CEBaseMachineItem
   suffix: pulse projector
   components:
   - type: Sprite
@@ -257,8 +257,8 @@
     price: 120
 
 - type: entity
-  id: CEMachineCoreResidentRegistry
-  parent: CEBaseMachineCore
+  id: CEResidentRegistryItem
+  parent: CEBaseMachineItem
   suffix: resident registry
   components:
   - type: Sprite
@@ -269,8 +269,8 @@
     price: 120
 
 - type: entity
-  id: CEMachineCoreMailbox
-  parent: CEBaseMachineCore
+  id: CEMailboxItem
+  parent: CEBaseMachineItem
   suffix: mailbox
   components:
   - type: CEPlaceable
@@ -279,8 +279,8 @@
     price: 40
 
 - type: entity
-  id: CEMachineCoreAccountingDesk
-  parent: CEBaseMachineCore
+  id: CEAccountingDeskItem
+  parent: CEBaseMachineItem
   suffix: accounting desk
   components:
   - type: Sprite
@@ -293,8 +293,8 @@
 # Guild
 
 - type: entity
-  id: CEMachineCoreMurkShieldGenerator
-  parent: CEBaseMachineCore
+  id: CEMurkShieldGeneratorItem
+  parent: CEBaseMachineItem
   suffix: murk shield generator
   components:
   - type: CEPlaceable
@@ -305,8 +305,8 @@
 # Key keeper
 
 - type: entity
-  id: CEMachineCoreKeyForge
-  parent: CEBaseMachineCore
+  id: CEKeyForgeItem
+  parent: CEBaseMachineItem
   suffix: key forge
   components:
   - type: CEPlaceable
@@ -321,8 +321,8 @@
 # Hospital
 
 - type: entity
-  id: CEMachineCoreRevivalTable
-  parent: CEBaseMachineCore
+  id: CERevivalTableItem
+  parent: CEBaseMachineItem
   suffix: revival table
   components:
   - type: CEPlaceable
@@ -331,8 +331,8 @@
     price: 300
 
 - type: entity
-  id: CEMachineCoreReagentSprayer
-  parent: CEBaseMachineCore
+  id: CEReagentSprayerItem
+  parent: CEBaseMachineItem
   suffix: reagent sprayer
   components:
   - type: CEPlaceable

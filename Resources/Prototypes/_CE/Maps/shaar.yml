@@ -122,6 +122,7 @@
       maxRadius: 100
   modifiers:
   - ShadowMarket
+  - MarbleCaves
   - OreCoal
   - OreIron
   - OreCrystal

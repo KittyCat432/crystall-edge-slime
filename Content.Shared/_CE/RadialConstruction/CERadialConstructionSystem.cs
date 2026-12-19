@@ -1,6 +1,9 @@
+using Content.Shared.Construction.EntitySystems;
+using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Examine;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Interaction;
+using Content.Shared.Storage.EntitySystems;
 using Robust.Shared.Analyzers;
 using Robust.Shared.Prototypes;
 
@@ -12,7 +15,8 @@ public sealed partial class CERadialConstructionSystem : EntitySystem
     [Dependency] private SharedHandsSystem _hands = default!;
     [Dependency] private SharedUserInterfaceSystem _ui = default!;
 
-    [SubscribeLocalEvent]
+    // Goes first, so the item opens the menu instead of being put inside or unanchoring.
+    [SubscribeLocalEvent(before: [typeof(SharedStorageSystem), typeof(ItemSlotsSystem), typeof(AnchorableSystem)])]
     private void OnInteract(Entity<CERadialConstructionComponent> ent, ref InteractUsingEvent args)
     {
         if (GetVariant(ent, args.Used) is not { } variant)

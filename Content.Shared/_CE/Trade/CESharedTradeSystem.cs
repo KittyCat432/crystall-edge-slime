@@ -405,7 +405,25 @@ public abstract partial class CESharedTradeSystem : EntitySystem
         if (offer.Name is { } name)
             return Loc.GetString(name);
 
+        if (offer.Reward.Count == 1)
+            return GetRewardName(offer.Preview, offer.Reward, offer.Reward[0]);
+
+        if (offer.Preview is { } preview && Proto.TryIndex(preview, out var indexed))
+            return indexed.Name;
+
         return GetOfferName(offer.Reward, offer.Cost) ?? offer.ID;
+    }
+
+    /// <summary>
+    /// Name of a reward. A single reward goes by the offer's preview, e.g. the machine instead of its blank.
+    /// </summary>
+    public string GetRewardName(EntProtoId? preview, List<CETradeReward> rewards, CETradeReward reward, int times = 1)
+    {
+        if (rewards.Count != 1 || preview is not { } previewId || !Proto.TryIndex(previewId, out var indexed))
+            return reward.GetName(Proto, times);
+
+        var count = reward is CETradeSpawnReward spawn ? spawn.Count * times : times;
+        return count > 1 ? $"{indexed.Name} x{count}" : indexed.Name;
     }
 
     private string? GetOfferName(List<CETradeReward> rewards, List<CEResourceRequirement> costs)
@@ -447,7 +465,7 @@ public abstract partial class CESharedTradeSystem : EntitySystem
                 args.PushMarkup(Loc.GetString("ce-trade-examine-reward"));
                 foreach (var reward in offer.Reward)
                 {
-                    args.PushMarkup(Loc.GetString("ce-trade-examine-entry", ("name", reward.GetName(Proto))));
+                    args.PushMarkup(Loc.GetString("ce-trade-examine-entry", ("name", GetRewardName(offer.Preview, offer.Reward, reward))));
                 }
 
                 if (ent.Comp.ReceivePrice > 0)

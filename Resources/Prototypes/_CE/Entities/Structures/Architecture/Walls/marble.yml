@@ -30,7 +30,7 @@
             volume: -6
       - !type:SpawnEntitiesBehavior
         spawn:
-          CEStoneBlock1:
+          CEMarbleBlock1:
             min: 1
             max: 2
       - !type:DoActsBehavior
@@ -69,7 +69,7 @@
             volume: -6
       - !type:SpawnEntitiesBehavior
         spawn:
-          CEStoneBlock1:
+          CEMarbleBlock1:
             min: 3
             max: 4
       - !type:ChangeConstructionNodeBehavior

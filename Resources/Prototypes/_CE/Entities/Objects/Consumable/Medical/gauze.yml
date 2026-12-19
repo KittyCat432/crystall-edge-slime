@@ -16,9 +16,6 @@
       - state: bandage_3
         map: ["base"]
   - type: Appearance
-  - type: Construction
-    graph: CEGauze
-    node: cegauze
   - type: CEConsumable
     delay: 2
     repeat: true

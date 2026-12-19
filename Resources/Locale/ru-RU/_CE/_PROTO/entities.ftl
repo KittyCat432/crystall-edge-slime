@@ -2215,99 +2215,99 @@ ent-CELeather10 = { ent-CELeather1 }
     .desc = { ent-CELeather1.desc }
     .suffix = 10
 
-ent-CEBaseMachineCore = машинное ядро
+ent-CEBaseMachineItem = машинное ядро
     .desc = A packed machine, folded into its control core. Set it down on a free tile to deploy it.
 
-ent-CEMachineCoreMeltingFurnace = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEMeltingFurnaceItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = плавильная печь
 
-ent-CEMachineCoreRecycler = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CERecyclerItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = переработчик
 
-ent-CEMachineCoreMurkShieldGenerator = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEMurkShieldGeneratorItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = генератор щита мрака
 
-ent-CEMachineCoreDrill = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEDrillItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = бур
 
-ent-CEMachineCoreDrillAdvanced = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEDrillAdvancedItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = улучшенный бур
 
-ent-CEMachineCoreCharger = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEChargerItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = зарядник
 
-ent-CEMachineCoreHeater = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEHeaterItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = нагреватель
 
-ent-CEMachineCoreIndustrialPress = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEIndustrialPressItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = промышленный пресс
 
-ent-CEMachineCoreAssemblyShop = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEAssemblyShopItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = сборочный цех
 
-ent-CEMachineCoreEngineeringTable = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEEngineeringWorkbenchItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = инженерный стол
 
-ent-CEMachineCoreDispenser = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEDispenserItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = раздатчик
 
-ent-CEMachineCoreDistributionUnit = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEDistributionUnitEmptyItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = блок распределения
 
-ent-CEMachineCoreEnergyExtractor = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEEnergyExtractorItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = извлекатель энергии
 
-ent-CEMachineCoreAccumulatorVessel = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEAccumulatorVesselEmptyItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = аккумулирующий сосуд
 
-ent-CEMachineCoreGeneratorMagicCapacitor = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEGeneratorMagicCapacitorItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = магический конденсатор
 
-ent-CEMachineCoreMapProjector = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEMapProjectorItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = проектор карты
 
-ent-CEMachineCoreGridProjector = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEPowerGridProjectorItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = проектор энергосети острова
 
-ent-CEMachineCorePulseProjector = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEPulseProjectorItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = проектор пульса
 
-ent-CEMachineCoreResidentRegistry = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEResidentRegistryItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = resident registry
 
-ent-CEMachineCoreMailbox = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEMailboxItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = mailbox
 
-ent-CEMachineCoreAccountingDesk = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEAccountingDeskItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = accounting desk
 
-ent-CEMachineCoreKeyForge = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CEKeyForgeItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = кузница ключей
 
-ent-CEMachineCoreRevivalTable = { ent-CEBaseMachineCore }
-    .desc = { ent-CEBaseMachineCore.desc }
+ent-CERevivalTableItem = { ent-CEBaseMachineItem }
+    .desc = { ent-CEBaseMachineItem.desc }
     .suffix = стол воскрешения
 
 ent-CEMachinePartEnergyLine1 = энерголиния
@@ -6377,7 +6377,7 @@ ent-CESmallWoodenCrate = малый деревянный ящик
 ent-CEWorkbench = верстак
     .desc = Стол для производства различных базовых инструментов.
 
-ent-CEEngineeringTable = инженерный стол
+ent-CEEngineeringWorkbench = инженерный стол
     .desc = Место для создания различных деталей инженерных машин.
 
 ent-CEHeater = нагреватель
@@ -6559,3 +6559,81 @@ ent-CEActionDeductionBoard = Досье
 
 ent-CEObjectiveUntangleIntrigue = Распутать клубок интриг
     .desc = Отметьте в досье, кто есть кто. Верная догадка даёт 1 очко, ошибочная отнимает 2. Нужно по очку за каждого третьего жителя, проверка в конце раунда.
+
+ent-CEBaseCurtainsItem = шторы
+    .desc = Свёрнутые шторы, готовые к развешиванию.
+
+ent-CECurtainsWhiteItem = белые шторы
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsWhiteFlowerItem = белые шторы, цветок
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsWhiteStarItem = белые шторы, звезда
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsWhiteGoldenlineItem = белые шторы, золотая линия
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsWhiteGoldenline2Item = белые шторы, две золотые линии
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsBlueItem = синие шторы
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsBlueFlowerItem = синие шторы, цветок
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsBlueStarItem = синие шторы, звезда
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsBlueGoldenlineItem = синие шторы, золотая линия
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsBlueGoldenline2Item = синие шторы, две золотые линии
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsRedItem = красные шторы
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsRedFlowerItem = красные шторы, цветок
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsRedStarItem = красные шторы, звезда
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsRedGoldenlineItem = красные шторы, золотая линия
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsRedGoldenline2Item = красные шторы, две золотые линии
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsPurpleItem = фиолетовые шторы
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsPurpleFlowerItem = фиолетовые шторы, цветок
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsPurpleStarItem = фиолетовые шторы, звезда
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsPurpleGoldenlineItem = фиолетовые шторы, золотая линия
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsPurpleGoldenline2Item = фиолетовые шторы, две золотые линии
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsGreenItem = зелёные шторы
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsGreenFlowerItem = зелёные шторы, цветок
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsGreenStarItem = зелёные шторы, звезда
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsGreenGoldenlineItem = зелёные шторы, золотая линия
+    .desc = { ent-CEBaseCurtainsItem.desc }
+
+ent-CECurtainsGreenGoldenline2Item = зелёные шторы, две золотые линии
+    .desc = { ent-CEBaseCurtainsItem.desc }

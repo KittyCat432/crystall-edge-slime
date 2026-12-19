@@ -8,7 +8,7 @@
   categories: [ ForkFiltered ]
   components:
   - type: CEPackable
-    result: CEMachineCoreAccountingDesk
+    result: CEAccountingDeskItem
   - type: Sprite
     snapCardinals: true
     sprite: _CE/Structures/Furniture/Tables/accounting_desk.rsi

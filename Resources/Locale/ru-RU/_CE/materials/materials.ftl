@@ -1,6 +1,7 @@
 ce-material-wooden-planks = Доски
 ce-material-dirt-block = Земля
 ce-material-stone-block = Камень
+ce-material-marble-block = Мрамор
 ce-material-flora = Растительный материал
 ce-material-cloth = Ткань
 ce-material-leather = Кожа

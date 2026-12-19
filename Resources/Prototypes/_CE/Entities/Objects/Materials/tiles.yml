@@ -363,7 +363,7 @@
     stackType: CEFloorTileMarbleBricks
   - type: PhysicalComposition
     materialComposition:
-      CEStone: 2
+      CEMarbleStone: 2
 
 - type: entity
   parent: CEFloorTileBase
@@ -379,4 +379,4 @@
     stackType: CEFloorTileMarbleBig
   - type: PhysicalComposition
     materialComposition:
-      CEStone: 2
+      CEMarbleStone: 2

@@ -5,7 +5,7 @@
   description: A heavy powered press that automatically stamps metal into sheets.
   components:
   - type: CEPackable
-    result: CEMachineCoreIndustrialPress
+    result: CEIndustrialPressItem
   - type: Sprite
     drawdepth: Mobs
     offset: 0, 0.45

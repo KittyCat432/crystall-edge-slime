@@ -13,6 +13,13 @@
   maxCount: 10
 
 - type: stack
+  id: CEMarbleStone
+  name: ce-stack-marble-block
+  spawn: CEMarbleBlock1
+  icon: { sprite: _CE/Objects/Materials/marble_block.rsi, state: stone_2 }
+  maxCount: 10
+
+- type: stack
   id: CESnow
   name: ce-stack-snow-block
   spawn: CESnowBlock1
