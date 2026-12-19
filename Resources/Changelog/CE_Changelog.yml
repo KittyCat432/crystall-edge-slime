@@ -2477,3 +2477,24 @@
   id: 1194
   time: '2026-12-19T17:27:37.0000000+00:00'
   url: https://github.com/crystallpunk-14/crystall-edge/pull/656
+- author: TheShuEd
+  changes:
+  - message: Added the sewing table. Make gauze, curtains, carpets and wallpapers
+      on it.
+    type: Add
+  - message: Added curtains as placeable item.
+    type: Add
+  - message: Added marble caves deep underground. Marble can be mined there.
+    type: Add
+  - message: Added the marble brick window.
+    type: Add
+  - message: Snowdrifts can now be gathered into snow blocks with a shovel or an empty
+      hand.
+    type: Add
+  - message: Marble walls and stairs now use marble instead of stone.
+    type: Tweak
+  - message: Snowballs, snow walls and brass walls can no longer be crafted.
+    type: Remove
+  id: 1195
+  time: '2026-12-19T21:16:22.0000000+00:00'
+  url: https://github.com/crystallpunk-14/crystall-edge/pull/658
