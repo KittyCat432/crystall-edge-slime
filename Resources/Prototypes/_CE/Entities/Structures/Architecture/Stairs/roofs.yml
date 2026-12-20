@@ -12,7 +12,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 30
+        damage: 75
       behaviors:
       - !type:PlaySoundBehavior
         sound:
@@ -38,7 +38,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 30
+        damage: 75
       behaviors:
       - !type:PlaySoundBehavior
         sound:
@@ -105,7 +105,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 30
+        damage: 75
       behaviors:
       - !type:PlaySoundBehavior
         sound:
@@ -172,7 +172,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 30
+        damage: 75
       behaviors:
       - !type:PlaySoundBehavior
         sound:

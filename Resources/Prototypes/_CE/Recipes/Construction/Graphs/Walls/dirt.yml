@@ -14,4 +14,13 @@
               doAfter: 2
     - node: CEWallDirt
       entity: CEWallDirt
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEDirtBlock1
+              amount: 4
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 2
 

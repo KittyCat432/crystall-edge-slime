@@ -13,3 +13,12 @@
               doAfter: 2
     - node: CEWoodenSpikes
       entity: CEWoodenSpikes
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
+          steps:
+            - tool: Prying
+              doAfter: 2

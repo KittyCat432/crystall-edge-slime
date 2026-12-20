@@ -4,6 +4,14 @@
   graph:
     - node: start
       edges:
+        - to: CEWallFrameWoodenFinished
+          completed:
+            - !type:SnapToGrid
+              southRotation: true
+          steps:
+            - material: CEWood
+              amount: 3
+              doAfter: 3
         - to: CEWallFrameWooden
           completed:
             - !type:SnapToGrid
@@ -36,12 +44,13 @@
     - node: CEWallFrameWoodenFinished
       entity: CEWallFrameWoodenFinished
       edges:
-        - to: CEWallFrameWooden
-          steps:
-            - tool: CEMatterManipulation
-              doAfter: 3
+        - to: start
           completed:
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
-              amount: 1
+              amount: 3
+            - !type:DeleteEntity {}
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 3
 

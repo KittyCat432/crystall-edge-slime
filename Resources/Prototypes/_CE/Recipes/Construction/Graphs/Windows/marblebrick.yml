@@ -4,15 +4,35 @@
   graph:
     - node: start
       edges:
-        - to: CEWindowFrameMarbleBrick
+        - to: CEWindowMarbleBrick
           completed:
             - !type:SnapToGrid
               southRotation: true
           steps:
             - material: CEMarbleStone
               amount: 2
-              doAfter: 5
+              doAfter: 3
+            - material: CEGlass
+              amount: 2
+              doAfter: 2
 
+    - node: CEWindowMarbleBrick
+      entity: CEWindowMarbleBrick
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEMarbleBlock1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEGlassSheet1
+              amount: 2
+            - !type:DeleteEntity {}
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
+
+    # Existing frames remain usable.
     - node: CEWindowFrameMarbleBrick
       entity: CEWindowFrameMarbleBrick
       edges:
@@ -24,23 +44,9 @@
             - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
-              doAfter: 2
+              doAfter: 4
         - to: CEWindowMarbleBrick
           steps:
             - material: CEGlass
               amount: 2
               doAfter: 2
-
-    - node: CEWindowMarbleBrick
-      entity: CEWindowMarbleBrick
-      edges:
-        - to: CEWindowFrameMarbleBrick
-          steps:
-            - tool: Screwing
-              doAfter: 1
-            - tool: Anchoring
-              doAfter: 2
-          completed:
-            - !type:SpawnPrototype
-              prototype: CEGlassSheet1
-              amount: 2

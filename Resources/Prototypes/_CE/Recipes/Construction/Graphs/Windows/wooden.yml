@@ -4,7 +4,7 @@
   graph:
     - node: start
       edges:
-        - to: CEWindowFrameWooden
+        - to: CEWindowWooden
           completed:
             - !type:SnapToGrid
               southRotation: true
@@ -12,7 +12,27 @@
             - material: CEWood
               amount: 2
               doAfter: 3
+            - material: CEGlass
+              amount: 2
+              doAfter: 2
 
+    - node: CEWindowWooden
+      entity: CEWindowWooden
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEGlassSheet1
+              amount: 2
+            - !type:DeleteEntity {}
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
+
+    # Existing frames remain usable.
     - node: CEWindowFrameWooden
       entity: CEWindowFrameWooden
       edges:
@@ -23,29 +43,10 @@
               amount: 2
             - !type:DeleteEntity {}
           steps:
-            - tool: Prying
-              doAfter: 1
-            - tool: Prying
-              doAfter: 2
+            - tool: CEMatterManipulation
+              doAfter: 4
         - to: CEWindowWooden
           steps:
             - material: CEGlass
               amount: 2
               doAfter: 2
-            - tool: CEHammering
-              doAfter: 1
-
-    - node: CEWindowWooden
-      entity: CEWindowWooden
-      edges:
-        - to: CEWindowFrameWooden
-          steps:
-            - tool: Prying
-              doAfter: 1
-            - tool: Prying
-              doAfter: 2
-          completed:
-            - !type:SpawnPrototype
-              prototype: CEGlassSheet1
-              amount: 2
-

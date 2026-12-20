@@ -15,6 +15,9 @@
     maxFillLevels: 11
     fillBaseName: keys
   - type: Storage
+    ignorelist:
+      components:
+      - Tool
     storageOpenSound: null
     storageCloseSound: null
     grid:
@@ -33,6 +36,26 @@
   - type: Construction
     graph: CEWallmountKeyRack
     node: CEWallmountKeyRack
+  - type: Damageable
+    damageModifierSet: CEWood
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          CEWoodenPlanks1:
+            min: 1
+            max: 2
 
 - type: entity
   parent: CEWallmountKeyRack

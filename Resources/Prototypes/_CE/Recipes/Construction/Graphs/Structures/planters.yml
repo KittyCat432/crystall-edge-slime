@@ -24,6 +24,9 @@
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
               amount: 3
+            - !type:SpawnPrototype
+              prototype: CEDirtBlock1
+              amount: 2
 
 - type: constructionGraph
   id: CEPlanterBoxMycelium
@@ -51,3 +54,9 @@
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
               amount: 3
+            - !type:SpawnPrototype
+              prototype: CEDirtBlock1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEFloorTileMycelium
+              amount: 1

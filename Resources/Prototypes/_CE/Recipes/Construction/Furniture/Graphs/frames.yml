@@ -15,6 +15,18 @@
               doAfter: 2
     - node: CEBedFrameWooden
       entity: CEBedFrameWooden
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CECloth1
+              amount: 1
+          steps:
+            - tool: Prying
+              doAfter: 2
 
 - type: constructionGraph
   id: CEChairFrame
@@ -31,6 +43,15 @@
               doAfter: 1
     - node: CEChairFrame
       entity: CEChairFrame
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 1
+          steps:
+            - tool: Prying
+              doAfter: 1
 
 - type: constructionGraph
   id: CECurtainsWhite

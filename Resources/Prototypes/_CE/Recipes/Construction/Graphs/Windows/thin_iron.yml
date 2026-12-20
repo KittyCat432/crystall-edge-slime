@@ -4,7 +4,7 @@
   graph:
     - node: start
       edges:
-        - to: CEThinWindowFrameIron
+        - to: CEThinWindowIron
           completed:
             - !type:SnapToGrid
               southRotation: true
@@ -12,7 +12,27 @@
             - material: CEIronRod
               amount: 2
               doAfter: 3
+            - material: CEGlass
+              amount: 1
+              doAfter: 2
 
+    - node: CEThinWindowIron
+      entity: CEThinWindowIron
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEIronRod1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEGlassSheet1
+              amount: 1
+            - !type:DeleteEntity {}
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
+
+    # Existing frames remain usable.
     - node: CEThinWindowFrameIron
       entity: CEThinWindowFrameIron
       edges:
@@ -24,26 +44,12 @@
             - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
-              doAfter: 2
+              doAfter: 4
         - to: CEThinWindowIron
           steps:
             - material: CEGlass
               amount: 1
               doAfter: 2
-            - tool: Screwing
-              doAfter: 1
-
-    - node: CEThinWindowIron
-      entity: CEThinWindowIron
-      edges:
-        - to: CEThinWindowFrameIron
-          steps:
-            - tool: CEMatterManipulation
-              doAfter: 2
-          completed:
-            - !type:SpawnPrototype
-              prototype: CEGlassSheet1
-              amount: 1
 
 - type: constructionGraph
   id: CEThinWindowDoorIron
@@ -51,7 +57,7 @@
   graph:
     - node: start
       edges:
-        - to: CEThinWindowDoorFrameIron
+        - to: CEThinWindowDoorIron
           completed:
             - !type:SnapToGrid
               southRotation: true
@@ -59,35 +65,42 @@
             - material: CEIronRod
               amount: 2
               doAfter: 3
+            - material: CEGlass
+              amount: 1
+              doAfter: 2
+
+    - node: CEThinWindowDoorIron
+      entity: CEThinWindowDoorIron
+      actions:
+        - !type:SetAnchor {}
+      edges:
+        - to: start
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEIronRod1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEGlassSheet1
+              amount: 1
+            - !type:DeleteEntity {}
 
     - node: CEThinWindowDoorFrameIron
       entity: CEThinWindowDoorFrameIron
       edges:
         - to: start
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
           completed:
             - !type:SpawnPrototype
               prototype: CEIronRod1
               amount: 2
             - !type:DeleteEntity {}
-          steps:
-            - tool: CEMatterManipulation
-              doAfter: 2
         - to: CEThinWindowDoorIron
           steps:
             - material: CEGlass
               amount: 1
               doAfter: 2
-            - tool: Screwing
-              doAfter: 1
-
-    - node: CEThinWindowDoorIron
-      entity: CEThinWindowDoorIron
-      edges:
-        - to: CEThinWindowDoorFrameIron
-          steps:
-            - tool: CEMatterManipulation
-              doAfter: 2
-          completed:
-            - !type:SpawnPrototype
-              prototype: CEGlassSheet1
-              amount: 1

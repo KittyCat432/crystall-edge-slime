@@ -11,3 +11,12 @@
               doAfter: 2
     - node: CEMannequinSnowman
       entity: CEMannequinSnowman
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CESnowBlock1
+              amount: 4
+          steps:
+            - tool: Prying
+              doAfter: 2

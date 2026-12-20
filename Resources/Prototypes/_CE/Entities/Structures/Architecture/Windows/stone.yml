@@ -58,8 +58,8 @@
           CEGlassShard:
             min: 1
             max: 2
-      - !type:ChangeConstructionNodeBehavior
-        node: CEWindowFrameStone
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
   - type: Construction
     graph: CEWindowStone
     node: CEWindowStone
@@ -74,6 +74,9 @@
     sprite: _CE/Structures/Architecture/Windows/stone_green.rsi
   - type: Icon
     sprite: _CE/Structures/Architecture/Windows/stone_green.rsi
+  - type: Construction
+    graph: CEWindowStone
+    node: CEWindowStoneGreen
 
 - type: entity
   id: CEWindowStonePurple
@@ -85,3 +88,6 @@
     sprite: _CE/Structures/Architecture/Windows/stone_purple.rsi
   - type: Icon
     sprite: _CE/Structures/Architecture/Windows/stone_purple.rsi
+  - type: Construction
+    graph: CEWindowStone
+    node: CEWindowStonePurple

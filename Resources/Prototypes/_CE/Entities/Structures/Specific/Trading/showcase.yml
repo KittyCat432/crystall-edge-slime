@@ -37,6 +37,9 @@
         - TableMask
         layer:
         - TableLayer
+  - type: Construction
+    graph: CETradeShowcase
+    node: CETradeShowcase
   - type: Anchorable
     delay: 1
   - type: LockedAnchorable

@@ -13,7 +13,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 20
+        damage: 75
       behaviors:
       - !type:SpawnEntitiesBehavior
         spawn:

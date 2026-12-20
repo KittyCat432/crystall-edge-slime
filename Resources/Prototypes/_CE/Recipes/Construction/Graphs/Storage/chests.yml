@@ -22,13 +22,56 @@
           completed:
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
-              amount: 2
+              amount: 5
             - !type:SpawnPrototype
               prototype: CEIronBar1
               amount: 1
           conditions:
           - !type:Locked
             locked: false
+          steps:
+            - tool: Screwing
+              doAfter: 1
+            - tool: Prying
+              doAfter: 3
+
+- type: constructionGraph
+  id: CEGoldChest
+  start: start
+  graph:
+    - node: start
+      actions:
+        - !type:DestroyEntity {}
+      edges:
+        - to: CEGoldChest
+          steps:
+            - material: CEWood
+              amount: 5
+              doAfter: 2
+            - material: CEIronBar
+              amount: 1
+              doAfter: 2
+            - material: CEGoldBar
+              amount: 2
+              doAfter: 2
+
+    - node: CEGoldChest
+      entity: CEGoldChest
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 5
+            - !type:SpawnPrototype
+              prototype: CEIronBar1
+              amount: 1
+            - !type:SpawnPrototype
+              prototype: CEGoldBar1
+              amount: 2
+          conditions:
+            - !type:Locked
+              locked: false
           steps:
             - tool: Screwing
               doAfter: 1

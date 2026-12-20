@@ -1,0 +1,43 @@
+- type: constructionGraph
+  id: CETradeShowcase
+  start: start
+  graph:
+    - node: start
+      actions:
+        - !type:DestroyEntity {}
+      edges:
+        - to: CETradeShowcase
+          steps:
+            - material: CEIronSheet
+              amount: 5
+              doAfter: 2
+            - material: CEBrassRod
+              amount: 2
+              doAfter: 2
+            - material: CEGlass
+              amount: 4
+              doAfter: 2
+
+    - node: CETradeShowcase
+      entity: CETradeShowcase
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEIronSheet1
+              amount: 5
+            - !type:SpawnPrototype
+              prototype: CEBrassRod1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEGlassSheet1
+              amount: 4
+            - !type:EmptyAllContainers {}
+          conditions:
+            - !type:Locked
+              locked: false
+          steps:
+            - tool: Screwing
+              doAfter: 1
+            - tool: Prying
+              doAfter: 3

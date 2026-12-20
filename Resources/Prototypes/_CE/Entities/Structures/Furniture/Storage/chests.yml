@@ -24,15 +24,15 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 50
+        damage: 100
       behaviors:
       - !type:SpawnEntitiesBehavior
         spawn:
           CEWoodenPlanks1:
-            min: 3
-            max: 5
-          CEScrapIron1:
             min: 1
+            max: 3
+          CEScrapIron1:
+            min: 0
             max: 1
       - !type:PlaySoundBehavior
         sound:
@@ -91,7 +91,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 50
+        damage: 100
       behaviors:
       - !type:SpawnEntitiesBehavior
         spawn:
@@ -99,10 +99,15 @@
             min: 0
             max: 2
           CEScrapIron1:
-            min: 1
+            min: 0
             max: 1
       - !type:PlaySoundBehavior
         sound:
           collection: MetalBreak
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
+  - type: Construction
+    graph: CEGoldChest
+    node: CEGoldChest
+    containers:
+    - entity_storage

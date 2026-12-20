@@ -1,0 +1,37 @@
+- type: constructionGraph
+  id: CEClockBig
+  start: start
+  graph:
+    - node: start
+      actions:
+        - !type:DestroyEntity {}
+      edges:
+        - to: CEClockBig
+          steps:
+            - material: CEWood
+              amount: 6
+              doAfter: 2
+            - material: CEBrassSheet
+              amount: 2
+              doAfter: 2
+            - material: CEGlass
+              amount: 1
+              doAfter: 2
+
+    - node: CEClockBig
+      entity: CEClockBig
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 6
+            - !type:SpawnPrototype
+              prototype: CEBrassSheet1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEGlassSheet1
+              amount: 1
+          steps:
+            - tool: Prying
+              doAfter: 3

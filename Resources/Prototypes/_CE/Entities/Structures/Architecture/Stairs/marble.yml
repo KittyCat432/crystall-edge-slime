@@ -34,6 +34,10 @@
   - CEZLevelStairsMarbleBase
   id: CEZLevelStairsMarble
   name: marble stairs
+  components:
+  - type: Construction
+    graph: CEZLevelStairs
+    node: CEZLevelStairsMarble
 
 - type: entity
   parent:
@@ -42,6 +46,10 @@
   id: CEZLevelStairsMarbleCorner
   name: marble stairs
   suffix: Corner
+  components:
+  - type: Construction
+    graph: CEZLevelStairs
+    node: CEZLevelStairsMarbleCorner
 
 - type: entity
   parent:
@@ -50,3 +58,7 @@
   id: CEZLevelStairsMarbleCornerInner
   name: marble stairs
   suffix: Inner Corner
+  components:
+  - type: Construction
+    graph: CEZLevelStairs
+    node: CEZLevelStairsMarbleCornerInner

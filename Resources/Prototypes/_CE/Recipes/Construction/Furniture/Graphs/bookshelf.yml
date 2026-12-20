@@ -1,0 +1,51 @@
+- type: constructionGraph
+  id: CEBookshelfWooden
+  start: start
+  graph:
+    - node: start
+      actions:
+        - !type:DestroyEntity {}
+      edges:
+        - to: CEBookshelfWooden
+          steps:
+            - material: CEWood
+              amount: 6
+              doAfter: 2
+
+    - node: CEBookshelfWooden
+      entity: CEBookshelfWooden
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 6
+          steps:
+            - tool: Prying
+              doAfter: 3
+
+- type: constructionGraph
+  id: CEBookshelfStone
+  start: start
+  graph:
+    - node: start
+      actions:
+        - !type:DestroyEntity {}
+      edges:
+        - to: CEBookshelfStone
+          steps:
+            - material: CEStone
+              amount: 6
+              doAfter: 2
+
+    - node: CEBookshelfStone
+      entity: CEBookshelfStone
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEStoneBlock1
+              amount: 6
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4

@@ -13,3 +13,12 @@
               doAfter: 3
     - node: CECabinetWooden
       entity: CECabinetWooden
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 6
+          steps:
+            - tool: Prying
+              doAfter: 2

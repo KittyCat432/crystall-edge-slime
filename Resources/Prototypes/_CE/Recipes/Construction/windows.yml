@@ -1,0 +1,84 @@
+- type: construction
+  hide: false
+  id: CEWindowWooden
+  graph: CEWindowWooden
+  startNode: start
+  targetNode: CEWindowWooden
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false
+  id: CEWindowStone
+  graph: CEWindowStone
+  startNode: start
+  targetNode: CEWindowStone
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false
+  id: CEWindowStoneGreen
+  graph: CEWindowStone
+  startNode: start
+  targetNode: CEWindowStoneGreen
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false
+  id: CEWindowStonePurple
+  graph: CEWindowStone
+  startNode: start
+  targetNode: CEWindowStonePurple
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false
+  id: CEWindowMarbleBrick
+  graph: CEWindowMarbleBrick
+  startNode: start
+  targetNode: CEWindowMarbleBrick
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false
+  id: CEThinWindowIron
+  graph: CEThinWindowIron
+  startNode: start
+  targetNode: CEThinWindowIron
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+

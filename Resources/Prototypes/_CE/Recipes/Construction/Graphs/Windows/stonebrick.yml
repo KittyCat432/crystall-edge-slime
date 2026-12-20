@@ -4,15 +4,89 @@
   graph:
     - node: start
       edges:
-        - to: CEWindowFrameStone
+        - to: CEWindowStone
           completed:
             - !type:SnapToGrid
               southRotation: true
           steps:
             - material: CEStone
               amount: 2
-              doAfter: 5
+              doAfter: 3
+            - material: CEGlass
+              amount: 2
+              doAfter: 2
+        - to: CEWindowStoneGreen
+          completed:
+            - !type:SnapToGrid
+              southRotation: true
+          steps:
+            - material: CEStone
+              amount: 2
+              doAfter: 3
+            - material: CEGlass
+              amount: 2
+              doAfter: 2
+        - to: CEWindowStonePurple
+          completed:
+            - !type:SnapToGrid
+              southRotation: true
+          steps:
+            - material: CEStone
+              amount: 2
+              doAfter: 3
+            - material: CEGlass
+              amount: 2
+              doAfter: 2
 
+    - node: CEWindowStone
+      entity: CEWindowStone
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEStoneBlock1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEGlassSheet1
+              amount: 2
+            - !type:DeleteEntity {}
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
+
+    - node: CEWindowStoneGreen
+      entity: CEWindowStoneGreen
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEStoneBlock1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEGlassSheet1
+              amount: 2
+            - !type:DeleteEntity {}
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
+
+    - node: CEWindowStonePurple
+      entity: CEWindowStonePurple
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEStoneBlock1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEGlassSheet1
+              amount: 2
+            - !type:DeleteEntity {}
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
+
+    # Existing frames remain usable.
     - node: CEWindowFrameStone
       entity: CEWindowFrameStone
       edges:
@@ -24,23 +98,9 @@
             - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
-              doAfter: 2
+              doAfter: 4
         - to: CEWindowStone
           steps:
             - material: CEGlass
               amount: 2
               doAfter: 2
-
-    - node: CEWindowStone
-      entity: CEWindowStone
-      edges:
-        - to: CEWindowFrameStone
-          steps:
-            - tool: Screwing
-              doAfter: 1
-            - tool: Anchoring
-              doAfter: 2
-          completed:
-            - !type:SpawnPrototype
-              prototype: CEGlassSheet1
-              amount: 2

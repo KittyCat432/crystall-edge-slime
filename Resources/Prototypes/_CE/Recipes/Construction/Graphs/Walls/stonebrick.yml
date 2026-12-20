@@ -4,15 +4,29 @@
   graph:
     - node: start
       edges:
-        - to: CEWallFrameStoneBrick
+        - to: CEWallStoneBrick
           completed:
             - !type:SnapToGrid
               southRotation: true
           steps:
             - material: CEStone
-              amount: 2
-              doAfter: 3
+              amount: 4
+              doAfter: 4
 
+    - node: CEWallStoneBrick
+      entity: CEWallStoneBrick
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEStoneBlock1
+              amount: 4
+            - !type:DeleteEntity {}
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
+
+    # Keep existing frames usable in saved maps.
     - node: CEWallFrameStoneBrick
       entity: CEWallFrameStoneBrick
       edges:
@@ -30,16 +44,3 @@
             - material: CEStone
               amount: 2
               doAfter: 3
-
-    - node: CEWallStoneBrick
-      entity: CEWallStoneBrick
-      edges:
-        - to: CEWallFrameStoneBrick
-          steps:
-            - tool: CEMatterManipulation
-              doAfter: 3
-          completed:
-            - !type:SpawnPrototype
-              prototype: CEStoneBlock1
-              amount: 2
-

@@ -4,26 +4,46 @@
   graph:
     - node: start
       edges:
-        - to: CEIronDoorFrame
+        - to: CEIronDoor
           completed:
             - !type:SnapToGrid
               southRotation: true
           steps:
             - material: CEIronSheet
+              amount: 5
+              doAfter: 4
+        - to: CEIronDoorWindowed
+          completed:
+            - !type:SnapToGrid
+              southRotation: true
+          steps:
+            - material: CEIronSheet
+              amount: 4
+              doAfter: 4
+            - material: CEIronRod
               amount: 2
-              doAfter: 3
-
+              doAfter: 2
     - node: startMirrored
       edges:
-        - to: CEIronDoorFrameMirrored
+        - to: CEIronDoorMirrored
           completed:
             - !type:SnapToGrid
               southRotation: true
           steps:
             - material: CEIronSheet
+              amount: 5
+              doAfter: 4
+        - to: CEIronDoorWindowedMirrored
+          completed:
+            - !type:SnapToGrid
+              southRotation: true
+          steps:
+            - material: CEIronSheet
+              amount: 4
+              doAfter: 4
+            - material: CEIronRod
               amount: 2
-              doAfter: 3
-
+              doAfter: 2
     - node: CEIronDoorFrame
       entity: CEIronDoorFrame
       actions:
@@ -108,66 +128,78 @@
 
     - node: CEIronDoor
       entity: CEIronDoor
+      actions:
+        - !type:SetAnchor {}
       edges:
-        - to: CEIronDoorFrame
+        - to: start
           conditions:
           - !type:Locked
             locked: false
           steps:
             - tool: CEMatterManipulation
-              doAfter: 2
+              doAfter: 4
           completed:
             - !type:SpawnPrototype
               prototype: CEIronSheet1
-              amount: 3
-
-    - node: CEIronDoorMirrored
-      entity: CEIronDoorMirrored
-      edges:
-        - to: CEIronDoorFrameMirrored
-          conditions:
-          - !type:Locked
-            locked: false
-          steps:
-            - tool: CEMatterManipulation
-              doAfter: 2
-          completed:
-            - !type:SpawnPrototype
-              prototype: CEIronSheet1
-              amount: 3
+              amount: 5
+            - !type:DeleteEntity {}
 
     - node: CEIronDoorWindowed
       entity: CEIronDoorWindowed
+      actions:
+        - !type:SetAnchor {}
       edges:
-        - to: CEIronDoorFrame
+        - to: start
           conditions:
           - !type:Locked
             locked: false
           steps:
             - tool: CEMatterManipulation
-              doAfter: 2
+              doAfter: 4
           completed:
+            - !type:SpawnPrototype
+              prototype: CEIronSheet1
+              amount: 4
             - !type:SpawnPrototype
               prototype: CEIronRod1
               amount: 2
+            - !type:DeleteEntity {}
+
+    - node: CEIronDoorMirrored
+      entity: CEIronDoorMirrored
+      actions:
+        - !type:SetAnchor {}
+      edges:
+        - to: startMirrored
+          conditions:
+          - !type:Locked
+            locked: false
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
+          completed:
             - !type:SpawnPrototype
               prototype: CEIronSheet1
-              amount: 2
+              amount: 5
+            - !type:DeleteEntity {}
 
     - node: CEIronDoorWindowedMirrored
       entity: CEIronDoorWindowedMirrored
+      actions:
+        - !type:SetAnchor {}
       edges:
-        - to: CEIronDoorFrameMirrored
+        - to: startMirrored
           conditions:
           - !type:Locked
             locked: false
           steps:
             - tool: CEMatterManipulation
-              doAfter: 2
+              doAfter: 4
           completed:
+            - !type:SpawnPrototype
+              prototype: CEIronSheet1
+              amount: 4
             - !type:SpawnPrototype
               prototype: CEIronRod1
               amount: 2
-            - !type:SpawnPrototype
-              prototype: CEIronSheet1
-              amount: 2
+            - !type:DeleteEntity {}

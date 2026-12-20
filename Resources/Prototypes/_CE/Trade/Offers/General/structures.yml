@@ -371,22 +371,3 @@
   reward:
   - !type:CETradeSpawnReward
     proto: CEPaintingSunsetItem
-
-- type: tradeOffer
-  id: BuyTradeShowcase
-  list: General
-  category: Structures
-  preview: CETradeShowcase
-  stock: 3
-  reward:
-  - !type:CETradeSpawnReward
-    proto: CETradeShowcaseItem
-
-- type: tradeOffer
-  id: BuyMachineCoreWorkbench
-  list: General
-  category: Structures
-  preview: CEWorkbench
-  reward:
-  - !type:CETradeSpawnReward
-    proto: CEWorkbenchItem

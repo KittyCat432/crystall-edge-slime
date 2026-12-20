@@ -76,3 +76,26 @@
     volume: -3
     sound:
       path: /Audio/_CE/Ambience/normalizer_working.ogg
+  - type: Construction
+    graph: CESolutionNormalizer
+    node: CESolutionNormalizer
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          CEScrapBrass1:
+            min: 1
+            max: 2

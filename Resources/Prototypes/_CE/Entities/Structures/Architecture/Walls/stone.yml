@@ -72,8 +72,8 @@
           CEStoneBlock1:
             min: 3
             max: 4
-      - !type:ChangeConstructionNodeBehavior
-        node: CEWallFrameStoneBrick
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
   - type: Construction
     graph: CEWallStoneBrick
     node: CEWallStoneBrick

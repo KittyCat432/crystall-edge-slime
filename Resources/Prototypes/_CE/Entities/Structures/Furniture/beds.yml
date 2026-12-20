@@ -117,6 +117,9 @@
           CEWoodenPlanks1:
             min: 1
             max: 2
+  - type: Construction
+    graph: CEBedFrameWooden
+    node: CEBedFrameWooden
 
 - type: entity
   id: CEWoodenBed

@@ -82,7 +82,7 @@ CEClothingHeadFedoraHunterGreen: CEClothingHeadFedoraGreen
 CEClothingHeadFedoraHunterRed: CEClothingHeadFedoraRed
 
 # 2026-07-17
-CEGridStabilityCoreEntity: CEGridStabilityCore
+CEGridStabilityCoreEntity: null
 
 # 2026-07-21
 CESpawnPointTailorMerchant: null

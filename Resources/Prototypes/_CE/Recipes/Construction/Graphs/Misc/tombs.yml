@@ -13,6 +13,15 @@
               doAfter: 2
     - node: CETombstone
       entity: CETombstone
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEStoneBlock1
+              amount: 5
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
 
 - type: constructionGraph
   id: CETombstoneCross
@@ -29,6 +38,15 @@
               doAfter: 2
     - node: CETombstoneCross
       entity: CETombstoneCross
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEStoneBlock1
+              amount: 5
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
 
 - type: constructionGraph
   id: CETombstoneCross2
@@ -45,3 +63,12 @@
               doAfter: 2
     - node: CETombstoneCross2
       entity: CETombstoneCross2
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEStoneBlock1
+              amount: 5
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4

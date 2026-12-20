@@ -1,6 +1,5 @@
-# One shared graph for the whole stairs/roof family. Every shape (straight/corner/inner corner)
-# starts as the same wooden CEZLevelStairsFrame*, and branches into wood, stone, or a
-# red/green/blue tile roof depending on what covering material gets nailed onto it.
+# One shared graph for the whole stairs/roof family. Every variant is built in one step.
+# Frame nodes only keep frames from saved maps usable.
 
 - type: constructionGraph
   id: CEZLevelStairs
@@ -8,6 +7,120 @@
   graph:
     - node: start
       edges:
+        - to: CEZLevelStairsMarble
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+            - material: CEMarbleStone
+              amount: 2
+              doAfter: 2
+        - to: CEZLevelStairsMarbleCorner
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+            - material: CEMarbleStone
+              amount: 2
+              doAfter: 2
+        - to: CEZLevelStairsWooden
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 3
+              doAfter: 2
+        - to: CEZLevelStairsWoodenCorner
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 3
+              doAfter: 2
+        - to: CEZLevelStairsStone
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+            - material: CEStone
+              amount: 2
+              doAfter: 2
+        - to: CEZLevelStairsStoneCorner
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+            - material: CEStone
+              amount: 2
+              doAfter: 2
+        - to: CEZLevelStairsRoofRed
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+            - material: CEFloorTileRoofRed
+              amount: 2
+              doAfter: 2
+        - to: CEZLevelStairsRoofRedCorner
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+            - material: CEFloorTileRoofRed
+              amount: 2
+              doAfter: 2
+        - to: CEZLevelStairsRoofGreen
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+            - material: CEFloorTileRoofGreen
+              amount: 2
+              doAfter: 2
+        - to: CEZLevelStairsRoofGreenCorner
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+            - material: CEFloorTileRoofGreen
+              amount: 2
+              doAfter: 2
+        - to: CEZLevelStairsRoofBlue
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+            - material: CEFloorTileRoofBlue
+              amount: 2
+              doAfter: 2
+        - to: CEZLevelStairsRoofBlueCorner
+          completed:
+            - !type:SnapToGrid
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+            - material: CEFloorTileRoofBlue
+              amount: 2
+              doAfter: 2
         - to: CEZLevelStairsFrame
           completed:
             - !type:SnapToGrid
@@ -71,6 +184,15 @@
     - node: CEZLevelStairsFrameCorner
       entity: CEZLevelStairsFrameCorner
       edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
+            - !type:DeleteEntity {}
+          steps:
+            - tool: Prying
+              doAfter: 2
         - to: CEZLevelStairsFrame
           steps:
             - tool: Screwing
@@ -118,6 +240,15 @@
     - node: CEZLevelStairsFrameCornerInner
       entity: CEZLevelStairsFrameCornerInner
       edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
+            - !type:DeleteEntity {}
+          steps:
+            - tool: Prying
+              doAfter: 2
         - to: CEZLevelStairsFrameCorner
           steps:
             - tool: Screwing
@@ -163,11 +294,12 @@
     - node: CEZLevelStairsWooden
       entity: CEZLevelStairsWooden
       edges:
-        - to: CEZLevelStairsFrame
+        - to: start
           completed:
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
-              amount: 1
+              amount: 3
+            - !type:DeleteEntity {}
           steps:
             - tool: Prying
               doAfter: 3
@@ -175,11 +307,12 @@
     - node: CEZLevelStairsWoodenCorner
       entity: CEZLevelStairsWoodenCorner
       edges:
-        - to: CEZLevelStairsFrameCorner
+        - to: start
           completed:
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
-              amount: 1
+              amount: 3
+            - !type:DeleteEntity {}
           steps:
             - tool: Prying
               doAfter: 3
@@ -187,11 +320,12 @@
     - node: CEZLevelStairsWoodenCornerInner
       entity: CEZLevelStairsWoodenCornerInner
       edges:
-        - to: CEZLevelStairsFrameCornerInner
+        - to: start
           completed:
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
-              amount: 1
+              amount: 3
+            - !type:DeleteEntity {}
           steps:
             - tool: Prying
               doAfter: 3
@@ -201,11 +335,15 @@
     - node: CEZLevelStairsStone
       entity: CEZLevelStairsStone
       edges:
-        - to: CEZLevelStairsFrame
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEStoneBlock1
               amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2
@@ -213,11 +351,15 @@
     - node: CEZLevelStairsStoneCorner
       entity: CEZLevelStairsStoneCorner
       edges:
-        - to: CEZLevelStairsFrameCorner
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEStoneBlock1
               amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2
@@ -225,11 +367,15 @@
     - node: CEZLevelStairsStoneCornerInner
       entity: CEZLevelStairsStoneCornerInner
       edges:
-        - to: CEZLevelStairsFrameCornerInner
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEStoneBlock1
               amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2
@@ -239,11 +385,15 @@
     - node: CEZLevelStairsRoofRed
       entity: CEZLevelStairsRoofRed
       edges:
-        - to: CEZLevelStairsFrame
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEFloorTileRoofRed
               amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2
@@ -251,11 +401,15 @@
     - node: CEZLevelStairsRoofRedCorner
       entity: CEZLevelStairsRoofRedCorner
       edges:
-        - to: CEZLevelStairsFrameCorner
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEFloorTileRoofRed
               amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2
@@ -263,11 +417,15 @@
     - node: CEZLevelStairsRoofRedCornerInner
       entity: CEZLevelStairsRoofRedCornerInner
       edges:
-        - to: CEZLevelStairsFrameCornerInner
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEFloorTileRoofRed
               amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2
@@ -277,11 +435,15 @@
     - node: CEZLevelStairsRoofGreen
       entity: CEZLevelStairsRoofGreen
       edges:
-        - to: CEZLevelStairsFrame
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEFloorTileRoofGreen
               amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2
@@ -289,11 +451,15 @@
     - node: CEZLevelStairsRoofGreenCorner
       entity: CEZLevelStairsRoofGreenCorner
       edges:
-        - to: CEZLevelStairsFrameCorner
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEFloorTileRoofGreen
               amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2
@@ -301,11 +467,15 @@
     - node: CEZLevelStairsRoofGreenCornerInner
       entity: CEZLevelStairsRoofGreenCornerInner
       edges:
-        - to: CEZLevelStairsFrameCornerInner
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEFloorTileRoofGreen
               amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2
@@ -315,11 +485,15 @@
     - node: CEZLevelStairsRoofBlue
       entity: CEZLevelStairsRoofBlue
       edges:
-        - to: CEZLevelStairsFrame
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEFloorTileRoofBlue
               amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2
@@ -327,11 +501,15 @@
     - node: CEZLevelStairsRoofBlueCorner
       entity: CEZLevelStairsRoofBlueCorner
       edges:
-        - to: CEZLevelStairsFrameCorner
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEFloorTileRoofBlue
               amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2
@@ -339,11 +517,65 @@
     - node: CEZLevelStairsRoofBlueCornerInner
       entity: CEZLevelStairsRoofBlueCornerInner
       edges:
-        - to: CEZLevelStairsFrameCornerInner
+        - to: start
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
             - !type:SpawnPrototype
               prototype: CEFloorTileRoofBlue
               amount: 2
+            - !type:DeleteEntity {}
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 2
+
+    # Marble stairs
+
+    - node: CEZLevelStairsMarble
+      entity: CEZLevelStairsMarble
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEMarbleBlock1
+              amount: 2
+            - !type:DeleteEntity {}
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 2
+
+    - node: CEZLevelStairsMarbleCorner
+      entity: CEZLevelStairsMarbleCorner
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEMarbleBlock1
+              amount: 2
+            - !type:DeleteEntity {}
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 2
+
+    - node: CEZLevelStairsMarbleCornerInner
+      entity: CEZLevelStairsMarbleCornerInner
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEMarbleBlock1
+              amount: 2
+            - !type:DeleteEntity {}
           steps:
             - tool: CEMatterManipulation
               doAfter: 2

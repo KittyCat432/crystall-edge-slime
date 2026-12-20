@@ -1,0 +1,26 @@
+- type: constructionGraph
+  id: CESolutionNormalizer
+  start: start
+  graph:
+    - node: start
+      actions:
+        - !type:DestroyEntity {}
+    - node: CESolutionNormalizer
+      entity: CESolutionNormalizer
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEBrassSheet1
+              amount: 5
+            - !type:SpawnPrototype
+              prototype: CEMachinePartCoalDiffuser1
+              amount: 1
+            - !type:SpawnPrototype
+              prototype: CEGlassSheet1
+              amount: 5
+          steps:
+            - tool: Screwing
+              doAfter: 1
+            - tool: Prying
+              doAfter: 3

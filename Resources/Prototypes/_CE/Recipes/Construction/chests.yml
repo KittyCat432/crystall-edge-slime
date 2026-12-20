@@ -1,0 +1,26 @@
+- type: construction
+  hide: false
+  id: CEWoodenChest
+  graph: CEWoodenChest
+  startNode: start
+  targetNode: CEWoodenChest
+  category: construction-category-storage
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false
+  id: CEGoldChest
+  graph: CEGoldChest
+  startNode: start
+  targetNode: CEGoldChest
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked

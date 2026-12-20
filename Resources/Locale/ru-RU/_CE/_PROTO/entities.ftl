@@ -3160,29 +3160,11 @@ ent-CEKeyTavernDorm10 = { ent-CEKeyTavernRoomBase }
     .desc = { ent-CEKeyTavernRoomBase.desc }
     .suffix = Общежитие таверны 10
 
-ent-CEKeyTailorShop = { ent-CEKeyIronBlank }
-    .desc = { ent-CEKeyIronBlank.desc }
-    .suffix = Tailor Shop
 
-ent-CEKeyTailorHome = { ent-CEKeyIronBlank }
-    .desc = { ent-CEKeyIronBlank.desc }
-    .suffix = Tailor Home
 
-ent-CEKeyPharmacyShop = { ent-CEKeyIronBlank }
-    .desc = { ent-CEKeyIronBlank.desc }
-    .suffix = Pharmacy Shop
 
-ent-CEKeyPharmacyHome = { ent-CEKeyIronBlank }
-    .desc = { ent-CEKeyIronBlank.desc }
-    .suffix = Pharmacy Home
 
-ent-CEKeyHomeGoodsShop = { ent-CEKeyIronBlank }
-    .desc = { ent-CEKeyIronBlank.desc }
-    .suffix = Home Goods Shop
 
-ent-CEKeyHomeGoodsHome = { ent-CEKeyIronBlank }
-    .desc = { ent-CEKeyIronBlank.desc }
-    .suffix = Home Goods Home
 
 ent-CEWeaponClubWooden = тяжёлая дубина
     .desc = Тяжёлая деревянная дубина. Тупая, жестокая и эффективная.
@@ -3535,29 +3517,11 @@ ent-CEWoodenDoorTavernDorm10 = {{ ent-CEWoodenDoor }}
     .desc = { ent-CEWoodenDoor.desc }
     .suffix = Общежитие таверны 10
 
-ent-CEWoodenDoorTailorShop = { ent-CEWoodenDoorWindowed }
-    .desc = { ent-CEWoodenDoorWindowed.desc }
-    .suffix = Tailor Shop
 
-ent-CEWoodenDoorTailorHome = { ent-CEWoodenDoor }
-    .desc = { ent-CEWoodenDoor.desc }
-    .suffix = Tailor Home
 
-ent-CEWoodenDoorHomeGoodsShop = { ent-CEWoodenDoorWindowed }
-    .desc = { ent-CEWoodenDoorWindowed.desc }
-    .suffix = Home Goods Shop
 
-ent-CEWoodenDoorHomeGoodsHome = { ent-CEWoodenDoor }
-    .desc = { ent-CEWoodenDoor.desc }
-    .suffix = Home Goods Home
 
-ent-CEWoodenDoorPharmacyShop = { ent-CEWoodenDoorWindowed }
-    .desc = { ent-CEWoodenDoorWindowed.desc }
-    .suffix = Pharmacy Shop
 
-ent-CEWoodenDoorPharmacyHome = { ent-CEWoodenDoor }
-    .desc = { ent-CEWoodenDoor.desc }
-    .suffix = Pharmacy Home
 
 ent-CEBaseFenceBig = большой забор
     .desc = Вам определённо нужно полотенце, чтобы добраться на другую сторону
@@ -4656,13 +4620,7 @@ ent-CEConveyorStairsReverse = { ent-CEConveyorStairs }
     .desc = { ent-CEConveyorStairs.desc }
     .suffix = Обратная
 
-ent-CEGridStabilityCore = ядро летающего острова
-    .desc = Энергия этого воздушного кристалла способна удерживать в воздухе огромный остров. Берегите его как зеницу ока: жизни всех обитателей зависят от его целостности.
-    .suffix = 50 range
 
-ent-CEGridStabilityCoreNatural = природное ядро левитации
-    .desc = { ent-CEGridStabilityCore.desc }
-    .suffix = 25 range
 
 ent-CEIsolator = изолирующая петля
     .desc = Предотвращает нежелательные соединения между трубами.
@@ -4682,24 +4640,10 @@ ent-CELamppostCurve = { ent-CELamppostBase }
     .desc = { ent-CELamppostBase.desc }
     .suffix = Изогнутый
 
-ent-CEShuttleWingBase = крыло дирижабля
-    .desc = Гигантские перепончатые крылья, способные, вместе с магией, удерживать в воздухе самые тяжёлые объекты.
 
-ent-CEShuttleWingSmallR = { ent-CEShuttleWingBase }
-    .desc = { ent-CEShuttleWingBase.desc }
-    .suffix = Правое, Малое
 
-ent-CEShuttleWingSmallL = { ent-CEShuttleWingBase }
-    .desc = { ent-CEShuttleWingBase.desc }
-    .suffix = Левое, Малое
 
-ent-CEShuttleWingBigL = { ent-CEShuttleWingBase }
-    .desc = { ent-CEShuttleWingBase.desc }
-    .suffix = Левое, Большое
 
-ent-CEShuttleWingBigR = { ent-CEShuttleWingBase }
-    .desc = { ent-CEShuttleWingBase.desc }
-    .suffix = Правое, Большое
 
 ent-CEWallLightBase = настенная лампа
     .desc = Осветительный прибор. Потребляет энергию и производит свет.
@@ -4919,9 +4863,6 @@ ent-CETradeTableHomeDecor = { ent-CETradeCarpetBase }
     .desc = { ent-CETradeCarpetBase.desc }
     .suffix = home decor
 
-ent-CETradeTableTailors = { ent-CETradeCarpetBase }
-    .desc = { ent-CETradeCarpetBase.desc }
-    .suffix = tailors
 
 ent-CETradeTableDwarfMiners = { ent-CETradeCarpetBase }
     .desc = { ent-CETradeCarpetBase.desc }
@@ -6146,17 +6087,8 @@ ent-CEWoodenDoorTavernStaffMirrored = { ent-CEWoodenDoorTavernStaff }
     .desc = { ent-CEWoodenDoorTavernStaff.desc }
     .suffix = Персонал таверны, Отзеркалено
 
-ent-CEWoodenDoorTailorShopMirrored = { ent-CEWoodenDoorTailorShop }
-    .desc = { ent-CEWoodenDoorTailorShop.desc }
-    .suffix = Tailor Shop, Mirrored
 
-ent-CEWoodenDoorHomeGoodsShopMirrored = { ent-CEWoodenDoorHomeGoodsShop }
-    .desc = { ent-CEWoodenDoorHomeGoodsShop.desc }
-    .suffix = Home Goods Shop, Mirrored
 
-ent-CEWoodenDoorPharmacyShopMirrored = { ent-CEWoodenDoorPharmacyShop }
-    .desc = { ent-CEWoodenDoorPharmacyShop.desc }
-    .suffix = Pharmacy Shop, Mirrored
 
 ent-CEFenceBigWooden = { ent-CEBaseFenceBig }
     .desc = { ent-CEBaseFenceBig.desc }

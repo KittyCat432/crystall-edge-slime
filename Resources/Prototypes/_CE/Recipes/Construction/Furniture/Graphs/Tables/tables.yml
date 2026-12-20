@@ -6,6 +6,16 @@
       actions:
         - !type:DestroyEntity {}
       edges:
+        - to: CETableWooden
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+        - to: CETableWoodenCounter
+          steps:
+            - material: CEWood
+              amount: 3
+              doAfter: 2
         - to: CETableWoodenFrame
           steps:
             - material: CEWood
@@ -32,14 +42,14 @@
     - node: CETableWooden
       entity: CETableWooden
       edges:
-        - to: CETableWoodenFrame
-          steps:
-            - tool: Prying
-              doAfter: 1
+        - to: start
           completed:
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
-              amount: 1
+              amount: 2
+          steps:
+            - tool: Prying
+              doAfter: 1
         - to: CETableWoodenCounter
           steps:
             - material: CEWood
@@ -107,3 +117,99 @@
         - !type:SpawnPrototype
           prototype: CEWoodenPlanks1
           amount: 3
+
+- type: constructionGraph
+  id: CESewingWorkbench
+  start: start
+  graph:
+    - node: start
+      actions:
+        - !type:DestroyEntity {}
+      edges:
+        - to: CESewingWorkbench
+          steps:
+            - material: CEWood
+              amount: 4
+              doAfter: 2
+            - material: CECloth
+              amount: 2
+              doAfter: 2
+
+    - node: CESewingWorkbench
+      entity: CESewingWorkbench
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 4
+            - !type:SpawnPrototype
+              prototype: CECloth1
+              amount: 2
+          steps:
+            - tool: Prying
+              doAfter: 5
+
+- type: constructionGraph
+  id: CETableWoodenMetallic
+  start: start
+  graph:
+    - node: start
+      actions:
+        - !type:DestroyEntity {}
+      edges:
+        - to: CETableWoodenMetallic
+          steps:
+            - material: CEWood
+              amount: 2
+              doAfter: 2
+            - material: CEIronRod
+              amount: 2
+              doAfter: 2
+
+    - node: CETableWoodenMetallic
+      entity: CETableWoodenMetallic
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: CEIronRod1
+              amount: 2
+          steps:
+            - tool: Prying
+              doAfter: 3
+
+- type: constructionGraph
+  id: CETableWoodenMetallicCounter
+  start: start
+  graph:
+    - node: start
+      actions:
+        - !type:DestroyEntity {}
+      edges:
+        - to: CETableWoodenMetallicCounter
+          steps:
+            - material: CEWood
+              amount: 3
+              doAfter: 2
+            - material: CEIronRod
+              amount: 2
+              doAfter: 2
+
+    - node: CETableWoodenMetallicCounter
+      entity: CETableWoodenMetallicCounter
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 3
+            - !type:SpawnPrototype
+              prototype: CEIronRod1
+              amount: 2
+          steps:
+            - tool: Prying
+              doAfter: 3

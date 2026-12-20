@@ -1,0 +1,13 @@
+- type: construction
+  hide: false
+  id: CEClockBig
+  graph: CEClockBig
+  startNode: start
+  targetNode: CEClockBig
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked

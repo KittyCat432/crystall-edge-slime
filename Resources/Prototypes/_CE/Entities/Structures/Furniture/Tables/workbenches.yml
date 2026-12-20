@@ -154,10 +154,9 @@
     - CERecipeSewing
     craftSound:
       collection: CEHammering
-  - type: CEPackable
-    result: CESewingWorkbenchItem
-    qualities: [ Prying ]
-    delay: 3
+  - type: Construction
+    graph: CESewingWorkbench
+    node: CESewingWorkbench
   - type: Damageable
     damageModifierSet: CEWood
   - type: Injurable

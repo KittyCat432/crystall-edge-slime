@@ -99,6 +99,10 @@
   - type: Construction
     graph: CELargeWoodenCrate
     node: CELargeWoodenCrate
+  - type: Storage
+    ignorelist:
+      components:
+      - Tool
 
 - type: entity
   id: CESmallWoodenCrate
@@ -133,6 +137,10 @@
   - type: Construction
     graph: CESmallWoodenCrate
     node: CESmallWoodenCrate
+  - type: Storage
+    ignorelist:
+      components:
+      - Tool
 
 - type: entity
   id: CESmallBrassCrate
@@ -159,9 +167,13 @@
         spawn:
           CEScrapBrass1:
             min: 1
-            max: 2
+            max: 1
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
   - type: Construction
     graph: CESmallBrassCrate
     node: CESmallBrassCrate
+  - type: Storage
+    ignorelist:
+      components:
+      - Tool

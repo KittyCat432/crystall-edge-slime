@@ -113,6 +113,9 @@
   - type: IconSmooth
     key: state
     base: state
+  - type: Construction
+    graph: CETableWoodenMetallic
+    node: CETableWoodenMetallic
 
 - type: entity
   parent: CEWoodenTableBase
@@ -129,8 +132,8 @@
     key: state
     base: state
   - type: Construction
-    graph: CETableWoodenRound
-    node: CETableWoodenRound
+    graph: CETableWoodenMetallicCounter
+    node: CETableWoodenMetallicCounter
 
 - type: entity
   parent: CEWoodenTableBase
@@ -146,8 +149,8 @@
     sprite: _CE/Structures/Furniture/Tables/wood.rsi
     state: round
   - type: Construction
-    graph: CETableWooden
-    node: CETableWoodenCounter
+    graph: CETableWoodenRound
+    node: CETableWoodenRound
 
 - type: entity
   parent: CETableWooden

@@ -32,8 +32,8 @@
           CEGlassShard:
             min: 1
             max: 1
-      - !type:ChangeConstructionNodeBehavior
-        node: CEThinWindowFrameIron
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
   - type: Construction
     graph: CEThinWindowIron
     node: CEThinWindowIron
@@ -58,8 +58,8 @@
           CEGlassShard:
             min: 1
             max: 1
-      - !type:ChangeConstructionNodeBehavior
-        node: CEThinWindowDoorFrameIron
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
   - type: Construction
     graph: CEThinWindowDoorIron
     node: CEThinWindowDoorIron

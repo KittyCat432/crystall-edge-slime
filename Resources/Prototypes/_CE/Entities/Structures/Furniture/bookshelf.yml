@@ -14,6 +14,9 @@
       - state: book-0
       - map: ["enum.StorageFillLayers.Fill"]
   - type: Storage
+    ignorelist:
+      components:
+      - Tool
     grid:
     - 0,0,5,7
     maxItemSize: Normal
@@ -81,4 +84,7 @@
           CEWoodenPlanks1:
             min: 2
             max: 4
+  - type: Construction
+    graph: CEBookshelfWooden
+    node: CEBookshelfWooden
 

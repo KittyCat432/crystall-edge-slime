@@ -1,0 +1,13 @@
+- type: construction
+  hide: false
+  id: CETradeShowcase
+  graph: CETradeShowcase
+  startNode: start
+  targetNode: CETradeShowcase
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked

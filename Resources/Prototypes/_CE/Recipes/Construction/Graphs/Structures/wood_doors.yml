@@ -4,26 +4,46 @@
   graph:
     - node: start
       edges:
-        - to: CEWoodenDoorFrame
+        - to: CEWoodenDoor
           completed:
             - !type:SnapToGrid
               southRotation: true
           steps:
             - material: CEWood
+              amount: 5
+              doAfter: 4
+        - to: CEWoodenDoorWindowed
+          completed:
+            - !type:SnapToGrid
+              southRotation: true
+          steps:
+            - material: CEWood
+              amount: 4
+              doAfter: 4
+            - material: CEBrassRod
               amount: 2
-              doAfter: 3
-
+              doAfter: 2
     - node: startMirrored
       edges:
-        - to: CEWoodenDoorFrameMirrored
+        - to: CEWoodenDoorMirrored
           completed:
             - !type:SnapToGrid
               southRotation: true
           steps:
             - material: CEWood
+              amount: 5
+              doAfter: 4
+        - to: CEWoodenDoorWindowedMirrored
+          completed:
+            - !type:SnapToGrid
+              southRotation: true
+          steps:
+            - material: CEWood
+              amount: 4
+              doAfter: 4
+            - material: CEBrassRod
               amount: 2
-              doAfter: 3
-
+              doAfter: 2
     - node: CEWoodenDoorFrame
       entity: CEWoodenDoorFrame
       actions:
@@ -112,74 +132,78 @@
 
     - node: CEWoodenDoor
       entity: CEWoodenDoor
+      actions:
+        - !type:SetAnchor {}
       edges:
-        - to: CEWoodenDoorFrame
+        - to: start
           conditions:
           - !type:Locked
             locked: false
           steps:
-            - tool: Prying
-              doAfter: 1
-            - tool: Prying
-              doAfter: 2
+            - tool: CEMatterManipulation
+              doAfter: 4
           completed:
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
-              amount: 3
-
-    - node: CEWoodenDoorMirrored
-      entity: CEWoodenDoorMirrored
-      edges:
-        - to: CEWoodenDoorFrameMirrored
-          conditions:
-          - !type:Locked
-            locked: false
-          steps:
-            - tool: Prying
-              doAfter: 1
-            - tool: Prying
-              doAfter: 2
-          completed:
-            - !type:SpawnPrototype
-              prototype: CEWoodenPlanks1
-              amount: 3
+              amount: 5
+            - !type:DeleteEntity {}
 
     - node: CEWoodenDoorWindowed
       entity: CEWoodenDoorWindowed
+      actions:
+        - !type:SetAnchor {}
       edges:
-        - to: CEWoodenDoorFrame
+        - to: start
           conditions:
           - !type:Locked
             locked: false
           steps:
-            - tool: Prying
-              doAfter: 1
-            - tool: Prying
-              doAfter: 2
+            - tool: CEMatterManipulation
+              doAfter: 4
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 4
             - !type:SpawnPrototype
               prototype: CEBrassRod1
               amount: 2
+            - !type:DeleteEntity {}
+
+    - node: CEWoodenDoorMirrored
+      entity: CEWoodenDoorMirrored
+      actions:
+        - !type:SetAnchor {}
+      edges:
+        - to: startMirrored
+          conditions:
+          - !type:Locked
+            locked: false
+          steps:
+            - tool: CEMatterManipulation
+              doAfter: 4
+          completed:
             - !type:SpawnPrototype
               prototype: CEWoodenPlanks1
-              amount: 2
+              amount: 5
+            - !type:DeleteEntity {}
 
     - node: CEWoodenDoorWindowedMirrored
       entity: CEWoodenDoorWindowedMirrored
+      actions:
+        - !type:SetAnchor {}
       edges:
-        - to: CEWoodenDoorFrameMirrored
+        - to: startMirrored
           conditions:
           - !type:Locked
             locked: false
           steps:
-            - tool: Prying
-              doAfter: 1
-            - tool: Prying
-              doAfter: 2
+            - tool: CEMatterManipulation
+              doAfter: 4
           completed:
+            - !type:SpawnPrototype
+              prototype: CEWoodenPlanks1
+              amount: 4
             - !type:SpawnPrototype
               prototype: CEBrassRod1
               amount: 2
-            - !type:SpawnPrototype
-              prototype: CEWoodenPlanks1
-              amount: 2
+            - !type:DeleteEntity {}

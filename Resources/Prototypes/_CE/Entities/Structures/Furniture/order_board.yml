@@ -40,6 +40,9 @@
       - !type:DoActsBehavior
         acts: ["Destruction"]
   - type: Storage
+    ignorelist:
+      components:
+      - Tool
     grid:
     - 0,0,4,3
     maxItemSize: Small
