@@ -1,0 +1,477 @@
+- type: entity
+  parent:
+  - CEMobSimple
+  - CEMobCombat
+  - CEMobGOAPBase
+  id: CEMobWatcherBase
+  abstract: true
+  categories:
+  - ForkFiltered
+  name: watcher
+  description: A hovering creature with luminous wings and a watchful eye.
+  components:
+  - type: NpcFactionMember
+    factions:
+    - CEMonsters
+  - type: CEZPhysics
+    gravityMultiplier: 0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+          radius: 0.35
+        density: 50
+        mask:
+        - FlyingMobMask
+        layer:
+        - MobLayer
+  - type: CEGOAPSteering
+    climb: false
+  - type: MovementSpeedModifier
+    baseSprintSpeed: 2.5
+    baseFriction: 0.5
+  - type: CEWeapon
+    range: 0.5
+    effectSlots:
+      OnHit:
+      - !type:WeaponArcAttack
+        arcWidth: 40
+        effects:
+        - !type:Damage
+          damage:
+            types:
+              Piercing: 3
+    animations:
+      Primary:
+      - anim: ShadowEaterBite
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      20: Dead
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 250
+      behaviors:
+      - !type:DoActsBehavior
+        acts:
+        - "Destruction"
+  - type: CESpawnAnimation
+    animation: ShadowEaterSpawn
+  - type: CEDestructionEffect
+    effects:
+    - !type:PlaySound
+      positional: true
+      sound:
+        path: /Audio/_CE/Effects/heartbeat.ogg
+        params:
+          variation: 0.1
+          pitch: 0.5
+  - type: CEGOAP
+    behaviors:
+    - Skirmisher
+    - Explorer
+    targets:
+      Enemy: !type:CEGOAPSelectorNearestKnown
+        conditions:
+        - !type:InEnemyFaction
+        - !type:Incapacitated
+          inverted: true
+  - type: CEGOAPEyesPerceptor
+    memoryDuration: 2
+  - type: CEGOAPPainPerceptor
+    memoryDuration: 2
+  - type: Sprite
+    sprite: _CE/Mobs/watcher.rsi
+    layers:
+    - map:
+      - "enum.DamageStateVisualLayers.Base"
+      state: base
+    - map:
+      - "enum.DamageStateVisualLayers.BaseUnshaded"
+      state: unshaded
+      shader: unshaded
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: base
+        BaseUnshaded: unshaded
+      Dead:
+        Base: dead
+        BaseUnshaded: dead-unshaded
+  - type: CEIdleAnimation
+    animation:
+      scaleAnimation:
+      - time: 0
+        scale: 1, 1
+      offsetAnimation:
+      - time: 0
+        offset: 0, 0
+      - time: 0.72
+        offset: 0, 0.12
+        easing: QuadInOut
+      - time: 1.44
+        offset: 0, 0
+        easing: QuadInOut
+
+  - type: CEWalkingAnimation
+    animation:
+      scaleAnimation:
+      - time: 0
+        scale: 1, 1
+      offsetAnimation:
+      - time: 0
+        offset: 0, 0
+      - time: 0.72
+        offset: 0, 0.12
+        easing: QuadInOut
+      - time: 1.44
+        offset: 0, 0
+        easing: QuadInOut
+
+- type: entity
+  parent: CEMobWatcherBase
+  id: CEMobWatcherIcewing
+  name: icewing watcher
+  categories:
+  - ForkFiltered
+  components:
+  - type: CEGOAP
+    actions:
+    - !type:CEGOAPUseAction
+      actionPrototype: CEActionWatcherIceShard
+      target: Enemy
+      range: 7
+      effects:
+        EnemyDead: true
+      cost: 1
+  - type: Sprite
+    layers:
+    - map:
+      - "enum.DamageStateVisualLayers.Base"
+      state: base
+    - map:
+      - "enum.DamageStateVisualLayers.BaseUnshaded"
+      state: unshaded
+      shader: unshaded
+      color: deepskyblue
+  - type: PointLight
+    radius: 1.5
+    energy: 1
+    color: deepskyblue
+
+- type: entity
+  parent: CEMobWatcherBase
+  id: CEMobWatcherMagmawing
+  name: magmawing watcher
+  categories:
+  - ForkFiltered
+  components:
+  - type: CEGOAP
+    actions:
+    - !type:CEGOAPUseAction
+      actionPrototype: CEActionWatcherMagmaVolley
+      target: Enemy
+      range: 7
+      effects:
+        EnemyDead: true
+      cost: 1
+  - type: Sprite
+    layers:
+    - map:
+      - "enum.DamageStateVisualLayers.Base"
+      state: base
+    - map:
+      - "enum.DamageStateVisualLayers.BaseUnshaded"
+      state: unshaded
+      shader: unshaded
+      color: orangered
+  - type: PointLight
+    radius: 1.5
+    energy: 1
+    color: orangered
+
+- type: entity
+  id: CEActionWatcherIceShard
+  name: ice shard
+  description: Fire a volley of ice shards.
+  categories:
+  - HideSpawnMenu
+  - ForkFiltered
+  components:
+  - type: Action
+    itemIconStyle: BigAction
+    useDelay: 5
+  - type: Sprite
+    sprite: _CE/Effects/magic_missile.rsi
+    color: "#80cfff"
+    layers:
+    - state: effect
+      map:
+      - "enum.ActionVisuals.Icon"
+  - type: TargetAction
+    range: 8
+    checkCanAccess: false
+  - type: CEActionRequireLineOfSight
+  - type: CEVisualizeRadiusTargetAction
+  - type: CEVisualizeWideLineAction
+    width: 0.5
+  - type: EntityTargetAction
+  - type: WorldTargetAction
+    event: !type:CEWorldTargetActionAnimationEvent
+      animation: WatcherIceShoot
+
+- type: entityEffectAnimation
+  id: WatcherIceShoot
+  movementSpeed: 0
+  duration: 1.65
+  events:
+    0:
+    - !type:UserAnimation
+      scaleAnimation:
+      - time: 0
+        scale: 1, 1
+      - time: 0.7
+        scale: 0.85, 1.15
+        easing: QuadInOut
+      - time: 0.85
+        scale: 0.85, 1.15
+      - time: 0.94
+        scale: 1.12, 0.9
+        easing: QuadOut
+      - time: 1.04
+        scale: 0.93, 1.07
+        easing: QuadInOut
+      - time: 1.19
+        scale: 1.12, 0.9
+        easing: QuadOut
+      - time: 1.29
+        scale: 0.93, 1.07
+        easing: QuadInOut
+      - time: 1.44
+        scale: 1.12, 0.9
+        easing: QuadOut
+      - time: 1.6
+        scale: 1, 1
+        easing: QuadInOut
+      offsetAnimation:
+      - time: 0
+        offset: 0, 0
+      - time: 0.75
+        offset: 0, 0.1
+        easing: QuadInOut
+      - time: 0.94
+        offset: 0, -0.05
+        easing: QuadOut
+      - time: 1.04
+        offset: 0, 0.05
+        easing: QuadInOut
+      - time: 1.19
+        offset: 0, -0.05
+        easing: QuadOut
+      - time: 1.29
+        offset: 0, 0.05
+        easing: QuadInOut
+      - time: 1.44
+        offset: 0, -0.05
+        easing: QuadOut
+      - time: 1.6
+        offset: 0, 0
+        easing: QuadInOut
+    0.35:
+    - !type:SpawnEntity
+      attached: true
+      effectTarget: User
+      spawns:
+      - CEEffectFrostConsume
+    0.60:
+    - !type:SpawnEntity
+      attached: true
+      effectTarget: User
+      spawns:
+      - CEEffectFrostConsume
+    0.85:
+    - !type:SpawnEntity
+      attached: true
+      effectTarget: User
+      spawns:
+      - CEEffectFrostConsume
+    - !type:Dash
+      distance: -0.35
+      speed: 5
+    - !type:ShootProjectile
+      prototype: CEProjectileWatcherIceShard
+      projectileSpeed: 7.5
+    - !type:PlaySound
+      positional: true
+      sound:
+        path: /Audio/_CE/Effects/ice_burst.ogg
+        params:
+          variation: 0.1
+    1.10:
+    - !type:Dash
+      distance: -0.35
+      speed: 5
+    - !type:ShootProjectile
+      prototype: CEProjectileWatcherIceShard
+      projectileSpeed: 7.5
+    - !type:PlaySound
+      positional: true
+      sound:
+        path: /Audio/_CE/Effects/ice_burst.ogg
+        params:
+          variation: 0.1
+    1.35:
+    - !type:Dash
+      distance: -0.35
+      speed: 5
+    - !type:ShootProjectile
+      prototype: CEProjectileWatcherIceShard
+      projectileSpeed: 7.5
+    - !type:PlaySound
+      positional: true
+      sound:
+        path: /Audio/_CE/Effects/ice_burst.ogg
+        params:
+          variation: 0.1
+
+- type: entity
+  parent: BaseBullet
+  id: CEProjectileWatcherIceShard
+  name: ice shard
+  categories:
+  - HideSpawnMenu
+  components:
+  - type: Sprite
+    sprite: _CE/Effects/magic_missile.rsi
+    color: "#80cfff"
+    layers:
+    - state: effect
+      shader: unshaded
+  - type: PointLight
+    color: "#5eabeb"
+    radius: 1.1
+    energy: 1
+  - type: CEShiny
+    effect: CEEffectShinyEnergyCrystal
+    radius: 0.25
+    minFrequency: 0.04
+    maxFrequency: 0.08
+  - type: Projectile
+    impactEffect: null
+    soundHit: null
+    damage:
+      types:
+        Cold: 5
+        Piercing: 2.5
+
+- type: entity
+  id: CEActionWatcherMagmaVolley
+  name: magma volley
+  description: Fire a spread of three magma projectiles.
+  categories:
+  - HideSpawnMenu
+  - ForkFiltered
+  components:
+  - type: Action
+    itemIconStyle: BigAction
+    useDelay: 5
+  - type: Sprite
+    sprite: _CE/Effects/magic_missile.rsi
+    color: "#ff7a32"
+    layers:
+    - state: effect
+      map:
+      - "enum.ActionVisuals.Icon"
+  - type: TargetAction
+    range: 8
+    checkCanAccess: false
+  - type: CEActionRequireLineOfSight
+  - type: CEVisualizeRadiusTargetAction
+  - type: CEVisualizeWideLineAction
+    width: 0.5
+  - type: EntityTargetAction
+  - type: WorldTargetAction
+    event: !type:CEWorldTargetActionAnimationEvent
+      animation: WatcherMagmaShoot
+
+- type: entityEffectAnimation
+  id: WatcherMagmaShoot
+  movementSpeed: 0
+  duration: 1.5
+  events:
+    0:
+    - !type:UserAnimation
+      scaleAnimation:
+      - time: 0
+        scale: 1, 1
+      - time: 0.7
+        scale: 0.85, 1.15
+        easing: QuadInOut
+      - time: 0.85
+        scale: 0.85, 1.15
+      - time: 1.0
+        scale: 1.18, 0.85
+        easing: QuadOut
+      - time: 1.45
+        scale: 1, 1
+        easing: QuadInOut
+      offsetAnimation:
+      - time: 0
+        offset: 0, 0
+      - time: 0.75
+        offset: 0, 0.1
+        easing: QuadInOut
+      - time: 0.95
+        offset: 0, -0.08
+        easing: QuadOut
+      - time: 1.45
+        offset: 0, 0
+        easing: QuadInOut
+    0.35:
+    - !type:SpawnEntity
+      attached: true
+      effectTarget: User
+      spawns:
+      - CEFireWhooshEffect
+    0.85:
+    - !type:Dash
+      distance: -0.35
+      speed: 5
+    - !type:ShootProjectile
+      prototype: CEProjectileWatcherMagma
+      projectileSpeed: 7.5
+      angle: -15
+    - !type:ShootProjectile
+      prototype: CEProjectileWatcherMagma
+      projectileSpeed: 7.5
+      angle: 0
+    - !type:ShootProjectile
+      prototype: CEProjectileWatcherMagma
+      projectileSpeed: 7.5
+      angle: 15
+
+- type: entity
+  parent: BaseBullet
+  id: CEProjectileWatcherMagma
+  name: magma projectile
+  categories:
+  - HideSpawnMenu
+  components:
+  - type: Sprite
+    sprite: _CE/Effects/magic_missile.rsi
+    color: "#ff7a32"
+    layers:
+    - state: effect
+      shader: unshaded
+  - type: PointLight
+    color: "#ff682d"
+    radius: 1.1
+    energy: 1
+  - type: Projectile
+    impactEffect: null
+    soundHit: null
+    damage:
+      types:
+        Heat: 5
+        Piercing: 2.5

@@ -20,8 +20,8 @@
   - type: Clothing
     sprite: _CE/Objects/Tools/ThirdArm/third_arm.rsi
     quickEquip: true
-    equipDelay: 1.5
-    unequipDelay: 1.5
+    equipDelay: 0.5
+    unequipDelay: 0.5
     slots:
     - Neck
   - type: Item
@@ -132,10 +132,10 @@
   - type: CEVisualizeTileAction
   - type: Action
     useDelay: 1
-    itemIconStyle: BigItem
+    itemIconStyle: NoItem
     raiseOnUser: true
   - type: Sprite
-    sprite: _CE/Objects/Tools/ThirdArm/module_manipulation.rsi
+    sprite: _CE/Actions/third_arm_manipulation.rsi
     layers:
     - state: icon
       map: ["enum.ActionVisuals.Icon"]
@@ -222,7 +222,7 @@
     width: 10
   - type: Action
     useDelay: 1
-    itemIconStyle: BigAction
+    itemIconStyle: NoItem
     raiseOnUser: true
   - type: Sprite
     sprite: _CE/Effects/Hitscans/mana.rsi

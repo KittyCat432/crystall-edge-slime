@@ -1,7 +1,7 @@
 - type: tradeOffer
   id: BuyCandle
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CECandle
@@ -9,7 +9,7 @@
 - type: tradeOffer
   id: BuyCandelabra
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CECandelabra
@@ -17,7 +17,7 @@
 - type: tradeOffer
   id: BuyGarlandBright
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CEWallmountGarlandBrightItem
@@ -25,7 +25,7 @@
 - type: tradeOffer
   id: BuyGarlandRedGold
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CEWallmountGarlandRedGoldItem
@@ -33,7 +33,7 @@
 - type: tradeOffer
   id: BuyGarlandBlueWhite
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CEWallmountGarlandBlueWhiteItem
@@ -41,7 +41,7 @@
 - type: tradeOffer
   id: BuyGarlandGreenGold
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CEWallmountGarlandGreenGoldItem
@@ -49,7 +49,7 @@
 - type: tradeOffer
   id: BuyMannequinHumanMale
   list: General
-  category: Decoration
+  category: Structures
   stock: 2
   reward:
   - !type:CETradeSpawnReward
@@ -58,7 +58,7 @@
 - type: tradeOffer
   id: BuyMannequinCarcat
   list: General
-  category: Decoration
+  category: Structures
   stock: 2
   reward:
   - !type:CETradeSpawnReward
@@ -67,7 +67,7 @@
 - type: tradeOffer
   id: BuyOpenSign
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CEOpenSign
@@ -75,7 +75,7 @@
 - type: tradeOffer
   id: BuyBell
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CEBell
@@ -83,7 +83,7 @@
 - type: tradeOffer
   id: BuyPottedPlant1
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CEPottedPlant1
@@ -91,7 +91,7 @@
 - type: tradeOffer
   id: BuyPottedPlant2
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CEPottedPlant2
@@ -99,7 +99,7 @@
 - type: tradeOffer
   id: BuyPottedPlant3
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CEPottedPlant3
@@ -107,7 +107,7 @@
 - type: tradeOffer
   id: BuyPottedPlant4
   list: General
-  category: Decoration
+  category: Structures
   reward:
   - !type:CETradeSpawnReward
     proto: CEPottedPlant4
@@ -115,7 +115,7 @@
 - type: tradeOffer
   id: BuyPaintingSkull
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -125,7 +125,7 @@
 - type: tradeOffer
   id: BuyPaintingCandle
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -135,7 +135,7 @@
 - type: tradeOffer
   id: BuyPaintingWoman
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -145,7 +145,7 @@
 - type: tradeOffer
   id: BuyPaintingSaint
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -155,7 +155,7 @@
 - type: tradeOffer
   id: BuyPaintingAelyta
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -165,7 +165,7 @@
 - type: tradeOffer
   id: BuyPaintingCarcat
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -175,7 +175,7 @@
 - type: tradeOffer
   id: BuyPaintingFire
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -185,7 +185,7 @@
 - type: tradeOffer
   id: BuyPaintingFishing
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -195,7 +195,7 @@
 - type: tradeOffer
   id: BuyPaintingFlem
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -205,7 +205,7 @@
 - type: tradeOffer
   id: BuyPaintingFroze
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -215,7 +215,7 @@
 - type: tradeOffer
   id: BuyPaintingLootgob
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -225,7 +225,7 @@
 - type: tradeOffer
   id: BuyPaintingLumera
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -235,7 +235,7 @@
 - type: tradeOffer
   id: BuyPaintingArmorratus
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -245,7 +245,7 @@
 - type: tradeOffer
   id: BuyPaintingHedgehog
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -255,7 +255,7 @@
 - type: tradeOffer
   id: BuyPaintingFight
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -265,7 +265,7 @@
 - type: tradeOffer
   id: BuyPaintingGnome
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -275,7 +275,7 @@
 - type: tradeOffer
   id: BuyPaintingGoblin
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -285,7 +285,7 @@
 - type: tradeOffer
   id: BuyPaintingLurker
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -295,7 +295,7 @@
 - type: tradeOffer
   id: BuyPaintingOmsoyk
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -305,7 +305,7 @@
 - type: tradeOffer
   id: BuyPaintingRain
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -315,7 +315,7 @@
 - type: tradeOffer
   id: BuyPaintingRich
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -325,7 +325,7 @@
 - type: tradeOffer
   id: BuyPaintingViator
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -335,7 +335,7 @@
 - type: tradeOffer
   id: BuyPaintingPitchforks
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -345,7 +345,7 @@
 - type: tradeOffer
   id: BuyPaintingPot
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -355,7 +355,7 @@
 - type: tradeOffer
   id: BuyPaintingSquid
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
@@ -365,9 +365,28 @@
 - type: tradeOffer
   id: BuyPaintingSunset
   list: General
-  category: Decoration
+  category: Structures
   chance: 0.1
   stock: 1
   reward:
   - !type:CETradeSpawnReward
     proto: CEPaintingSunsetItem
+
+- type: tradeOffer
+  id: BuyTradeShowcase
+  list: General
+  category: Structures
+  preview: CETradeShowcase
+  stock: 3
+  reward:
+  - !type:CETradeSpawnReward
+    proto: CETradeShowcaseItem
+
+- type: tradeOffer
+  id: BuyMachineCoreWorkbench
+  list: General
+  category: Structures
+  preview: CEWorkbench
+  reward:
+  - !type:CETradeSpawnReward
+    proto: CEWorkbenchItem

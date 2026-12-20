@@ -62,14 +62,6 @@
     state: clothing
   priority: 90
 
-- type: workbenchRecipeCategory
-  id: Decoration
-  name: ce-recipe-category-decoration
-  icon:
-    sprite: /Textures/_CE/Interface/Icons/categories.rsi
-    state: decoration
-  priority: 40
-
 #MARK: Trade
 
 - type: workbenchRecipeCategory
@@ -207,11 +199,3 @@
     sprite: /Textures/_CE/Interface/Icons/categories.rsi
     state: machine_core
   priority: 46
-
-- type: workbenchRecipeCategory
-  id: Furniture
-  name: ce-recipe-category-furniture
-  icon:
-    sprite: /Textures/_CE/Interface/Icons/categories.rsi
-    state: decoration
-  priority: 45

@@ -1328,12 +1328,10 @@
   preview: CEReagentSprayer
   resultCount: 1
 
-# MARK: Decoration
-
 - type: workbenchRecipe
   id: WallLightOrange
   parent: BaseAssemblyShopRecipe
-  category: Decoration
+  category: Structures
   craftTime: 1.0
   requirements:
   - !type:StackResource
@@ -1348,7 +1346,7 @@
 - type: workbenchRecipe
   id: WallLightPink
   parent: BaseAssemblyShopRecipe
-  category: Decoration
+  category: Structures
   craftTime: 1.0
   requirements:
   - !type:StackResource
@@ -1363,7 +1361,7 @@
 - type: workbenchRecipe
   id: WallLightCyan
   parent: BaseAssemblyShopRecipe
-  category: Decoration
+  category: Structures
   craftTime: 1.0
   requirements:
   - !type:StackResource
@@ -1378,7 +1376,7 @@
 - type: workbenchRecipe
   id: WallLightGreen
   parent: BaseAssemblyShopRecipe
-  category: Decoration
+  category: Structures
   craftTime: 1.0
   requirements:
   - !type:StackResource
@@ -1393,7 +1391,7 @@
 - type: workbenchRecipe
   id: WallLightPurple
   parent: BaseAssemblyShopRecipe
-  category: Decoration
+  category: Structures
   craftTime: 1.0
   requirements:
   - !type:StackResource
@@ -1408,7 +1406,7 @@
 - type: workbenchRecipe
   id: WallLightRed
   parent: BaseAssemblyShopRecipe
-  category: Decoration
+  category: Structures
   craftTime: 1.0
   requirements:
   - !type:StackResource
@@ -1423,7 +1421,7 @@
 - type: workbenchRecipe
   id: GarlandBright
   parent: BaseAssemblyShopRecipe
-  category: Decoration
+  category: Structures
   craftTime: 1.0
   requirements:
   - !type:StackResource
@@ -1438,7 +1436,7 @@
 - type: workbenchRecipe
   id: GarlandRedGold
   parent: BaseAssemblyShopRecipe
-  category: Decoration
+  category: Structures
   craftTime: 1.0
   requirements:
   - !type:StackResource
@@ -1453,7 +1451,7 @@
 - type: workbenchRecipe
   id: GarlandBlueWhite
   parent: BaseAssemblyShopRecipe
-  category: Decoration
+  category: Structures
   craftTime: 1.0
   requirements:
   - !type:StackResource
@@ -1468,7 +1466,7 @@
 - type: workbenchRecipe
   id: GarlandGreenGold
   parent: BaseAssemblyShopRecipe
-  category: Decoration
+  category: Structures
   craftTime: 1.0
   requirements:
   - !type:StackResource

@@ -25,5 +25,8 @@ ce-alerts-bad-food-aftertaste-desc = Ужасно приготовленная �
 ce-alerts-murk-dissolving-name = Растворение во мраке
 ce-alerts-murk-dissolving-desc = Ваша плоть начинает дымиться и испаряться. Срочно покиньте мрак, если хотите остаться в живых!
 
+ce-alerts-murk-resistance-name = Устойчивость к мраку
+ce-alerts-murk-resistance-desc = Зелье снижает скорость растворения во мраке на 75%.
+
 ce-alerts-choose-beloved-name = Выберите возлюбленного
 ce-alerts-choose-beloved-desc = Используйте способность, чтобы выбрать того, кого любите. Когда время выйдет, сердце выберет случайно.

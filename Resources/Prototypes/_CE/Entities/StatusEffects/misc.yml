@@ -1,4 +1,14 @@
 - type: entity
+  parent: StatusEffectBase
+  id: CEStatusEffectAlchemyMurkResistance
+  name: murk resistance
+  components:
+  - type: CEMurkDissolvingModifier
+    dissolvingModifier: 0.25
+  - type: StatusEffectAlert
+    alert: CEAlchemyMurkResistance
+
+- type: entity
   parent: MobStatusEffectDebuff
   id: CEStatusEffectAirCaught
   name: air caught

@@ -10,3 +10,11 @@
   maxSeverity: 3
   name: ce-alerts-murk-dissolving-name
   description: ce-alerts-murk-dissolving-desc
+
+- type: alert
+  id: CEAlchemyMurkResistance
+  icons:
+  - sprite: /Textures/_CE/Actions/misc.rsi
+    state: todo
+  name: ce-alerts-murk-resistance-name
+  description: ce-alerts-murk-resistance-desc

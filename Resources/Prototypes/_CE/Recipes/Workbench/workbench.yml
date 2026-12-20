@@ -17,6 +17,49 @@
     count: 16
   result: CEHerbalOintment1
 
+- type: workbenchRecipe
+  id: Snowball
+  parent: BaseWorkbenchRecipe
+  category: Tools
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CESnow
+    count: 1
+  result: CESnowball
+  resultCount: 5
+
+- type: workbenchRecipe
+  id: PlanterBoxSoil
+  parent: BaseWorkbenchRecipe
+  category: Tools
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CEWood
+    count: 3
+  - !type:StackResource
+    stack: CEDirt
+    count: 2
+  result: CEPlanterBoxSoil
+
+- type: workbenchRecipe
+  id: PlanterBoxMycelium
+  parent: BaseWorkbenchRecipe
+  category: Tools
+  craftTime: 1
+  requirements:
+  - !type:StackResource
+    stack: CEWood
+    count: 3
+  - !type:StackResource
+    stack: CEDirt
+    count: 2
+  - !type:StackResource
+    stack: CEFloorTileMycelium
+    count: 1
+  result: CEPlanterBoxMycelium
+
 # MARK: Structures
 
 - type: workbenchRecipe
@@ -421,12 +464,10 @@
   result: CEZLevelStairsRoofBlueCornerItem
   preview: CEZLevelStairsRoofBlueCorner
 
-# MARK: Furniture
-
 - type: workbenchRecipe
   id: ArmchairFrame
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -441,7 +482,7 @@
 - type: workbenchRecipe
   id: BedsideTableWooden
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -453,7 +494,7 @@
 - type: workbenchRecipe
   id: BenchWoodFrame
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -465,7 +506,7 @@
 - type: workbenchRecipe
   id: CabinetWooden
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -477,7 +518,7 @@
 - type: workbenchRecipe
   id: ChairFrame
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -489,7 +530,7 @@
 - type: workbenchRecipe
   id: BedFrameWooden
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -504,7 +545,7 @@
 - type: workbenchRecipe
   id: OrderBoard
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -516,7 +557,7 @@
 - type: workbenchRecipe
   id: TableWooden
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -528,7 +569,7 @@
 - type: workbenchRecipe
   id: TableWoodenRound
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -540,7 +581,7 @@
 - type: workbenchRecipe
   id: TableWoodenCounter
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -552,7 +593,7 @@
 - type: workbenchRecipe
   id: WallmountBarShelf
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -564,7 +605,7 @@
 - type: workbenchRecipe
   id: WallmountKeyRack
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -576,7 +617,7 @@
 - type: workbenchRecipe
   id: Target
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -588,7 +629,7 @@
 - type: workbenchRecipe
   id: TargetEffigy
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -603,7 +644,7 @@
 - type: workbenchRecipe
   id: WoodenSpikes
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -615,7 +656,7 @@
 - type: workbenchRecipe
   id: Workbench
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -627,7 +668,7 @@
 - type: workbenchRecipe
   id: SewingWorkbench
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -642,7 +683,7 @@
 - type: workbenchRecipe
   id: Tombstone
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -654,7 +695,7 @@
 - type: workbenchRecipe
   id: TombstoneCross
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -666,7 +707,7 @@
 - type: workbenchRecipe
   id: TombstoneCross2
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -678,7 +719,7 @@
 - type: workbenchRecipe
   id: MannequinSnowman
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -690,7 +731,7 @@
 - type: workbenchRecipe
   id: ArmchairMetallic
   parent: BaseWorkbenchRecipe
-  category: Furniture
+  category: Structures
   craftTime: 1
   requirements:
   - !type:StackResource
@@ -698,39 +739,6 @@
     count: 2
   result: CEArmchairMetallicItem
   preview: CEArmchairMetallic
-
-# MARK: Decoration
-
-- type: workbenchRecipe
-  id: PlanterBoxSoil
-  parent: BaseWorkbenchRecipe
-  category: Tools
-  craftTime: 1
-  requirements:
-  - !type:StackResource
-    stack: CEWood
-    count: 3
-  - !type:StackResource
-    stack: CEDirt
-    count: 2
-  result: CEPlanterBoxSoil
-
-- type: workbenchRecipe
-  id: PlanterBoxMycelium
-  parent: BaseWorkbenchRecipe
-  category: Tools
-  craftTime: 1
-  requirements:
-  - !type:StackResource
-    stack: CEWood
-    count: 3
-  - !type:StackResource
-    stack: CEDirt
-    count: 2
-  - !type:StackResource
-    stack: CEFloorTileMycelium
-    count: 1
-  result: CEPlanterBoxMycelium
 
 # MARK: FloorTile
 

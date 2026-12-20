@@ -25,5 +25,8 @@ ce-alerts-bad-food-aftertaste-desc = Poorly prepared food causes you to feel nau
 ce-alerts-murk-dissolving-name = Dissolving in the murk
 ce-alerts-murk-dissolving-desc = Your flesh is starting to smoke and evaporate. Leave the murk immediately if you want to stay alive!
 
+ce-alerts-murk-resistance-name = Murk resistance
+ce-alerts-murk-resistance-desc = The potion reduces your rate of dissolving in the murk by 75%.
+
 ce-alerts-choose-beloved-name = Choose your beloved
 ce-alerts-choose-beloved-desc = Use the action to pick the person you love. When the time runs out, your heart will choose at random.
